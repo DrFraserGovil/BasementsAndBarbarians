@@ -1,0 +1,680 @@
+\class{Warlock}{Warlocks are seekers of the knowledge that lies hidden in the fabric of the multiverse. Through pacts made with mysterious beings of supernatural power, warlocks unlock magical effects both subtle and spectacular. Drawing on the ancient knowledge of beings such as fey nobles, demons, devils, hags, and alien entities of the Far Realm, warlocks piece together arcane secrets to bolster their own power.
+A warlock is defined by a pact with an otherworldly being. Sometimes the relationship between warlock and patron is like that of a cleric and a deity, though the beings that serve as patrons for warlocks are not gods. A warlock might lead a cult dedicated to a demon prince, an archdevil, or an utterly alien entity—beings not typically served by clerics. More often, though, the arrangement is similar to that between a master and an apprentice. The warlock learns and grows in power, at the cost of occasional services performed on the patron's behalf.
+
+The magic bestowed on a warlock ranges from minor but lasting alterations to the warlock's being (such as the ability to see in darkness or to read any language) to access to powerful spells. Unlike bookish wizards, warlocks supplement their magic with some facility at hand-to-hand combat. They are comfortable in light armor and know how to use simple weapons.}{Warlock.tex}{
+
+\classCore{{Intelligence or Charisma}}{
+	{d8}{}}{
+	{Wisdom}}{
+	{\textit{Choose 2}: Arcana, Deception, History, Intimidation, Investigation, Nature, or Religion}
+	}{
+		Simple weapons
+	}{
+		Light armor
+	}
+	{
+		\textit{Choose 1:} Artisan's Tool
+	}{
+		Choose A or B: (A) Leather Armor, Sickle, 2 Daggers, Arcane Focus (orb), Book (occult lore), Scholar's Pack, and 15 GP; 
+	}
+	{
+		\item Gain only one skill, and do not gain a tool proficiency
+	}
+
+
+
+	\feature[1]{Otherworldly Patron}
+		{
+			You have made a deal with an extremely powerful being. Decide the terms of this deal, and the obligations it bestows upon you. Choose the form of your patron from those at the end of the Warlock section. This functions as your subclass.
+		}
+
+	
+
+	\feature[1]{Pact Magic}
+		{
+			You gain a unique form of the Spellcasting feature. 
+			\begin{itemize}
+				\item You can only learn spells and cantrips from the Sorcerer spell list
+				\item You are a \textbf{Known Caster}, choosing new spells when you level up, as given in the Spells Known column.
+				\item Your spellcasting statistic is either Intelligence or Charisma (see below).
+				\item You may not cast Ritual Spells
+			\end{itemize}
+
+			Unlike most spellcasters, Warlocks have only a very small number of spell slots (as given in the Spell Slots column of the Warlock Table); and they are all of the same level (the Slot Level column). Warlock spell slots, however, regenerate upon completing a \textbf{short} rest.
+		}
+	\feature[1]{Battle of the Minds}
+		{
+			As a warlock, you have a choice in how you manipulate the forces of the arcane. You may choose from the following choices:
+
+			\subparagraph*{Seeker of Knowledge} Your patron has taught you skills which enhance your existing prowess; your magic arises from your understanding of otherworldly forces. Your spellcasting attribute is Intelligence and you gain proficiency in Intelligence saving throws.
+
+			\subparagraph*{Wielder of Power} Your patron has given you gifts you do not fully comprehend. Your magic arises from imposing your will on the world. Your spellcasting attribute is Charisma and you gain proficiency in Charisma saving throws. 
+
+			Once you make this choice, you cannot change it.
+		}
+
+	\feature[2]{Eldritch Invocations}
+		{
+			In your study of occult lore, you have unearthed eldritch invocations, fragments of forbidden knowledge that imbue you with an abiding magical ability. You gain two invocations of your choice from the options listed at the end of the Warlock section. You learn additional invocations at higher levels, as indicated in the Invocations column of the Warlock table. 
+
+			Additionally, when you gain a level in this class, you can choose one of the invocations you know and replace it with another invocation that you could learn at that level.
+
+			If an eldritch invocation has prerequisites, you must meet them to learn it. You can learn the invocation at the same time that you meet its prerequisites. A level prerequisite refers to your level in this class.
+		}
+
+	\feature[3]{Pact Boon}
+		{
+			At 3rd level, your Patron bestows upon you a gift for your loyal service. Choose from one of the following options. Each option grants an immediate benefit, and also grants access to a number of unique Invocations which are found at the end of the Invocations section.
+
+			\subsubsection{Gift of the Blade}
+
+				You gain proficiency with martial weapons, medium armour and shields. As a bonus action, you may summon a magical \textit{Pact Weapon} into your hand, choosing which form it takes when you summon it; you can dismiss this weapon as a bonus action.
+
+				When you attack a creature with your Pact Weapon, you can use your spellcasting modifier for the attack and damage rolls, and may choose to deal necrotic, psychic or radiant damage (or the weapon's normal damage). The bond with your weapon ends if it is ever more than 10ft away from you, or if you bond with another weapon.
+
+				You may also turn a magical weapon into a Pact Weapon; at the end of a Long Rest you offer the weapon as a gift to your Patron. You may then choose to summon or dismiss this weapon as you would any other Pact Weapon. The magical weapon vanishes if you die, or when you create a new Pact Weapon. 
+
+			\subsubsection{Gift of the Chain}
+
+				You learn the find familiar spell and can cast it at will, without expending component. The spell doesn't count against your number of spells known.
+
+				When you cast the spell, you can choose one of the normal forms for your familiar or one of the following special forms: imp, pseudodragon, quasit, or sprite, and it has additional hit points equal to twice your Warlock level.
+				
+				Additionally, when you take the Attack action, you can forgo one of your own attacks to allow your familiar to make one attack with its reaction.
+
+			\subsubsection{Gift of the Tome}
+			
+				You gain the ability to conjure forth a book in your hand at the end of a Short or Long Rest. This Book of Secrets (you determine its appearance) contains eldritch magic that only you can access, granting you the benefits below. The book disappears if you conjure another book with this feature or if you die.
+
+				\subparagraph*{Cantrips and Rituals} When the book appears, choose three cantrips, and choose two level 1 spells that have the Ritual tag. The spells can be from any class's spell list, and they must be spells you don't already have prepared. While the book is on your person, you have the chosen spells prepared, and they function as Warlock spells for you.
+				
+				\subparagraph*{Spellcasting Focus} You can use the book as a Spellcasting Focus.
+
+			\subsubsection{Gift of the Talisman}
+
+				Your patron gives you an amulet, a talisman that can aid the wearer when the need is great. When the wearer fails an ability check, they can add a d4 to the roll, potentially turning the roll into a success. This benefit can be used a number of times equal to your proficiency bonus, and all expended uses are restored when you finish a long rest.
+
+				If you lose the talisman, you can perform a 1-hour ceremony to receive a replacement from your patron. This ceremony can be performed during a short or long rest, and it destroys the previous amulet. The talisman turns to ash when you die.
+
+		}
+
+		\feature[9]{Contact Patron}
+		{
+			In the past, you usually contacted your patron through intermediaries. Now you can communicate directly; you always have the Contact Other Plane spell prepared. With this feature, you can cast the spell without expending a spell slot to contact your patron, and you automatically succeed on the spell's saving throw.
+
+			Once you cast the spell with this feature, you can't do so in this way again until you finish a Long Rest.
+		}
+
+		\feature[11]{Mystic Arcanum}
+		{
+			Your patron grants you a magical secret called an arcanum. Choose one level 6 Warlock spell as this arcanum.
+
+			You can cast your arcanum spell once without expending a spell slot, and you must finish a Long Rest before you can cast it in this way again.
+
+			As shown in the Warlock Features table, you gain another Warlock spell of your choice that can be cast in this way when you reach Warlock levels 13 (level 7 spell), 15 (level 8 spell), and 17 (level 9 spell). You regain all uses of your Mystic Arcanum when you finish a Long Rest.
+
+			Whenever you gain a Warlock level, you can replace one of your arcanum spells with another Warlock spell of the same level.
+		}
+
+		\feature[20]{Eldritch Master}
+		{
+			As a bonus action, choose any number of your Eldritch Invocations. You lose access to these invocations until you complete a Long Rest, but regain a number of Spell Slots equal to twice the number of invocations you chose.
+
+			If an Invocation has a limited number of uses per day, you may not choose that Invocation if you have no more uses remaining.
+		}
+
+	
+	\section{Eldritch Invocations}
+
+		\subsection*{Common Invocations}
+			These invocations are available to all warlocks who meet the requirements. 
+			\newcommand\spell[3]
+				{
+					\\\textbf{#1} & #2 & #3
+				}
+			\man[A warlock cantrip that deals damage]{Agonizing Blast}
+			{
+				Choose one of your known Warlock cantrips that deals damage. You can add your Spellcasting modifier to that spell's damage rolls.
+
+				You can take this invocation more than once, each time you do so, choose a different cantrip.
+			}
+
+			\man{Devil's Sight}
+
+				You can see normally in Dim Light and Darkness—both magical and nonmagical—within 120 feet of yourself.
+
+			\man{Eldritch Mind}
+
+				You have advantage on Concentration checks.
+
+			\man[A warlock cantrip that deals damage]{Eldritch Spear}
+			{
+				Choose one of your known Warlock cantrips that deals damage and has a range of 10+ feet. When you cast that spell, its range increases by a number of feet equal to 30 times your Warlock level.
+
+				You can take this invocation more than once, each time you do so, choose a different cantrip.
+			}
+
+			\man{Gaze of Two Minds}
+
+				You can use a Bonus Action to touch a willing creature and perceive through its senses until the end of your next turn. As long as the creature is on the same plane of existence as you, you can take a Bonus Action on subsequent turns to maintain this connection, extending the duration until the end of your next turn. The connection ends if you don't maintain it in this way.
+
+				While perceiving through the other creature's senses, you benefit from any special senses possessed by that creature, and you can cast spells as if you were in your space or the other creature's space if the two of you are within 60 feet of each other.
+
+			\man[Level 7+]{Ghostly Gaze}
+
+				As an action, you gain the ability to see through solid objects to a range of 30 feet. Within that range, you have darkvision if you don't already have it. This special sight lasts for 1 minute or until your concentration ends (as if you were concentrating on a spell). During that time, you perceive objects as ghostly, transparent images.
+
+				Once you use this invocation, you can't use it again until you finish a short or long rest.
+
+			\man[Level 5+]{Gift of the Depths}
+
+			You can breathe underwater, and you gain a swimming speed equal to your walking speed.
+
+			You can also cast water breathing once without expending a spell slot. You regain the ability to do so when you finish a long rest.
+
+			\man[A warlock cantrip that deals damage]{Grasp of Hadar}
+			{
+				Choose one of your known Warlock cantrips that deals damage and has a range of 10+ feet. Once on each of your turns when you deal damage with that cantrip, you can move that creature in a straight line 10 feet closer to you.
+
+				You can take this invocation more than once, each time you do so, choose a different cantrip.
+			}
+
+			\man{Hidden Knowledge}
+
+				You gain proficiency in two skills, and expertise in a skill you have proficiency in.
+
+			\man[A warlock cantrip that deals damage]{Lance of Lethargy}
+			{
+				Choose one of your known Warlock cantrips that deals damage and has a range of 10+ feet. Once on each of your turns when you deal damage with that cantrip, you can reduce that creature's speed by 10ft until the end of your next turn.
+
+				You can take this invocation more than once, each time you do so, choose a different cantrip.
+			}
+
+			\man{Magic Without Limits}
+			{
+				You gain the ability to cast one of the following spells (for which you meet the requirements) at will, without expending a spell slot. The spell is always cast at its lowest possible level.
+
+				You can take this ability multiple times, choosing a new spell each time.
+
+				\begin{DndTable}{XcX}
+					Ability & Requirement & Spell
+					\spell{Armour of Shadows}{-}{Mage Armour}
+					\spell{Ascendant Step}{Level 5+}{Levitate}
+					\spell{Fiendish Vigor}{-}{False Life}
+					\spell{Mask of Many Faces}{-}{Disguise Self}
+					\spell{Master of Myriad Forms}{Level 9+}{Alter Self}
+					\spell{Misty Visions}{-}{Silent Image}
+					\spell{Otherworldly Leap}{Level 5+}{Jump}
+					\spell{Shroud of Shadow}{Level 15+}{Invisibility}
+					\spell{Visions of Distant Realms}{Level 15+}{Arcane Eye}
+					\spell{Whispers of the Grave}{Level 9+}{SPeak with Dead}
+				\end{DndTable}
+			}
+	
+			
+
+			\man[A warlock cantrip that deals damage]{Repelling Blast}
+			{
+				Choose one of your known Warlock cantrips that deals damage. Once on each of your turns when you deal damage with that cantrip, you can push the creature away up from you up to 10ft.
+
+				You can take this invocation more than once, each time you do so, choose a different cantrip.
+			}
+
+			\man{Spells from Beyond}
+			{
+				You learn one of the following spells for which you meet the requirements, and may cast it once per day (at its lowest level) without expending a spell slot. 
+				
+				You can take this ability multiple times, choosing a new spell each time.
+				
+				
+				\begin{DndTable}{XcX}
+					Ability & Requirement & Spell
+					\spell{Bewitching Whispers}{Level 7+}{Compulsion}
+					\spell{Minions of Chaos}{Level 9}{Summon Elemental}
+					\spell{Mire the Mind}{Level 5+}{Slow}
+					\spell{Sculptor of Flesh}{Level 7+}{Polymorph}
+					\spell{Sign of Ill Omen}{Level 5+}{Bestow Curse}
+					\spell{Thief of Five Fates}{-}{Bane}
+					\spell{Sculptor of Flesh}{Level 7+}{Polymorph}
+					\spell{Trickster's Escape}{Level 7+}{Freedom of Movement}
+					\spell{Undying Servitude}{Level 5+}{Animate Dead}
+				\end{DndTable}
+			}
+
+			\man[Level 15+]{Witch Sight}
+
+				You have Truesight to a range of 30ft.
+		
+		\subsection*{Gift of the Blade Invocations}
+			Only warlocks who have takent he Pact of the Blade may take thse options.
+
+			\man[Thirsting Blade, Level 15+]{Devouring Blade}
+
+				The Extra Attack of your Thirsting Blade invocation confers two extra attacks rather than one.
+
+			\man{Eldritch Smite}
+
+				As a bonus action, you expend a spell slot to imbue your blade with concussive energy. For one minute, when you hit a creature with your pact weapon, you can choose one of the following effects:
+
+				\subparagraph*{Empowered Strike} The attack deals an extra 1d8 force damage
+				
+				\subparagraph*{Knockdown Strike} The target is knocked prone if they are the same size (or smaller) than you.
+
+				This effect ends early if you become Incapacitated.
+			\man{Improved Pact Weapon}
+
+				You may use your Pact Weapon as a focus for your Warlock spells, and your Pact Weapon gains a +1 bonus to attack and damage rolls. You do not gain this benefit if your Pact Weapon already has a bonus to attack or damage rolls.
+
+			\man[Level 5+]{Otherworldly Techniques}
+
+				You learn a weapon technique which can be applied to a weapon you are proficient in. 
+
+				You may choose this ability up to three times, choosing a new technique each time.
+
+			\man[Level 9+]{Lifedrinker}
+
+				Once per turn when you hit a creature with your pact weapon, you can deal an extra 1d6 Necrotic, Psychic, or Radiant damage (your choice) to the creature, and you can expend one of your Hit Point Dice to roll it and regain a number of Hit Points equal to the roll plus your Constitution modifier (minimum of 1 Hit Point).
+
+
+			\man[Level 5+]{Thirsting Blade}
+				
+			You gain the Extra Attack feature for your pact weapon only. With that feature, you can attack twice with the weapon instead of once when you take the Attack action on your turn.
+				
+		\subsection*{Gift of the Chain Invocations}
+		Only warlocks who have taken the Pact of the Chain may take these options.
+			\man[Level 15+]{Chains of Carceri}
+				You can cast \textit{Hold Monster} at will, provided you target a celestial, fiend or elemental. A creature which succeeds its saving throw is immune to this spell for 24 hours.
+
+			\man[Level 7+]{Gift of the Ever Living Ones}
+
+				Whenever you regain hit points while your familiar is within 100 feet of you, treat any dice rolled to determine the hit points you regain as having rolled their maximum value for you.
+			
+			\man{Investment of the Chain Master}
+
+				Your Familiar gains the following benefits:
+				\begin{itemize}
+					\item  The familiar gains either a flying speed or a swimming speed (your choice) of 40 feet.
+					\item As a bonus action, you can command the familiar to take the Attack action.
+					\item The familiar's weapon attacks are considered magical for the purpose of overcoming immunity and resistance to nonmagical attacks.
+					\item If the familiar forces a creature to make a saving throw, it uses your spell save DC.
+					\item When the familiar takes damage, you can use your reaction to grant it resistance against that damage.
+				\end{itemize}
+
+			\man{Voice of the Chain Master}
+
+			You can communicate telepathically with your familiar and perceive through your familiar's senses as long as you are on the same plane of existence. Additionally, while perceiving through your familiar's senses, you can also speak through your familiar in your own voice, even if your familiar is normally incapable of speech.
+
+		\subsection*{Gift of the Tome Invocations}
+			Only warlocks who have taken the Pact of the Tome may take these options.
+			
+			\man{Aspect of the Moon}
+
+				You no longer need to sleep and can't be forced to sleep by any means. To gain the benefits of a long rest, you can spend all 8 hours doing light activity, such as reading your Book of Shadows and keeping watch.
+
+			\man[Level 5+]{Far Scribe}
+
+				A new page appears in your Tome of Secrets. With your permission, a creature can use its action to write its name on that page, which can contain a number of names equal to your proficiency bonus.
+
+				You can cast the sending spell, targeting a creature whose name is on the page, without using a spell slot and without using material components. To do so, you must write the message on the page. The target hears the message in their mind, and if the target replies, their message appears on the page, rather than in your mind. The writing disappears after 1 minute.
+				
+				As an action, you can magically erase a name on the page by touching it.
+
+			\man[Level 9+]{Gift of the Protectors}
+				A new page appears in your Tome of Secrets. With your permission, a creature can use its action to write its name on that page, which can contain a number of names equal to your proficiency bonus.
+
+				When any creature whose name is on the page is reduced to 0 hit points but not killed outright, the creature magically drops to 1 hit point instead. Once this magic is triggered, no creature can benefit from it until you finish a long rest.
+
+				As an action, you can magically erase a name on the page by touching it.
+
+		\subsection*{Gift of the Talisman Invocations}
+			Only warlocks who have taken the Gift of the Talisman may take these options.
+				
+			\man[Level 12+]{Bond of the Talisman}
+				
+			While someone else is wearing your talisman, you can use your action to teleport to the unoccupied space closest to them, provided the two of you are on the same plane of existence. The wearer of your talisman can do the same thing, using their action to teleport to you. The teleportation can be used a number of times equal to your proficiency bonus, and all expended uses are restored when you finish a long rest.
+
+			\man[Level 7+]{Protection of the Talisman}
+			
+			When the wearer of your talisman fails a saving throw, they can add a d4 to the roll, potentially turning the save into a success. This benefit can be used a number of times equal to your proficiency bonus, and all expended uses are restored when you finish a long rest.
+
+			\man{Rebuke of the Talisman}
+
+			When the wearer of your talisman is hit by an attacker you can see within 30 feet of you, you can use your reaction to deal psychic damage to the attacker equal to your proficiency bonus and push it up to 10 feet away from the talisman's wearer.
+
+
+	\spellList{}
+	\subclassList{Otherworldly Patrons}
+
+		The beings that serve as patrons for warlocks are mighty inhabitants of other planes of existence—not gods, but almost godlike in their power. Various patrons give their warlocks access to different powers and invocations, and expect significant favors in return.
+
+		Some patrons collect warlocks, doling out mystic knowledge relatively freely or boasting of their ability to bind mortals to their will. Other patrons bestow their power only grudgingly, and might make a pact with only one warlock. Warlocks who serve the same patron might view each other as allies, siblings, or rivals.
+
+		The available options are:
+
+		\subparagraph*{The Archfey} A creature of misdirection, lies and deception grants you a modicum of their power, letting your charm or terrify your foes, and hope around the battlefield like a sprite.
+
+		\subparagraph*{The Celestial} A creature of powerful, divine good has bestowed you with a gift, granting you the ability to heal your allies, and bring hope in darkness. 
+
+		\subparagraph*{The Fathomless} An ancient creature from beneath the waves answers your calls, letting you summon tentacles to ravage your foes, and protect your allies.
+
+		\subparagraph*{The Fiend} The classic patron; you have sold your soul to a Devil, in return for incredible power. You can burn your enemies with power; or send them directly to Hell...
+
+		\subparagraph*{The Genie} A Genie has turned the tables on you, binding \textit{you} into its service -- even giving you your own lamp to reside within. In return, you gain powerful magic, and even access to the legendary Genie's wish.
+
+		\subparagraph*{The Great Old One} You have touched the mind of a being from outside space and time; a being of incomprehensible eldritch power. The result is psionic power and forbidden knowledge....
+
+		\newcommand\pactSpell[5]
+		{
+			\feature[1]{Patron Spells}
+			{
+				You patron teaches you the following spells at the appropriate warlock levels. These do not count against the number of spells you may learn. 
+
+				\begin{DndTable}{lX}
+					Warlock Level & Spells
+					\\
+					1 & #1
+					\\
+					3 & #2
+					\\
+					5 & #3
+					\\
+					7 & #4
+					\\
+					9 & #5
+				\end{DndTable}
+			}
+		}
+
+	\subclass{The Archfey}
+	{
+		Your patron is a lord or lady of the fey, a creature of legend who holds secrets that were forgotten before the mortal races were born. This being's motivations are often inscrutable, and sometimes whimsical, and might involve a striving for greater magical power or the settling of age-old grudges. Beings of this sort include the Prince of Frost; the Queen of Air and Darkness, ruler of the Gloaming Court; Titania of the Summer Court; her consort Oberon, the Green Lord; Hyrsam, the Prince of Fools; and ancient hags.
+	}
+	{
+		\pactSpell{Faerie Fire, Sleep}{Calm Emotions, Invisibility}{Blink, Major Image}{Dominate beast, Greater Invisibility}{Dominate Person, Seeming}
+
+		\feature[1]{Fey Presence}
+		{
+			Your patron bestows upon you the ability to project the beguiling and fearsome presence of the fey. As an action, you can cause each creature in a 10-foot cube originating from you to make a Wisdom saving throw against your warlock spell save DC. The creatures that fail their saving throws are all charmed or frightened by you (your choice) until the end of your next turn.
+
+			Once you use this feature, you can't use it again until you finish a short or long rest.
+		}
+
+		\feature[6]{Misty Escape}
+		{
+			You can vanish in a puff of mist in response to harm. When you take damage, you can use your reaction to turn invisible and teleport up to 60 feet to an unoccupied space you can see. You remain invisible until the start of your next turn or until you attack or cast a spell.
+
+			Once you use this feature, you can't use it again until you finish a short or long rest.
+		}
+
+		\feature[6]{Magical Guile}
+		{
+			You may ignore resistance to the \textit{charm} and \textit{frightened} condition; creatures possessing these immunities instead have advantage on any checks to resist or remove the effect.
+		}
+
+		\feature[10]{Beguiling Defences}
+		{
+			Your patron teaches you how to turn the mind-affecting magic of your enemies against them. You are immune to being charmed, and when another creature attempts to charm you, you can use your reaction to attempt to turn the charm back on that creature. The creature must succeed on a Wisdom saving throw against your warlock spell save DC or be charmed by you for 1 minute or until the creature takes any damage. 
+		}
+
+		\feature[14]{Dark Delirium}
+		{
+			You can plunge a creature into an illusory realm. As an action, choose a creature that you can see within 60 feet of you. It must make a Wisdom saving throw against your warlock spell save DC. On a failed save, it is charmed or frightened by you (your choice) for 1 minute or until your concentration is broken (as if you are concentrating on a spell). This effect ends early if the creature takes any damage.
+
+			Until this illusion ends, the creature thinks it is lost in a misty realm, the appearance of which you choose. The creature can see and hear only itself, you, and the illusion.
+			
+			You must finish a short or long rest before you can use this feature again.
+		}
+	}
+
+	\subclass{The Celestial}
+	{
+		Your patron is a powerful being of the Upper Planes. You have bound yourself to an ancient empyrean, solar, ki-rin, unicorn, or other entity that resides in the planes of everlasting bliss. Your pact with that being allows you to experience the barest touch of the holy light that illuminates the multiverse.
+
+Being connected to such power can cause changes in your behavior and beliefs. You might find yourself driven to annihilate the undead, to defeat fiends, and to protect the innocent. At times, your heart might also be filled with a longing for the celestial realm of your patron, and a desire to wander that paradise for the rest of your days. But you know that your mission is among mortals for now, and that your pact binds you to bring light to the dark places of the world.
+	}
+	{
+		\pactSpell{Cure Wounds, Guiding Bolt}{Flaming Sphere, Lesser Restoration}{Daylight, Revivify}{Guardian of Faith, Wall of Fire}{Flame Strike, Greater Restoration}
+
+		\feature[1]{Bonus Cantrips}
+		{
+			You learn the light and sacred flame cantrips. They count as warlock cantrips for you, but they don't count against your number of cantrips known.
+		}
+
+		\feature[1]{Healing Light}
+		{
+			You gain the ability to channel celestial energy to heal wounds. You have a pool of d6s that you spend to fuel this healing. The number of dice in the pool equals 1 + your warlock level.
+
+			As a bonus action, you can heal one creature you can see within 60 feet of you, spending dice from the pool. The maximum number of dice you can spend at once equals your Spellcasting modifier (minimum of one die). Roll the dice you spend, add them together, and restore a number of hit points equal to the total.
+
+			Your pool regains all expended dice when you finish a long rest.
+		}
+
+		\feature[6]{Radiant Soul}
+		{
+			You have resistance to radiant damage, and may choose to change the damage type of your spells to Radiant damage.
+
+			Once per turn when you deal radiant damage, you may grant a creature within 10ft of you Temporary Hit Points equal to your spellcasting modifier (minimum of 1).
+		}
+
+		\feature[10]{Celestial Glow}
+		{
+			When you restore health to a creature using your Healing Light, you may choose one other creature within 10ft of the target; they regain half the amount of hit points. 
+
+			When you begin a Long Rest and have uses of your Healing Light remaining, choose a number of creatures equal to the number of dice remaning. At the end of your long rest, those creatures gain temporary hit points equal to half your warlock level.
+		}
+
+		\feature[14]{Searing Vengeance}
+		{
+			The radiant energy you channel allows you to resist death. When you have to make a death saving throw at the start of your turn, you can instead spring back to your feet with a burst of radiant energy. You regain hit points equal to half your hit point maximum, and then you stand up if you so choose. Each creature of your choice that is within 30 feet of you takes radiant damage equal to 2d8 + your Charisma modifier, and it is blinded until the end of the current turn.
+
+		Once you use this feature, you can't use it again until you finish a long rest.
+		}
+	}
+
+	\subclass{The Fathomless}
+	{
+		You have plunged into a pact with the deeps. An entity of the ocean, the Elemental Plane of Water, or another otherworldly sea now allows you to draw on its thalassic power. Is it merely using you to learn about terrestrial realms, or does it want you to open cosmic floodgates and drown the world?
+
+		Perhaps you were born into a generational cult that venerates the Fathomless and its spawn. Or you might have been shipwrecked and on the brink of drowning when your patron's grasp offered you a chance at life. Whatever the reason for your pact, the sea and its unknown depths call to you.
+
+		Entities of the deep that might empower a warlock include krakens, ancient water elementals, godlike hallucinations dreamed into being by kuo-toa, merfolk demigods, and sea hag covens.
+	}
+	{
+		\pactSpell{Create or Destroy Water, Arms of Hadar}{Gust of Wind, Silence}{Tidal Wave, Sleet storm}{Control Water, Evard's Black Tentacles}{Bigby's Hand, Cone of Cold}
+
+		\feature[1]{Tentacles of the Deep}
+		{
+			You can magically summon a spectral tentacle that strikes at your foes. As a bonus action, you create a 10-foot-long tentacle at a point you can see within 60 feet of you. The tentacle lasts for 1 minute or until you use this feature to create another tentacle.
+
+			When you create the tentacle, you can make a melee spell attack against one creature within 10 feet of it. On a hit, the target takes 1d8 cold damage, and its speed is reduced by 10 feet until the start of your next turn. When you reach 10th level in this class, the damage increases to 2d8.
+
+			As a bonus action on your turn, you can move the tentacle up to 30 feet and repeat the attack. You can summon the tentacle a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+		}
+
+		\feature[1]{Gift of the Sea}
+		{
+			You gain a swimming speed of 40 feet, and you can breathe underwater.
+		}
+
+		\feature[6]{Oceanic Soul}
+		{
+			You are now even more at home in the depths. You gain resistance to cold damage. In addition, when you are fully submerged, any creature that is also fully submerged can understand your speech, and you can understand theirs.
+		}
+
+		\feature[6]{Guardian Coil}
+		{
+			Your Tentacle of the Deeps can defend you and others, interposing itself between them and harm. When you or a creature you can see takes damage while within 10 feet of the tentacle, you can use your reaction to choose one of those creatures and reduce the damage to that creature by 1d8. When you reach 10th level in this class, the damage reduced by the tentacle increases to 2d8.
+		}
+
+		\feature[10]{Grasping Tentacles}
+		{
+			You may cast the spells \textit{Arms of Hadar} and \textit{Evard's Black Tentacles} (as 5th level spells) once per long rest without expending a spell slot.
+
+			In addition, whenever you cast these spells, your patron's magic bolsters you, granting you a number of temporary hit points equal to your warlock level. Moreover, damage can't break your concentration on these spells do not require concentration for you.
+		}
+
+		\feature[14]{Fathomless Plunge}
+		{
+			You can magically open temporary conduits to watery destinations. As an action, you can teleport yourself and up to five other willing or unconsious creatures that you can see within 30 feet of you. Amid a whirl of tentacles, you all vanish and then reappear in one of the following locations:
+			
+			\begin{itemize}
+				\item On the Elemental Plane of Water
+				\item Up to 1 mile away in a body of water you've seen (pond size or larger)
+				\item A specially prepared pool of water, which you prepared when you gained this feature, or as part of a Long Rest. Preparing a pool of water in this way destroys any others you have created.
+			\end{itemize}
+
+			Regardless of your destination, each of you appears in an unoccupied space within 30 feet of the others. 
+
+			Once you use this feature, you can't use it again until you finish a short or long rest.
+		}
+
+
+	}
+
+	\subclass{The Fiend}
+	{
+		You have made a pact with a fiend from the lower planes of existence, a being whose aims are evil, even if you strive against those aims. Such beings desire the corruption or destruction of all things, ultimately including you. Fiends powerful enough to forge a pact include demon lords such as Demogorgon, Orcus, Fraz'Urb-luu, and Baphomet; archdevils such as Asmodeus, Dispater, Mephistopheles, and Belial; pit fiends and balors that are especially mighty; and ultroloths and other lords of the yugoloths.
+	}
+	{
+		\pactSpell{Burning Hands, Command}{Blindness/Deafness, Scorching Ray}{Fireball, Stinking Cloud}{Fire shield, Wall of Fire}{Flame Strike, Hallow}
+
+		\feature[1]{Dark One's Blessing}
+		{
+			When you reduce a hostile creature to 0 hit points, or a creature within 10ft of you is reduced to 0HP, you gain temporary hit points equal to the HP of the creature, or your spellcasting modifier + your warlock level (whichever is lower).
+
+		}
+
+		\feature[6]{Dark One's Own Luck}
+		{
+			You can call on your fiendish patron to alter fate in your favor. When you make an ability check or a saving throw, you can use this feature to add 1d10 to your roll. You can do so after seeing the roll but before any of the roll's effects occur.
+
+			You can use this feature a number of times equal to your Charisma modifier (minimum of once), but you can use it no more than once per roll. You regain all expended uses when you finish a Long Rest.
+		}
+
+		\feature[10]{Fiendish Resilience}
+		{
+			Starting at 10th level, you can choose one damage type when you finish a short or long rest. You gain resistance to that damage type until you choose a different one with this feature. Damage from magical weapons or silver weapons ignores this resistance.
+		}
+
+		\feature[14]{Hurl Through Hell}
+		{
+			Once per turn when you hit a creature with an attack roll, you can try to instantly transport the target through the Lower Planes. The target must succeed on a Charisma saving throw against your spell save DC, or the target disappears and hurtles through a nightmare landscape. The target takes 8d10 Psychic damage if it isn't a Fiend, and it has the Incapacitated condition until the end of your next turn, when it returns to the space it previously occupied or the nearest unoccupied space.
+
+			Once you use this feature, you can't use it again until you finish a Long Rest unless you expend a Pact Magic spell slot (no action required) to restore your use of it.
+		}
+	}
+
+	\subclass{The Genie}{
+		You have made a pact with one of the rarest kinds of genie, a noble genie. Such entities rule vast fiefs on the Elemental Planes and have great influence over lesser genies and elemental creatures. Noble genies are varied in their motivations, but most are arrogant and wield power that rivals that of lesser deities. They delight in turning the table on mortals, who often bind genies into servitude, and readily enter into pacts that expand their reach.
+	}{
+		\feature[1]{Genie Type}
+		{
+			Choose which kind of genie you patron is: Dao (Earth), Djinni (Air), Efreeti (Fire), Marid (Water). 
+
+
+			Once during each of your turns when you hit with an attack roll, you can deal extra damage to the target equal to your proficiency bonus. The type of this damage is determined by your patron: bludgeoning (dao), thunder (djinni), fire (efreeti), or cold (marid).
+		}
+
+		\feature[1]{Genie Spells}
+		{
+			You learn the following spells at the appropriate levels:
+
+			{\scriptsize 
+			\begin{DndTable}{cXXXXX}
+				
+				{Level} &\scriptsize  All Genies &\scriptsize  Dao &\scriptsize  Djinni &\scriptsize  Efreeti &\scriptsize  Marid
+				\\
+				1 &\scriptsize  Detect Evil and Good &\scriptsize  Sanctuary &\scriptsize  Thunderwave &\scriptsize  Burning Hands &\scriptsize  Fog Cloud
+				\\
+				3 &\scriptsize  Phantasmal Force &\scriptsize  Spike Growth &\scriptsize  Gust of Wind &\scriptsize  Scorching Ray &\scriptsize  Blur
+				\\
+				5 &\scriptsize  Create food and water &\scriptsize  Meld into stone &\scriptsize  Wind wall &\scriptsize  Fireball &\scriptsize  sleet storm 
+				\\
+				7 &\scriptsize  Phantasmal Killer &\scriptsize  Stone shape &\scriptsize  greater invisibility &\scriptsize  fire shield &\scriptsize  control water 
+				\\
+				9 &\scriptsize  Creation &\scriptsize  Wall of stone &\scriptsize  seeming &\scriptsize  flame strike &\scriptsize  cone of cold 
+				\\
+				17 &\scriptsize  Wish &&
+			\end{DndTable}
+			}
+		}
+
+		\feature[1]{Genie's Vessel}
+		{
+			Your patron gifts you a magical vessel that grants you a measure of the genie's power. The vessel is a Tiny object, and you can use it as a spellcasting focus for your warlock spells. You decide what the object is, but Genie's often find it amusing for to provide their traditional prison; an oil lamp.
+
+			\subparagraph*{Bottled Respite} As an action, you can magically vanish and enter your vessel, which remains in the space you left. The interior of the vessel is an extradimensional space in the shape of a 20-foot-radius cylinder, 20 feet high, and resembles your vessel. The interior is appointed with cushions and low tables and is a comfortable temperature. While inside, you can hear the area around your vessel as if you were in its space. You can remain inside the vessel up to a number of hours equal to twice your proficiency bonus. You exit the vessel early if you use a bonus action to leave, if you die, or if the vessel is destroyed. When you exit the vessel, you appear in the unoccupied space closest to it. Any objects left in the vessel remain there until carried out, and if the vessel is destroyed, every object stored there harmlessly appears in the unoccupied spaces closest to the vessel's former space. Once you enter the vessel, you can't enter again until you finish a long rest.
+
+			
+
+			The vessel's AC equals your spell save DC. Its hit points equal your warlock level plus your proficiency bonus, and it is immune to poison and psychic damage.
+
+			If the vessel is destroyed or you lose it, you can perform a 1-hour ceremony to receive a replacement from your patron. This ceremony can be performed during a short or long rest, and the previous vessel is destroyed if it still exists. The vessel vanishes in a flare of elemental power when you die.
+		}
+
+		\feature[6]{Elemental Gift}
+		{
+			You begin to take on characteristics of your patron's kind. You now have resistance to a damage type determined by your patron's kind: bludgeoning (dao), thunder (djinni), fire (efreeti), or cold (marid).
+
+			In addition, as a bonus action, you can give yourself a flying speed of 30 feet that lasts for 10 minutes, during which you can hover. You can use this bonus action a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+		}
+
+		\feature[10]{Sanctuary Vessel}
+		{
+			When you enter your Genie's Vessel via the Bottled Respite feature, you can now choose up to five willing creatures that you can see within 30 feet of you, and the chosen creatures are drawn into the vessel with you.
+
+			As a bonus action, you can eject any number of creatures from the vessel, and everyone is ejected if you leave or die or if the vessel is destroyed. In addition, anyone (including you) who remains within the vessel for at least 10 minutes gains the benefit of finishing a short rest, and anyone can add your proficiency bonus to the number of hit points they regain if they spend any Hit Dice as part of a short rest there.
+		}
+
+		\feature[14]{Limited Wish}
+		{
+			You entreat your patron to grant you a small wish. As an action, you can speak your desire to your Genie's Vessel, requesting the effect of one spell that is 6th level or lower and has a casting time of 1 action. The spell can be from any class's spell list, and you don't need to meet the requirements in that spell, including costly components; the spell simply takes effect as part of this action.
+
+			Once you use this feature, you can't use it again until you finish 1d4 long rests.
+		}
+	}
+
+
+	\subclass{The Great Old One}
+	{
+		Your patron is a mysterious entity whose nature is utterly foreign to the fabric of reality. It might come from the Far Realm, the space beyond reality, or it could be one of the elder gods known only in legends. Its motives are incomprehensible to mortals, and its knowledge so immense and ancient that even the greatest libraries pale in comparison to the vast secrets it holds. The Great Old One might be unaware of your existence or entirely indifferent to you, but the secrets you have learned allow you to draw your magic from it.
+
+		Entities of this type include Ghaunadar, called That Which Lurks; Tharizdun, the Chained God; Dendar, the Night Serpent; Zargon, the Returner; Great Cthulhu; and other unfathomable beings.
+	}
+	{
+		\pactSpell{Dissonant Whispers, Tasha's Hideous Laughter}{Detect Thoughts, Phantasmal Force}{Clairvoyance, Sending}{Dominate Beast,Evard's Black Tentacles}{Dominate Person, Telekinesis}
+
+		\feature[1]{Awakened Mind}
+		{
+			Your alien knowledge gives you the ability to touch the minds of other creatures. You can telepathically speak to any creature you can see within 30 feet of you. You don't need to share a language with the creature for it to understand your telepathic utterances, but the creature must be able to understand at least one language.
+		}
+		\feature[1]{Forbidden Knowledge}
+		{
+			You may expend one of your Pact Magic spells in order to gain proficiency with a skill or tool proficiency of your choice. The proficiency lasts for one hour, or until you use this feature again. 
+
+			Alternatively, you may instead gain this ability by expending a Hit Dice.
+		}
+		\feature[6]{Entropic Ward}
+			{
+				You learn to magically ward yourself against attack and to turn an enemy's failed strike into good luck for yourself. When a creature makes an attack roll against you, you can use your reaction to impose disadvantage on that roll. If the attack misses you, your next attack roll against the creature has advantage if you make it before the end of your next turn.
+
+				Once you use this feature, you can't use it again until you finish a short or long rest.
+			}
+
+		\feature[10]{Thought Shield}
+		{
+			Starting at 10th level, your thoughts can't be read by telepathy or other means unless you allow it. You also have resistance to psychic damage, and whenever a creature deals psychic damage to you, that creature takes the same amount of damage that you do.
+		}
+		\feature[10]{Eldritch Secrets}
+		{
+			When you use your Forbidden Knowledge ability, you gain Expertise in the chosen skill.
+		}
+
+		\feature[14]{Create Thrall}
+		{
+			You can attempt to overwhelm the identity of a target. As an action, touch an incapacitated humanoid.  That creature is then charmed by you until a remove curse spell is cast on it, the charmed condition is removed from it, or you use this feature again.
+
+			You can communicate telepathically with the charmed creature as long as the two of you are on the same plane of existence.
+		}
+	}
+}

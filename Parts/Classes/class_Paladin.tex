@@ -1,0 +1,527 @@
+\class{Paladin}{
+	Whatever their origin and their mission, paladins are united by their oaths to stand against the forces of evil. Whether sworn before a god's altar and the witness of a priest, in a sacred glade before nature spirits and fey beings, or in a moment of desperation and grief with the dead as the only witness, a paladin's oath is a powerful bond. It is a source of power that turns a devout warrior into a blessed champion.
+
+	Driven by this oath -- this implacable ideal, a tenet of their very being -- a paladin draws on the divine power of the cosmos; even if they are not dedicated to a God, their sheer willpower imbues them with the force of righteousness.
+}{Paladin.tex}
+{
+	
+	\classCore{{Strength \& Charisma}}{
+		{d10}{}}{
+		{Wisdom \& Charisma}}{
+		{\textit{Choose 2}: Athletics, Insight, Intimidation, Medicine, Persuasion, or Religion}
+		}{
+			Simple and Martial weapons
+		}{
+			Light, Medium, and Heavy armor and Shields
+		}
+		{
+
+		}{
+			A weapon you are proficient in, Chain mail and a shield, Holy symbol \& 9gp
+		}
+		{
+			\item Do not gain a skill or tool proficiency
+			\item Do not gain heavy armour proficiency
+		}
+
+	\feature[1]{Force of Will}
+	{
+		A paladin's most useful resource is their reservoir of willpower, which they can channel to achieve supernatural effects.
+		
+		You start with one means of using this, and you gain more as you increase in paladin levels. When you use this ability, you choose from these effects. You may use this ability once per long rest, and gain additional uses as detailed in the Force of Will column of the paladin class table. 
+		
+		If an ability calls for a saving throw, the DC is 8 + Charisma modifier + Proficiency Bonus. 
+
+		\subparagraph*{Divine Sense} As a Bonus Action, you can open your awareness to detect Celestials, Fiends, and Undead. For the next 10 minutes or until you have the Incapacitated condition, you know the location of any creature of those types within 60 feet of yourself, and you know its creature type. Within the same radius, you also detect the presence of any place or object that has been consecrated or desecrated, as with the Hallow spell.
+
+		\begin{DndSidebar}{Channel Divinity}
+			This ability used to be called `Channel Divinity' (same as the Cleric ability); but that was confusing since a Paladin's connection to divinity is tenuous in modern editions. 
+		\end{DndSidebar}
+	}
+
+	\feature[1]{Lay on Hands}{
+		Your blessed touch can heal wounds. You have a pool of healing power that replenishes when you take a long rest. With that pool, you can restore a total number of hit points equal to your 5 times your paladin level.
+
+		As an action, you can touch a creature and draw power from the pool to restore a number of hit points to that creature, up to the maximum amount remaining in your pool.
+
+		Alternatively, you can expend 5 hit points from your pool of healing to cure the target of one disease or neutralize one poison affecting it. You can cure multiple diseases and neutralize multiple poisons with a single use of Lay on Hands, expending hit points separately for each one.
+
+		This feature has no effect on undead and constructs.
+	}
+
+	\feature[1]{Righteous Fervour}
+	{
+		Your willpower strengthens you, granting your one of the following abilities:
+
+		\subparagraph*{Strength of Arms} You may choose a fighting style from those available to Paladins. See Page \pageref{S:Styles}.
+
+		\subparagraph*{Manifest Will} You learn two cleric cantrips of your choice, they are considered Paladin spells, and charisma is your casting statistic for these.
+	}
+
+	\feature[2]{Spellcasting}
+	{
+		You gain the \textit{Spellcasting} ability. Paladin Spellcasting has the following properties:
+		
+		\begin{itemize}
+			\item You can only learn spells and cantrips (if any) from the paladin spell list
+			\item The number spell slots you have at each level is given by the Spell Slot list above.
+			\item You are a \textbf{Known Caster}, choosing new spells when you level up, as given in the Spells Known column.
+			\item Charisma is your casting statistic.
+			\item You may not cast Ritual Spells
+		\end{itemize}
+	}
+
+	\feature[2]{Divine Smite}
+	{
+		When you hit a creature with a melee weapon attack or an unarmed strike, you can expend one spell slot to deal radiant damage to the target, in addition to the weapon's damage. The extra damage is 2d8 for a 1st-level spell slot, plus 1d8 for each spell level higher than 1st, to a maximum of 5d8. The damage increases by 1d8 if the target is an undead or a fiend, to a maximum of 6d8.
+	}
+
+	\feature[3]{Sacred Oath}
+	{
+		You oath begins to manifest itself in your powers; choose the form of the Oath that you have sworn from those at the end of the Paladin section. This functions as your subclass.
+	}
+
+	\feature[3]{Righteous Power}
+	{
+		You gain additional benefits depending on the option you chose with your \textit{Righteous Fervour}
+
+		\subparagraph*{Strength of Arms} You learn two Weapon Techniques that may be applied to a weapon you are proficient in.
+		\subparagraph*{Strength of Will} You may use your Divine Smite to a single target when you deal damage as a result of a cantrip or spell.
+	}
+	\feature[5]{Extra Attack}
+	{
+		You can attack twice, instead of once, whenever you take the Attack action on your turn.
+	}
+	\feature[5]{Faithful Steed}
+	{
+		You gain another use of your Force of Will:
+
+		\subparagraph*{Find Steed} You may cast \textit{Find Steed} as an action.
+	}
+
+	\feature[6]{Aura of Protection}
+	{
+		Starting at 6th level, whenever you or a friendly creature within 10 feet of you must make a saving throw, the creature gains a bonus to the saving throw equal to your Charisma modifier (with a minimum bonus of +1). You must be conscious to grant this bonus, and targets may not benefit from this if they are behind total cover.
+
+		At 18th level, the range of this aura increases to 30 feet.
+	}
+
+	\feature[10]{Aura of Courage}
+	{
+		Whilst a creature is within your Aura of Protection, you may choose to make them immune to the \textit{Frightened} condition. A creature which enters the region with the frightened condition has it temporarily suppressed, and regains the effect if it leaves the area.
+	}
+
+	\feature[14]{Cleansing Touch}
+	{
+		When you use your Lay on Hands, instead of restoring hit points, you may expend 5 hit points from your pool to end one spell affecting the target.
+	}
+	\spellList{}
+	\subclassList{Sacred Oaths}
+	{
+		A Paladin gains their power by their strict adherence to the tenets of an Oath they swore; an ideal they maintain and their single minded devotion to it. Although they may have sworn their oath long ago, it only begins to manifest in their power when they reach 3rd level. 
+
+		The available options for your oath are:
+
+		\subparagraph*{Oath of the Ancients} Those who have sworn to protect the Wild Lands from those who would reduce them to ash. Their will maintains a connection to nature and the animals and plants which reside within.
+
+		\subparagraph*{Oath of Conquest} Those who seek glory in battle, who have sworn to crush those who oppose them, and wage glorious war across the cosmos. Their will imbues their weapons with incredible power, and terrifies their foes.
+
+		\subparagraph*{Oath of Devotion} Those who have sworn themselves to the ideals of truth, justice and virtue; true White Knights, they champion the meek and gain the ability to expel the forces of darkness.
+
+		\subparagraph*{Oath of Glory} Those who have sworn to become the loftiest ideals of heroism, dedicating themselves to overcoming personal challenges and tests. They gain the ability to bolster their allies and leap into the history books.
+
+		\subparagraph*{Oath of Redemption} Those who have sinned, and have sworn to overcome their dark past by giving evil one more chance to repent. They have the ability to shun violence, and punish those who transgress. 
+
+		\subparagraph*{Oath of the Watchers} Those who have sworn to stand vigil at the gates of this world; watching and defending against the threats which lie beyond this Plane. They have the ability to detect portals and banish extradimensional threats.
+
+		\subparagraph*{Oath of Vengeance} Those who have been wronged, and have sworn bloody, frightful venegance on those who have wronged them. They have the ability to make their opponents \textit{suffer}.
+
+
+		\begin{DndSidebar}{Fallen Paladins}
+			Unlike previous editions of D\&D, there are no mechanical punishments for a Paladin who breaks their oath, and goes against the Tenets they have sworn to uphold. 
+
+			It used to be that you would lose \textit{all} your paladin levels, until the DM decided you had `repented'. That lead to Paladin's being forced to be righteous dickbags in case the DM suddenly took all of their toys away. 
+
+			For the most part, in this edition, the Tenets of the Oath are roleplay guidelines; there are no punishments for a Oath of Devotion Paladin who lies. If, however, a character does do something which utterly shatters the Tenets of their Oath, it might be reasonable that the GM (rather than taking your current Paladin powers away), says you may not take any more Paladin levels until you repent -- you would then be forced to multiclass.
+
+
+		\end{DndSidebar}
+	}
+
+	\newcommand\oath[4]
+	{
+		\subclass{#1}
+		{
+		#2
+		
+		\noindent\begin{fancypage}{\linewidth}
+			\begin{DndComment}{Tenets of the #1}
+			
+			#3
+			\end{DndComment}
+		\end{fancypage}
+		}{
+		#4
+		}
+	}
+	\newcommand\oathSpells[5]
+	{
+		\feature[3]{Oath Spells}
+		{
+			You learn the following spells at the appropriate levelL
+			\begin{DndTable}{lX}
+				Paladin Level & Spells
+				\\
+				3 & #1
+				\\
+				5 & #2
+				\\
+				9 & #3
+				\\
+				13 & #4
+				\\
+				17 & #5
+			\end{DndTable}
+		}
+	}
+
+	\oath{Oath of the Ancients}
+		{
+			The Oath of the Ancients is as old as the race of elves and the rituals of the druids. Sometimes called fey knights, green knights, or horned knights, paladins who swear this oath cast their lot with the side of the light in the cosmic struggle against darkness because they love the beautiful and life-giving things of the world, not necessarily because they believe in principles of honor, courage, and justice. They adorn their armor and clothing with images of growing things—leaves, antlers, or flowers—to reflect their commitment to preserving life and light in the world.
+		}
+		{
+			The tenets of the Oath of the Ancients have been preserved for uncounted centuries. This oath emphasizes the principles of good above any concerns of law or chaos. Its four central principles are simple.
+
+			\subparagraph*{Kindle the Light} Through your acts of mercy, kindness, and forgiveness, kindle the light of hope in the world, beating back despair.
+
+			\subparagraph*{Shelter the Light} Where there is good, beauty, love, and laughter in the world, stand against the wickedness that would swallow it. Where life flourishes, stand against the forces that would render it barren.
+
+			\subparagraph{Preserve Your Own Light} Delight in song and laughter, in beauty and art. If you allow the light to die in your own heart, you can't preserve it in the world.
+
+			\subparagraph*{Be the Light} Be a glorious beacon for all who live in despair. Let the light of your joy and courage shine forth in all your deeds.
+		}
+		{
+			\feature[3]{Will of the Ancients}
+			{
+				You gain two additional options to use with your Force of Will ability:
+
+				\subparagraph*{Ancient Power} You expend one use of your Force of Will to regain magical energies; you restore one spell slot of your choice. You may not restore a spell slot of that level again until you complete a long rest.
+
+				\subparagraph*{Turn the Faithless}  You utter ancient words that are painful for fey and fiends to hear. As an action, you present your holy symbol, and each fey or fiend within 30 feet of you that can hear you must make a Wisdom saving throw. On a failed save, the creature is turned for 1 minute or until it takes damage. If the creature's true form is concealed by an illusion, shapeshifting, or other effect, that form is revealed while it is turned.
+			}
+
+			\oathSpells{Ensnaring Strike, Speak with animals}
+			{Misty Step, Moonbeam}{Plant Growth, Protection From Energy}{Ice Storm, Stoneskine}{Commune with Nature, Treestride}
+
+			\feature[7]{Aura of Warding}
+			{
+				Ancient magic lies so heavily upon you that it forms an eldritch ward. Creatures affected by your Aura of Protection have resistance to damage from spells.
+			}
+
+			\feature[15]{Undying Sentinel}
+			{
+				When you are reduced to 0 hit points and are not killed outright, you can choose to drop to 1 hit point instead. Once you use this ability, you can't use it again until you finish a long rest.
+
+				Additionally, you suffer none of the drawbacks of old age, and you can't be aged magically.
+			}
+
+			\feature[20]{Elder Champion}
+			{
+				As an action, you can assume the form of an ancient force of nature, taking on an appearance you choose. For example, your skin might turn green or take on a bark-like texture, your hair might become leafy or moss-like, or you might sprout antlers or a lion-like mane.
+
+				For 1 minute, you gain the following benefits:
+
+				\begin{itemize}
+					\item At the start of each of your turns, you regain 10 hit points.
+					\item     Whenever you cast a paladin spell that has a casting time of 1 action, you can cast it using a bonus action instead.
+					\item Enemy creatures within 10 feet of you have disadvantage on saving throws against your paladin spells and Force of Will options.
+				\end{itemize}
+
+
+				Once you use this feature, you can't use it again until you finish a long rest, unless you expend a 5th-level spell slot to use it again.
+			}
+		}
+
+	\oath{Oath of Conquest}
+		{
+			The Oath of Conquest calls to paladins who seek glory in battle and the subjugation of their enemies. It isn't enough for these paladins to establish order. They must crush the forces of chaos. Sometimes called knight tyrants or iron mongers, those who swear this oath gather into grim orders that serve gods or philosophies of war and well-ordered might.
+
+			Some of these paladins go so far as to consort with the powers of the Nine Hells, valuing the rule of law over the balm of mercy. The archdevil Bel, warlord of Avernus, counts many of these paladins — called hell knights — as his most ardent supporters. Hell knights cover their armor with trophies taken from fallen enemies, a grim warning to any who dare oppose them and the decrees of their lords. These knights are often most fiercely resisted by other paladins of this oath, who believe that the hell knights have wandered too far into darkness.
+		}{
+			A paladin who takes this oath has the tenets of conquest seared on the upper arm.
+
+			\subparagraph*{Douse the Flame of Hope} It is not enough to merely defeat an enemy in battle. Your victory must be so overwhelming that your enemies' will to fight is shattered forever. A blade can end a life. Fear can end an empire.
+
+			\subparagraph*{Rule with an Iron Fist} Once you have conquered, tolerate no dissent. Your word is law. Those who obey it shall be favored. Those who defy it shall be punished as an example to all who might follow.
+
+			\subparagraph*{Strength Above All} You shall rule until a stronger one arises. Then you must grow mightier and meet the challenge, or fall to your own ruin.
+		}{
+			\feature[3]{Will of Conquest}
+			{
+				You gain two additional options to use with your Force of Will ability:
+
+				\subparagraph*{Conquering Presence} You exude a terrifying presence. As an action, you force each creature of your choice that you can see within 30 feet of you to make a Wisdom saving throw. On a failed save, a creature becomes frightened of you for 1 minute. The frightened creature can repeat this saving throw at the end of each of its turns, ending the effect on itself on a success.
+
+				\subparagraph*{Guided Strike} You strike with supernatural accuracy. When you make an attack roll, you can use your Force of Will to gain a +10 bonus to the roll. You make this choice after you see the roll, but before the DM says whether the attack hits or misses.
+
+			}
+			\oathSpells{Armor of Agathys, Command}{Hold person, spiritual weapon}{Bestow curse, fear}{Dominate Beast, Stoneskin}{Cloudkill, Dominate Person}
+
+			\feature[7]{Aura of Conquest}
+			{
+				A creature which is frightened of you and is in the radius of your Aura of Protection has its speed set to 0, and takes psychic damage equal to half your paladin level when it starts its turn there.
+			}
+
+			\feature[15]{Scornful Rebuke}
+				{
+					Those who dare to strike you are punished for their audacity. Whenever a creature hits you with an attack, that creature takes psychic damage equal to your Charisma modifier (minimum of 1) if you're not incapacitated.
+				}
+
+			\feature[20]{Invincible Conqueror}
+				{
+					As an action, you can magically become an avatar of conquest, gaining the following benefits for 1 minute:
+					\begin{itemize}
+						\item  You have resistance to all damage.
+						\item When you take the Attack action on your turn, you can make one additional attack as part of that action.
+						\item Your melee weapon attacks score a critical hit on a roll of 19 or 20 on the d20.
+					\end{itemize}
+
+					Once you use this feature, you can't use it again until you finish a long rest, unless you expend a 5th-level spell slot to use it again.
+				}
+		}
+	\oath{Oath of Devotion}{
+		The Oath of Devotion binds a paladin to the loftiest ideals of justice, virtue, and order. Sometimes called cavaliers, white knights, or holy warriors, these paladins meet the ideal of the knight in shining armor, acting with honor in pursuit of justice and the greater good. They hold themselves to the highest standards of conduct, and some, for better or worse, hold the rest of the world to the same standards. Many who swear this oath are devoted to gods of law and good and use their gods' tenets as the measure of their devotion. They hold angels—the perfect servants of good—as their ideals, and incorporate images of angelic wings into their helmets or coats of arms.
+	}{
+		Though the exact words and strictures of the Oath of Devotion vary, paladins of this oath share these tenets.
+
+		\subparagraph*{Honesty} Don't lie or cheat. Let your word be your promise.
+
+		\subparagraph*{Courage}. Never fear to act, though caution is wise.
+
+		\subparagraph*{Compassion} Aid others, protect the weak, and punish those who threaten them. Show mercy to your foes, but temper it with wisdom.
+
+		\subparagraph*{Honor} Treat others with fairness, and let your honorable deeds be an example to them. Do as much good as possible while causing the least amount of harm.
+
+		\subparagraph*{Duty} Be responsible for your actions and their consequences, protect those entrusted to your care, and obey those who have just authority over you.
+	}{
+		\feature[3]{Will of Devotion}
+		{
+			You gain two additional options to use with your Force of Will ability:
+				
+			\subparagraph*{Sacred Weapon} As a Bonus Action, you can expend one use of your Force of Will to imbue one melee weapon that you are holding with positive energy. For 1 minute, you add your Charisma modifier to attack rolls you make with that weapon (minimum bonus of +1), and each time you hit with it, you cause it to deal its normal damage type or Radiant damage.
+
+			The weapon also emits bright light in a 20-foot radius and dim light 20 feet beyond that.
+			
+			You can end this effect as a Bonus Action. This effect also ends if you aren't holding or carrying the weapon or if you have the Incapacitated condition.
+
+			\subparagraph*{Turn the Unholy}  You speak a prayer censuring fiends and undead, As an action, you present your holy symbol, and each undead or fiend within 30 feet of you that can hear you must make a Wisdom saving throw. On a failed save, the creature is turned for 1 minute or until it takes damage. 
+		}
+
+		\oathSpells{Protection from Evil and Good, Shield of Faith}{Aid, Zone of Truth}{Beacon of Hope, Dispel Magic}{Freedom of Movement, Guardian of Faith}{Commune, Flame Strike}
+
+		\feature[7]{Aura of Devotion}
+		{
+			Creatures affected by your Aura of Protection are immune to the Charmed condition.
+		}
+
+		\feature[15]{Purity of Spirit}
+		{
+			You are always under the effects of a protection from evil and good spell.
+		}
+		\feature{Holy Nimbus}
+		{
+			as an action, you can emanate an aura of sunlight. For 1 minute, bright light shines from you in a 30-foot radius, and dim light shines 30 feet beyond that.
+
+			Whenever an enemy creature starts its turn in the bright light, the creature takes 10 radiant damage.
+			
+			In addition, for the duration, you have advantage on saving throws against spells cast by fiends or undead, and they have disadvantage on saving throws against your Force of Will and spells.
+			
+			Once you use this feature, you can't use it again until you finish a long rest, unless you expend a 5th-level spell slot to use it again.
+		}
+	}
+	\oath{Oath of Glory}{Paladins who take the Oath of Glory believe they and their companions are destined to achieve glory through deeds of heroism. They train diligently and encourage their companions so they're all ready when destiny calls.}{
+		The tenets of the Oath of Glory drive a paladin to attempt heroics that might one day shine in legend.
+
+		\subparagraph*{Actions over Words} Strive to be known by glorious deeds, not words.
+
+		\subparagraph*{Challenges Are but Tests} Face hardships with courage, and encourage your allies to face them with you.
+
+		\subparagraph*{Hone the Body} Like raw stone, your body must be worked so its potential can be realized.
+
+		\subparagraph*{Discipline the Soul} You must marshal the discipline to overcome failings within yourself that threaten to dim the glory of you and your friends.
+	}{
+		\feature[3]{Will of Glory}
+		{
+			You gain two additional options to use with your Force of Will ability:
+
+			\subparagraph*{Peerless Athlete} As a bonus action, you can use your Force of Will to augment your athleticism. For the next 10 minutes, you have advantage on Strength (Athletics) and Dexterity (Acrobatics) checks; you can carry, push, drag, and lift twice as much weight as normal; and the distance of your long and high jumps increases by 10 feet (this extra distance costs movement as normal).
+
+			\subparagraph*{Inspiring Smite} Immediately after you deal damage to a creature with your Divine Smite feature, you can use your Force of Will as a bonus action and distribute temporary hit points to creatures of your choice within 30 feet of you, which can include you. The total number of temporary hit points equals 2d8 + your level in this class, divided among the chosen creatures however you like.
+		}
+
+		\oathSpells{Guiding Bolt, Heroism}{Enhance Ability, Magic Weapon}{Haste, Protection from Energy}{Compulsion, Freedom of Movement}{Legend Lore, Skill Empowerment}
+
+		\feature[7]{Aura of Alacrity}
+				{
+					A creature (including yourself) which starts their turn within your Aura of Protection increases their walking speed by 10ft.
+				}
+		\feature[15]{Glorious Defense}
+		{
+			You can turn defense into a sudden strike. When you or another creature you can see within 10 feet of you is hit by an attack roll, you can use your reaction to grant a bonus to the target's AC against that attack, potentially causing it to miss. The bonus equals your Charisma modifier (minimum of +1). If the attack misses, you can make one weapon attack against the attacker as part of this reaction, provided the attacker is within your weapon's range.
+
+			You can use this feature a number of times equal to your Charisma modifier (minimum of once), and you regain all expended uses when you finish a long rest.
+		}
+
+		\feature[18]{Living Legend}
+		{
+			You can empower yourself with the legends—whether true or exaggerated—of your great deeds. As a bonus action, you gain the following benefits for 1 minute:
+			\begin{itemize}
+				\item 	You are blessed with an otherworldly presence, gaining advantage on all Charisma checks.
+				\item Once on each of your turns when you make a weapon attack and miss, you can cause that attack to hit instead.
+				\item If you fail a saving throw, you can use your reaction to reroll it. You must use this new roll.
+			\end{itemize}					
+
+			Once you use this feature, you can't use it again until you finish a long rest, unless you expend a 5th-level spell slot to use it again.
+		}
+
+	}
+	\oath{Oath of Redemption}{
+			The Oath of Redemption sets a paladin on a difficult path, one that requires a holy warrior to use violence only as a last resort. Paladins who dedicate themselves to this oath believe that any person can be redeemed and that the path of benevolence and justice is one that anyone can walk. These paladins face evil creatures in the hope of turning their foes to the light, and they slay their enemies only when such a deed will clearly save other lives. Paladins who follow this path are known as redeemers.
+
+			While redeemers are idealists, they are no fools. Redeemers know that undead, demons, devils, and other supernatural threats can be inherently evil. Against such foes, paladins who swear this oath bring the full wrath of their weapons and spells to bear. Yet the redeemers still pray that, one day, even creatures of wickedness will invite their own redemption.
+		}{
+			The tenets of the Oath of Redemption hold a paladin to a high standard of peace and justice.
+
+			\subparagraph*{Peace} Violence is a weapon of last resort. Diplomacy and understanding are the paths to long-lasting peace.
+
+			\subparagraph*{Innocence} All people begin life in an innocent state, and it is their environment or the influence of dark forces that drives them to evil. By setting the proper example, and working to heal the wounds of a deeply flawed world, you can set anyone on a righteous path.
+
+			\subparagraph*{Patience} Change takes time. Those who have walked the path of the wicked must be given reminders to keep them honest and true. Once you have planted the seed of righteousness in a creature, you must work day after day to allow that seed to survive and flourish.
+
+			\subparagraph*{Wisdom} Your heart and mind must stay clear, for eventually you will be forced to admit defeat. While every creature can be redeemed, some are so far along the path of evil that you have no choice but to end their lives for the greater good. Any such action must be carefully weighed and the consequences fully understood, but once you have made the decision, follow through with it knowing your path is just.
+		}{
+			\feature[3]{Will of Redemption}
+			{
+				You gain two additonal ways to use your Force of Will:
+
+				\subparagraph{Emissary of Peace} You augment your presence with divine power. As a bonus action, you grant yourself a +5 bonus to Charisma (Persuasion) checks for the next 10 minutes.
+
+				\subparagraph{Rebuke the Violent} You can rebuke those who use violence. Immediately after an attacker within 30 feet of you deals damage with an attack against a creature other than you, you can use your reaction to force the attacker to make a Wisdom saving throw. On a failed save, the attacker takes radiant damage equal to the damage it just dealt. On a successful save, it takes half as much damage.
+			}
+			\oathSpells{Sanctuary, Sleep}{Calm Emotions, Hold Person}{Counterspell, Hypnotic Pattern}{Otiluke's Reslient Sphere, Stoneskin}{Hold Monster, Wall of Force}
+			\feature[7]{Aura of the Guardian}
+			{
+				You can shield others from harm at the cost of your own health. When a creature affected by your Aura of protection takes damage, you can use your reaction to magically take that damage, instead of that creature taking it. This feature doesn't transfer any other effects that might accompany the damage, and this damage can't be reduced in any way.
+			}
+
+			\feature[15]{Protective Spirit}
+			{
+				You regain hit points equal to 1d6 + half your paladin level if you end your turn in combat with fewer than half of your hit points remaining and you aren't incapacitated.
+			}
+			\feature[20]{Emissary of Redemption}
+			{
+				At 20th level, you become an avatar of peace, which gives you two benefits:
+				\begin{itemize}
+					\item You have resistance to all damage dealt by other creatures (their attacks, spells, and other effects).
+					\item Whenever a creature hits you with an attack, it takes radiant damage equal to half the damage it dealt.
+				\end{itemize}
+
+				If you attack a creature, cast a spell on it, or deal damage to it by any means but this feature or \textit{Rebuke the Violent}, neither benefit works against that creature until you finish a long rest.
+			}
+		}
+	\oath{Oath of the Watchers}
+		{The Oath of the Watchers binds paladins to protect mortal realms from the predations of extraplanar creatures, many of which can lay waste to mortal soldiers. Thus, the Watchers hone their minds, spirits, and bodies to be the ultimate weapons against such threats.
+
+			Paladins who follow the Watchers' oath are ever vigilant in spotting the influence of extraplanar forces, often establishing a network of spies and informants to gather information on suspected cults. To a Watcher, keeping a healthy suspicion and awareness about one's surroundings is as natural as wearing armor in battle.}{
+				A paladin who assumes the Oath of the Watchers swears to safeguard mortal realms from otherworldly threats.
+
+		\subparagraph*{Vigilance} The threats you face are cunning, powerful, and subversive. Be ever alert for their corruption.
+
+		\subparagraph*{Loyalty} Never accept gifts or favors from fiends or those who truck with them. Stay true to your order, your comrades, and your duty.
+
+		\subparagraph*{Discipline} You are the shield against the endless terrors that lie beyond the stars. Your blade must be forever sharp and your mind keen to survive what lies beyond.
+		}{
+			\feature[3]{Will of the Watchers}
+			{
+				You gain two new ways to use your Force of Will:
+
+				\subparagraph*{Watcher's Ward}  As an action, you can choose a number of creatures you can see within 30 feet of you, up to a number equal to your Charisma modifier (minimum of one creature). For 1 minute, you and the chosen creatures have advantage on Intelligence, Wisdom, and Charisma saving throws.
+
+				\subparagraph*{Abjure the Extraplanar} You speak words of power which banish creatures from beyond this world. As an action, you present your holy symbol, and each fey, fiend, celestial, aberration or elemental within 30 feet of you that can hear you must make a Wisdom saving throw. On a failed save, the creature is turned for 1 minute or until it takes damage. 
+			}
+
+			\oathSpells{Alarm, Detect Magic}{Moonbeam, See Invisibility}{Counterspell, Nondetection}{Aura of Purity, Banishment}{Hold monster, scrying}
+
+			\feature[7]{Aura of the Sentinel}
+			{
+				Creatures affected by your Aura of Protection gain a bonus to their initiative equal to your proficiency bonus.
+			}
+
+			\feature[15]{Vigiliant Rebuke}
+			{
+				You've learned how to chastise anyone who dares wield beguilements against you and your wards. Whenever you or a creature you can see within 30 feet of you succeeds on an Intelligence, a Wisdom, or a Charisma saving throw, you can use your reaction to deal 2d8 + your Charisma modifier force damage to the creature that forced the saving throw.
+			}
+			\feature[20]{Mortal Bulwark}
+			{
+				You manifest a spark of divine power in defense of the mortal realms. As a bonus action, you gain the following benefits for 1 minute:
+
+				\begin{itemize}
+					\item 					You gain truesight with a range of 120 feet.
+					\item You have advantage on attack rolls against aberrations, celestials, elementals, fey, and fiends.
+					\item 	When you hit a creature with an attack roll and deal damage to it, you can also force it to make a Charisma saving throw against your spell save DC. On a failed save, the creature is magically banished to its native plane of existence if it's currently not there. On a successful save, the creature can't be banished by this feature for 24 hours.
+				\end{itemize}
+	Once you use this bonus action, you can't use it again until you finish a long rest, unless you expend a 5th-level spell slot to use it again.
+			}
+		}
+	\oath{Oath of Vengeance}{
+		The Oath of Vengeance is a solemn commitment to punish those who have committed a grievous sin. When evil forces slaughter helpless villagers, when an entire people turns against the will of the gods, when a thieves' guild grows too violent and powerful, when a dragon rampages through the countryside — at times like these, paladins arise and swear an Oath of Vengeance to set right that which has gone wrong. To these paladins — sometimes called avengers or dark knights — their own purity is not as important as delivering justice.
+	}{
+		The tenets of the Oath of Vengeance vary by paladin, but all the tenets revolve around punishing wrongdoers by any means necessary. Paladins who uphold these tenets are willing to sacrifice even their own righteousness to mete out justice upon those who do evil, so the paladins are often neutral or lawful neutral in alignment. The core principles of the tenets are brutally simple.
+
+		\subparagraph*{Fight the Greater Evil} Faced with a choice of fighting my sworn foes or combating a lesser evil, I choose the greater evil.
+
+		\subparagraph*{No Mercy for the Wicked} Ordinary foes might win my mercy, but my sworn enemies do not.
+
+		\subparagraph*{By Any Means Necessary} My qualms can't get in the way of exterminating my foes.
+
+		\subparagraph*{Restitution} If my foes wreak ruin on the world, it is because I failed to stop them. I must help those harmed by their misdeeds.
+	}{
+		\feature[3]{Will of Vengeance}
+		{
+			You gain two new ways to use your Force of Will:
+
+			\subparagraph*{Abjure Enemy} As an action, you present your holy symbol and speak a prayer of denunciation. Choose one creature within 60 feet of you that you can see. That creature must make a Wisdom saving throw, unless it is immune to being frightened. Fiends and undead have disadvantage on this saving throw.
+
+			On a failed save, the creature is frightened for 1 minute or until it takes any damage. While frightened, the creature's speed is 0, and it can't benefit from any bonus to its speed.
+			
+			On a successful save, the creature's speed is halved for 1 minute or until the creature takes any damage.
+
+			\subparagraph*{Vow of Emnity} As a bonus action, you can utter a vow of enmity against a creature you can see within 10 feet of you. You gain advantage on attack rolls against the creature for 1 minute or until it drops to 0 hit points or falls unconscious.
+			
+		}
+
+		\oathSpells{Bane, Hunter's Mark}{Hold Person, Misty Step}{Haste, Protection from Energy}{Banishment, Dimension Door}{Hold Monster, Scrying}
+
+		\feature[7]{Relentless Avenger}
+		{
+			Your supernatural focus helps you close off a foe's retreat. When you hit a creature with an opportunity attack, you can move up to half your speed immediately after the attack and as part of the same reaction. This movement doesn't provoke opportunity attacks.
+		}
+
+		\feature[15]{Soul of Vengeance}
+		{
+			The authority with which you speak your Vow of Enmity gives you greater power over your foe. When a creature under the effect of your Vow of Enmity makes an attack, you can use your reaction to make a melee weapon attack against that creature if it is within range.
+		}
+
+		\feature[20]{Avenging Angel}
+		{
+			you can assume the form of an angelic avenger. Using your action, you undergo a transformation. For 1 hour, you gain the following benefits:
+
+			\begin{itemize}
+				\item Wings sprout from your back and grant you a flying speed of 60 feet.
+				\item You emanate an aura of menace in a 30-foot radius. The first time any enemy creature enters the aura or starts its turn there during a battle, the creature must succeed on a Wisdom saving throw or become frightened of you for 1 minute or until it takes any damage. Attack rolls against the frightened creature have advantage.
+			\end{itemize}
+				
+			Once you use this feature, you can't use it again until you finish a long rest, or until you expend a 5th level spell
+		}
+	}
+}

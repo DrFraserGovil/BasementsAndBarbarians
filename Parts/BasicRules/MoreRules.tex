@@ -1,0 +1,151 @@
+\chapter{Not-So-Basic Rules}
+
+
+	\RpgDropCap{T}{his section details some slightly more complex} rules which you don't need to know immediately, since they only come up in certain circumstances rather than being an everyday part of the game.
+
+    \section{General Principles}
+
+        \subsubsection*{DM Fiat}
+
+            The DM's word is final. 
+
+            You may take the opportunity to correct them on a rule they might have forgotten, but otherwise, it's best to let it slide if the DM does something 'wrong': they might have a very good reason for doing it that you and your characters shouldn't be aware of! Most of the time, the DM is simply trying to keep the game running as smoothly as possible, which can be difficult if you are stopping every 10 seconds to validate a rule. If there is an ongoing or serious issue, approach them outside of gameplay and try and discuss the problems. 
+
+        \subsubsection*{No Rules For Pooping}
+
+            This is a general principle that the rules of D\&D are not exhaustive, and nor do they try to be. There are a great deal many things where the rulebook does not cover what you are asking of it. This requires a level of improvisation, and an acceptance that some basic truths should be taken for granted.
+
+        \subsubsection*{Specific-Beats-General}
+
+            Specific rules override more general rules: if there is a question as to which is more "specific", the GM makes the decision.
+
+        \subsubsection*{Rounding}
+
+            Round down, almost always. Even if you end up with 1.999, you use 1. There are very few exceptions to this, and they explicitly say when this is the case.
+
+        \subsubsection*{Order of Resolution}
+
+            Sometimes - especially in combat - two things will happen simultaneously, but where the order of the two actions matters. \textbf{The player in control of the turn decides the order of resolution}.
+
+        \subsubsection*{Eyes Everywhere}
+
+            Especially whilst in combat, creatures are assumed to be hyper-vigilant, and constantly turning around and checking all angles: \textbf{there is no concept of "facing" in a direction}. This is relevant when it comes to in-combat hiding, as you cannot simply "run up behind" someone, and expect them not to notice you.
+
+	\section{Advanced Checks}
+
+        \subsubsection{Tests. vs. Checks vs. Rolls}
+
+            Some terminology in the game makes a deliberate (and important) distinction between different types of rolls. This is confused further by the introduction of some other key words in the 2024 edition of the rules. For the avoidance of doubt:
+            
+            \begin{description}
+                \item[Test] A `Test' occurs whenever you roll a d20 to determine the outcome of an event. All types of test take the form of ``d20 + bonuses" There are three subtypes of Test:
+                \begin{description}
+                    \item[Ability Check] Used to determine if you succeed at a general action. Ability checks are further subdivided; however this is more for convenience than because they have differing rules:
+                    \begin{enumerate}
+                        \item `Raw' ability checks are not associated with anything aside from an attribute -- a Strength check to knock down a door, for example
+                        \item Skill checks are associated with one of the skills (see below) as well as an attribute. If you are proficient in that skill, you additionally add your proficiency bonus to the check.
+                        \item Tool checks are associated with using a tool (see \RpgPage{S:Tools}). As with skills, if you are proficient in the tool, add your proficiency bonus to the check 
+                    \end{enumerate}
+                    \item[Attack Roll] An attack roll is used to determine if you hit an enemy with an offensive action; it acts like an Ability Check using your `Weapon Proficiency' (i.e. if you are proficient in the weapon, add your proficiency bonus). Attack rolls have a special rule that a `natural' 20 (i.e. a roll of 20 on the dice) always hits an enemy, and a 1 always misses, no matter the bonuses.
+                    \item[Saving Throw] Saving throws are used to avoid or negate the negative effects of enemy actions. Many spells, for example, do not require an attack roll, but instead force the target to perform a Saving Throw.
+                \end{description}
+                \item[Damage Roll] A damage roll occurs after a successful hostile action. This usually requires rolling some specified number of dice, which then inflict that much damage on an enemy. 
+                \item[Other] Anything which is not a Damage Roll or a Test is `other'. 
+            \end{description}
+
+            Some effects and conditions in the game give bonuses or penalties to certain types of dice roll: the spell \textit{bless}, for example, gives a +1d4 bonus to Ability checks and Saving throws to those affected. This means that it does \textit{not} give a bonus to attacks, or to damage rolls.
+
+		\subsection*{Skills}
+
+            The following are the 18 skills, grouped by the Attribute they are most commonly paired with. Although they are commonly grouped under these abilities, there are many examples where a different ability is needed: swimming in frigid waters might be Constitution (Athletics), calming a wolf during a violent earthquake might be Dexterity (Animal Handling) - players and DMs should be creative!
+
+            \newcommand\subit[2]
+            {
+                \subsubsection{#1 Skills}
+                \begin{itemize}
+                    #2
+                \end{itemize}
+            }
+                \subit{Strength}{
+                    \empit{Athletics} Running, jumping and otherwise physically exerting oneself.
+                }
+                \subit{Dexterity}{
+                    \empit{Acrobatics} Maintaining balance on slippery surfaces, performing flips and somersaults
+                    \empit{Sleight of Hand} Performing trickery, pickpocketing 
+                    \empit{Stealth} Remaining unseen
+                }
+                \subit{Intelligence}{
+                    \empit{Arcana} Knowledge of the magical, occult, mystical and planar
+                    \empit{History} Knowledge of the past, but also of present day cultures and politics
+                    \empit{Investigation} Looking for clues, and trying to discern the meaning behind them
+                    \empit{Nature} Knowledge of beasts and plants 
+                    \empit{Religion} Knowledge of religious orders, cults and practices
+                }
+                \subit{Wisdom} {
+                    \empit{Animal Handling} Befriending and controlling animals
+                    \empit{Insight} Determining if someone is being dishonest, reading their body language
+                    \empit{Medicine} Knowledge of wounds and curative processes
+                    \empit{Perception} Spot hidden things, such as enemies trying to ambush you
+                    \empit{Survival} Ability to track animals, build shelters and survive in the wilds
+                }
+                \subit{Charisma}{ 
+                    \empit{Deception} Lying - either through direct deception, or lies of omission
+                    \empit{Intimidation} Scare someone, convince them to leave you alone, or submit to your will
+                    \empit{Performance} Convincingly act as another person, delight audiences with music
+                    \empit{Persuasion} Convince someone to see things from your perspective, make them more likely to do what you want (but not mind-controlling!)}
+        \subsection*{Contested Rolls}
+
+            Some checks are not made against a flat DC - they are decided through direct contest between two characters. Escaping from a grapple is one such example. In this case, both characters roll the appropriate check: if the result is tied, the situation remains the same as it was before the check.
+
+
+	    \subsection*{Passive Checks}
+
+            Checks are generally done when a character is doing something \textit{active}, i.e. leaping over a crevice. There are times, however, when an action is being done passively -- or when the DM wants to perform a check without the players knowing. In this case, a passive check is a simple constant value, assuming an average roll of 10, plus relevant bonuses.
+
+            The most common example of a passive check is Passive Perception: the DM will not ask for perception if an entity is trying to hide from you, as the characters have no reason to know (yet) there is something to see. Therefore the creature will perform a Stealth Check against the Passive Perception value of the players. 
+
+	        \begin{RpgSidebar}{Can I roll below my Passive Perception?}
+
+                This is a common question: \textit{if you roll perception, can you roll lower than your passive perception, given that if the DC is lower than the passive score, you should already have seen it?}
+
+
+                This is a question for the DM. Generally, the answer will be "no" -- you should already have seen something if the DC is lower than your passive. This, however, assumes that you do \textbf{have the chance to be passive}. If you are in a high-stress situation, such as sprinting through a collapsing ruin, or in the middle of a fight, then you can indeed roll lower than your passive perception. Equally, some perception tasks cannot be passive: try 'passively' completing a Where's Wally, for example! This question is therefore judged on a case-by-case basis.
+            \end{RpgSidebar}
+        \subsection*{Working Together}
+
+            Sometimes multiple characters can work together on an effort - in such a case, nominate a 'lead' character, and the other as a 'helper', if the helper is actually able to help (i.e. would be able to do the action on their own, or has some convincing mechanism for providing help) then the lead character performs the check with advantage. The DM judges when such help would be productive. 
+
+            If multiple people need to complete the same action, and are all assisting each other - i.e. moving the group across a fast-flowing river, or passing through a noxious swamp, the DM may ask for a group ability check. In this case, everyone makes a check individually: if at least half the group succeeds, then everyone succeeds, else everyone fails.
+
+        \subsection*{Repeated Checks}
+
+            Generally speaking, a check represents a character's best efforts to resolve an action over multiple attempts. Therefore, the general answer to "can I try again?", is "no".
+
+            The exception is if something changes to materially alter the likelihood of success. Perhaps the Cleric casts \textit{Enhance Ability}, or the barbarian attempts to simultaneously pry open the hinge, in which case the DM may allow an additional check. Combat is an exception to this rule, as the chaotic nature means the likelihood is continually in flux: you may repeatedly use an action to open a lock in combat, for example.
+
+            Sometimes the DM may counter this by allowing you to try again (or simply succeed) at the action, at the expense of some other resource, or the heightening of the danger: the lock may be open, but you wasted an hour -- or perhaps someone heard you breaking in, and the future challenges just got more challenging. 
+
+            A corollary to this is that, without an obvious physical manifestation (such as a lock not opening) characters are not aware of "rolling low". If you rolled a 3 on a perception check, your character still believes that they saw everything there was to see: they have no particular reason to call their friend over to have another look in the hopes of them rolling higher.  
+
+	
+        	\section{Heroic Inspiration}
+		The \textit{Inspiration} mechanic (distinct from Bardic Inspiration) has always been in 5th edition; it's just buried in the Dungeon Master's Guide, and with no other mechanics attached to it; as such, it gets forgotten about, even by people (like me) who lament that it gets forgotten about. 
+
+		In 5e24, they have revamped the ability a little bit, and given additional ways to grant it, so that it gets used more often. 
+
+		\begin{RpgSidebar}{Using Heroic Inspiration}
+			If you have Heroic Inspiration, you may choose to reroll any dice (including a d20, damage dice, dice resulting from healing; any dice you roll in the game). You can use this ability after rolling the first time, but before the roll is determined to be a success or failure, or any effects are applied. After rolling the new dice, you can choose which to keep. 
+	\end{RpgSidebar}
+
+		In addition to being able to use this on any dice roll (roll snake eyes on your critical-hit-sneak-attack? Heroic Inspiration that to boost your damage!), this is subtly different form rolling with advantage; you can choose to use it after rolling the dice, which makes it great if you roll a terrible number on an important roll. 
+
+		You can be awarded Heroic Inspiration in one of four ways:
+
+		\begin{itemize}
+			\item Be a human. Humans get one Heroic Inspiration whenever they finish a Long Rest 
+			\item Be a Champion Fighter. Champions get one Heroic Inspiration at the start of every combat round. 
+			\item Be friends with a Musician. The Musician Origin Feat grants Heroic Inspiration to allies. 
+			\item \textbf{Rewarded by the GM for good roleplay}
+		\end{itemize}
+
+		This last bullet point is the most nebulous (and the easiest to forget!) The GM has latitude to award you Heroic Inspiration whenever you do something, in character, which is suitably, well, heroic. It is a good catchall reward for good gameplay that doesn't have a benefit in the game. Giving money to a beggar might be something a devoted paladin would do; and so it would earn Heroic Inspiration.

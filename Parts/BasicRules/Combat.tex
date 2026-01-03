@@ -1,0 +1,223 @@
+\chapter{Combat}
+
+	\subsection*{Death Saving Throws}
+
+	When you hit 0HP, you fall \textit{unconscious}, and must begin making Death Saving Throws. At the start of each of your turns, make an ability-less saving throw, DC10. 
+
+	You keep track of the number of successes on your character sheet: if you hit 3 successes, you are 'stabilised', and remain unconscious until revived. If you hit 3 failures, you die. 
+
+	Failures can also be accrued by taking further damage whilst unconscious: taking any damage results in a failure. Critical Hits result in two failures (note that all melee attacks against *unconscious* creatures are critical hits!). Equally, a character can attempt to stabilise you using an Action to attempt a DC 10 Medicine check.
+
+	Regaining any HP whilst unconscious (stable or not) wakes you back up (though you are now prone), and resets your saving throws. 
+
+	Death Saving Throws are a rare saving throw that \textit{can} critically succeed or fail: rolling a 20 instantly grants you 1HP (thus reviving you), and a 1 gives two failures. 
+
+	\subsection*{Instant Death}
+
+	You cannot normally have negative HP, however, if you receive enough damage in a single hit that it would send you to negative your maximum HP, you die instantly, without doing saving throws. For example, a wizard with a maximum of 16HP, currently on 5HP would die instantly if they took more than 21 points of damage. 
+
+
+    \subsection*{Hit Points \& Hit Dice}
+
+	The total number of hitpoints possessed by a character is determined by their \textit{hit dice}, and their Constitution Score, which is in turn determined by your Class Levels. Every class gives Hit Dice of different sizes - Wizard hit dice are d6, whilst Barbarians are d12. 
+
+	Every time you take a level in a class, you gain one hit dice of that size. You then roll it (or take the average), and keep track of this value. The exception to this is your first Hit Die, which you do not roll: you take the maximum dice value. Your total HP is then:
+
+	\begin{center}
+	
+	\textbf{HP Maximum}  = Hit Dice Rolled + Your Level $\times$ Con Mod
+	% </font>
+	\end{center}
+
+	For example, a level 1 barbarian with 14 Con (+2) has 12+2 = 14HP. When they level up (as a barbarian), they roll their hit dice, and now have (12 + first roll) + 4 HP. Note that your Constitution modifier "backdates" - so a level 8 character that increases their constitution modifier to 16 gets the same HP as a level 8 character that had 16CON from the beginning.
+
+	\subsection*{ Temporary Hit Points}
+
+	Some effects can grant you special \textit{Temporary Hit Points} (THP). THP is tracked separately to normal HP, and has a number of caveats:
+	\begin{itemize}
+	\item  You lose THP before losing HP
+	\item  THP does not stack
+	\item  THP cannot be restored by healing
+	\item  All THP is lost on a long rest
+	\end{itemize}
+
+	However, the total number of HP + THP \textit{can} exceed your total Hit Point Maximum. It therefore acts as a buffer to you losing actual health.
+
+    Although you can take any action during combat (as normal), combat has some special actions that can be taken. Recall that on your turn, you have:
+
+	\begin{enumerate}
+		\item A single action
+		\item A single bonus action
+		\item A single `item interaction' (used for opening doors or drawing weapons) 
+		\item A Movement Action
+	\end{enumerate}
+
+
+
+\def\replaces{\textbf{replaces a single atack made as part of the Attack Action}}
+
+
+	\subsubsection*{Assess}
+
+		You can use a \textbf{bonus action} to learn if a creature is \textit{bloodied}, or to learn what their aims might be in combat. If a creature is attempting to be deceptive or hide their true intentions, they may attempt a Deception Check against your DC.
+
+	\subsubsection*{Attack Action}
+
+		This is the most common action - it lets you make a weapon attack (roll a d20 to hit vs AC). As many classes level up they gain the ability to make many `weapon attacks' with a single `Attack Action'.
+
+	\subsubsection*{Cast A Spell}
+
+		The most common action for mages -- this lets you cast a spell with a Casting Time of 1 Action. You can also take this action as a Bonus Action (but only to cast spells with a Bonus Action casting time!)
+		
+		This is \textbf{not} interchangeable with an attack -- if you can cast spells \textit{and} make multiple attacks, you cannot make one attack and then cast a spell. You also cannot cast Bonus Action spells with an Action. 
+
+		In D\&D 2024, this has been renamed to the `Magic' Action; the Magic Action is used to cast spells as well as interact with magic in a number of other ways.
+
+
+	
+
+	\subsubsection*{Clamber}
+
+		A creature may use their \textbf{movement} to climb onto a suitable part of a creature, sharing the same space. The target creature must be at least two size categories larger Whilst doing so, you must either use a climbing speed, or treat the creature as Rough Terrain (DM's discretion). Whenever the creature moves or attempts to dislodge you, the DM may call for a Strength (Athletics) check to hold on, or Dexterity (Acrobatics) check to remain balanced, else you will fall prone into a space adjacent to the creature.
+
+		Whilst climbing on a creature, you have advantage to hit them with melee attacks, and they have disadvantage to hit you.
+	
+	\subsubsection*{Dash}
+
+		You move a distance up to your speed (in addition to any distance travelled during your movement action)-- this means that you can move up to twice your movement speed per turn, at the cost of any other actions.
+
+	\subsubsection*{Disengage}
+
+		You prepare to extract yourself from combat - after taking the disengage action, you do not trigger opportunity attacks until the end of your turn.
+
+	\subsubsection*{Dodge}
+
+		You take a defensive posture -- all attacks against you have disadvantage until the start of your next turn.
+
+	\subsubsection*{Flee}
+
+		If possible, you use an \textbf{action} run away from combat, with no intention of returning. You take no attacks of opportunity in doing so, but you cannot take any actions except \textit{dash} until a new Initiative Order is established. When you decide to flee, any number of allies can use their reaction to join you in fleeing. If your opponents do not want you to flee, they may initiate a \textit{chase}. 
+
+	\subsubsection*{Grapple}
+
+		This action \replaces{}. You target a creature within 5ft of you who is no more than one size category larger than you. Using at least one free hand\footnote{2 handed-weapons can be held, but not wielded, with 1 hand}, you try to seize the target. Instead of making an attack roll, you contest a Athletics check against the target's Athletics or Acrobatics check (their choice). On a success, the target gains the \textit{grappled} condition until they break free, or you release them as an instant action. 
+		
+		The condition can be ended by someone taking an action to repeat the check, forcing the grappler and the target to move further apart than the grappler's reach, or incapacitating the grappler.
+
+
+	\subsubsection*{Help}
+
+		You provide aid to a creature within 5ft of you, giving them advantage on the next \textbf{skill check} they make.
+
+		Additionally, you can help them with an \textbf{attack roll} by distracting the enemy, however, in that case you must be within 5ft of the enemy, rather than your ally. 
+
+	\subsubsection*{Hide}
+
+		You attempt to get out of sight, and take advantage of the \textit{unseen attacker} rules (advantage to hit, people can't hit you until they take the \textit{search} action). You can't hide in plain sight -- you have to break eyeline first, and recall the `eyes everywhere' rule earlier in this section.
+
+	\subsubsection*{Ready}
+
+
+		When you take the Ready Action, you declare the action you are holding (`I want to shoot the dragon'), and what you are holding it for (the `trigger'). The trigger can be anything your character can see or observe (``when the dragon comes into range of my bow''), but not something which exists only within the mechanics of the game (``when I drop to 14 HP'').
+
+		If the trigger occurs before the start of your next turn, you \textit{may} then expend your Reaction to take the action. However, if you choose not to take it, you lose your Held Action. The action occur instantly \textit{after} the trigger happens, and so cannot be used to interrupt an action - you can pull a lever when someone steps onto a trapdoor, but cannot interrupt a spell by declaring the trigger to be `when they \textit{start} to cast a spell' or `when the archer knocks an arrow'.
+
+		There are some additional restrictions:
+		\begin{itemize}
+			\item \textbf{Attacks:} If you hold an attack, you can make only a single weapon attack, even if you have an \textit{extra attack} feature.
+			\item \textbf{Spells:} When you Ready a Spell, you \textit{cast} it at the moment of the Ready action, expending the spell slot. Holding a spell in this fashion takes \textit{concentration}. If you do not take the trigger, or your concentration is broken, then you lose the spell slot. \textit{Counterspelling} a held spell can only occur during the original \textit{Readying}.
+		\end{itemize}
+
+	\subsubsection*{Search}
+
+		You look around the area for something (usually making an Investigation/Perception check). You might be looking for an object, or locating a hidden foe.
+
+	
+
+	\subsubsection*{Shove}
+
+		This \replaces{}. You target a creature within range of your melee weapon who is no more than 1 size category larger than you. Instead of making an attack roll, you contest a Athletics check against the target's Athletics or Acrobatics check (their choice). On a success, you either push the target 5ft away from you in any direction, or knock them prone.
+
+	
+	\subsubsection*{Use an Object}
+
+		Drinking a Potion, using a magic wand, throwing a grenade -- unless otherwise specified, using your equipment falls under this action, and you follow the rules for that item.
+
+
+
+
+	\section*{Potions}
+
+		In 5e14, Potions had to be drunk as a full Action. In 5e24, this has been reduced to a Bonus action. I will use the following rules for drinking a potion:
+
+		\begin{itemize}
+			\item \textbf{As a bonus action} you may consume a potion yourself (and roll for any effects that it might have).
+			\item \textbf{As a full action} you may administer a potion to another creature (and roll); or you may consume the potion yourself and gain the maximum possible benefit from it.
+		\end{itemize}
+		
+		The Thief Rogue ability \textit{fast hands} allows Rogues to drink potions without rolling, or apply them to others, as a bonus action.
+
+
+	\section{Conditions}
+
+		The majority of conditions are exactly as they appear in the 5e14 Handbook, the following conditions have been modified:
+
+		\begin{RpgFeat}{Invisible}
+
+			Invisible is a general effect which means that you cannot be seen by an opposing party - not necessarily that you are magically invisible. Whilst Invisible, you gain the following benefits:
+
+			\subparagraph*{Surprise} If you are Invisible when you roll Initiative, you have Advantage on the roll.
+
+			\subparagraph*{Concealed} You aren't affected by any effect that requires its target to be seen unless the effect's creator can somehow see you. Any equipment you are wearing or carrying is also concealed.
+		
+			\subparagraph*{Attacks Affected} Attack rolls against you have Disadvantage, and your attack rolls have Advantage. If a creature can somehow see you, you don't gain this benefit against that creature.
+		\end{RpgFeat}
+
+        \begin{RpgFeat}{Invisible}
+            
+			Exhaustion is a measure of how tired a character is. Unlike most conditions it is measured in \textit{levels} which are cumulative. When a new condition imposes Exhaustion on a character, increase your exhaustion level by one. 
+
+			You suffer the following penalties whilst exhausted:
+
+			\subparagraph*{Check Penalty} You suffer a penalty to all checks, attack rolls and saving throws equal to twice your Exhaustion Level.
+
+			\subparagraph*{Speed Penalty} Your speed is reduced by 5ft for every level of exhaustion.
+
+			\subparagraph*{Death} If you ever have 6 levels of Exhaustion, you die.
+
+			Whenever you complete a Long Rest, you remove one level of Exhaustion. If this reduces you Exhaustion level reaches zero, you lose this condition.
+
+        \end{RpgFeat}
+
+\section{Dual Wielding}
+
+		A character may choose to wield two weapons; this is known as \textit{Two Weapon Fighting}. A character can only engage in Two Weapon Fighting if:
+
+		\begin{itemize}
+			\item They are holding two weapons with the \textit{Light} property (These are: Club, Dagger, Handaxe, Light Hammer, Sickle, Scimitar, Shortsword, Hand Crossbow). 
+			\item They are not holding a shield
+		\end{itemize}
+
+		If you meet these criteria, when you take the Attack action on your turn you may additionally take a Bonus Action to make a single additional attack. When you make this attack, you \textbf{do not add your ability modifier to the damage}. 
+		
+		\begin{RpgTip}{}
+			\subparagraph{An Example} A character with +3 strength and a +2 proficiency bonus would therefore roll 1d20+5 to hit on the first attack and (if using a shortsword), deal 1d6 + 3 damage. On their bonus action they would again roll 1d20 +5 to hit, but would only deal 1d6 damage. Any other damage modifiers, such as those from a Barbarian's rage, a Rogue's sneak attack or a Ranger's Hunter's Mark do still apply.
+		\end{RpgTip}
+		Two Weapon Fighting trades defence (wearing a shield) and big weapons for the ability to make additional small attacks. This is most beneficial for classes which get to add bonuses to each attack (i.e. Barbarians and Rangers) or where making an additional attack can be the difference between doing huge damage, or no damage (i.e. Rogues).
+
+		A notable thing to consider is that you only get one free 'item interaction' per turn: if you are ambushed or otherwise enter combat without your weapons drawn, on your first turn you may only draw one of your two weapons. This is fixed with the Two Weapon fighting style (see below).
+
+\section{Legendary Defiance}
+
+		Legendary Resistance is a necessary, but often un-fun part of the game, needed to correct the inherent imbalance of a large party against a single opponent which often leads terrifying foes like Dragons to be curbstomped in a matter of moments. 
+
+		The original mechanic permitted the DM to simply say 'no' to a spell effect that they did not like (i.e. turning the dragon into a pumpkin on round 1). This was unfun -- but the alternative (the dragon is now a pumpkin) is also unfun.
+
+		The Legendary Resistance trait has instead been replaced by the following Legendary Action:
+		\begin{RpgTip}{}
+			\subparagraph*{Legendary Defiance} If the creature is subject to an ongoing effect which could be negated by a successful saving throw (either when the effect first started, or on subsequent turns), the creature repeats that saving throw against the original DC. On a success, the effect is ended. If multiple such effects are ongoing, the creature must choose which effect to repeat.
+
+			For the purposes of the repeated saving throw, the creature ignores the effect which is being defied and uses its normal modifiers, plus any other modifiers currently affecting it from different effects.
+		\end{RpgTip}
+		This permits spells to have a temporary effect, and also force the opponent to use Legendary Actions that might otherwise have been spent on harming other players, escaping combat or healing themselves -- thus the spell did have an effect and was not wasted; but did not end the combat entirely.
+

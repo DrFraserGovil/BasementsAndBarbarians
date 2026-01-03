@@ -1,0 +1,523 @@
+\chapter{Species}\label{S:Species}
+
+
+	\newcommand\species[4][]
+	{
+		\section{#2}
+
+		\subsection*{Description}
+
+		{\small #3}
+
+
+		\begin{center}
+			#1
+		\end{center}
+
+		\subsection*{Abilities}
+
+		
+		#4
+		
+
+		% \newpage
+% \columnbreak
+	}
+
+	\newcommand\subspecies[3]
+	{
+		\subsubsection*{#1}
+		{\it \small  #2}
+
+		#3
+	}
+	\newcommand\innateSpells[3]
+	{
+		You gain the following innate spells
+		\begin{RpgTable}{lX}
+		Level & Spells
+		\\
+		1 & #1
+		\\
+		3 & #2
+		\\
+		5 & #3
+		\end{RpgTable}
+	}
+	\def\image{\includegraphics[width=\linewidth,height=0.6\linewidth,keepaspectratio=true]{Images/Species/Aarakocra}}
+	\species[\image]{Aarakocra}
+	{
+		The Aarakocra are bird-folk -- though upright and bipedal, their fingers are more akin to talons, they have feathered wings erupting from their back and their faces are beaked and birdlike. They are almost unique amongst the peoples of the Confluence in being significantly more at home soaring through the skies than they are on land; flight being a daily fact of life for the Aarakocra.
+
+		Because of this, Aarakocra `technology' seems remarkably primitive to much of the rest of the world; metal is often too heavy to haul up the cliffsides, and so they rely on wood and bone with which to fashion their tools; Aarakocra are deeply offended when it is suggested that metalworking might be a superior skill; since they believe anything which would compromise their freedom to fly is worthless.
+	}
+	{
+		\subparagraph*{Basics} You have a lifespan of 45 years, your size is Medium (around 5' 5 on average) and you have a walking speed of 20ft.
+
+		\subparagraph*{Wings} You have a flying speed of 40ft. You lose this flying speed when you wear medium or heavy armour, or wield a weapon with the Heavy property. 
+
+		Flying in this fashion requires Concentration (as if casting a spell). Should you lose Concentration, you fall prone.
+
+		\subparagraph*{Talons} Your unarmed strikes deal 1d6 + strength modifier slashing damage. 
+
+		\subparagraph*{Wind Rider} You learn the \textit{gust} cantrip. When you reach 3rd level, you may cast \textit{gust of wind} without expending a spell slot; Constitution is your spellcasting statistic for this spell.
+	}	
+
+
+	\def\image{\includegraphics[width=\linewidth,height=0.7\linewidth,keepaspectratio=true]{Images/Species/Aasimar}}
+	\species[\image{}]{Aasimar}
+	{
+		Aasimar are the inheritors of a Celestial legacy, bubbling to the surface and overwriting their other traits, the remnants of a Celestial touch at some point in the distant past. 
+		
+		Normally born to completely normal parents of one of the other species, the Aasimar appear as uncommonly beautiful individuals, often glowing with an inner radiance; their eyes replaced with a soft golden sheen,. Some Aasimar take up the divine mantle which has been handed them, becoming a beacon of the holy, adrift in the mortal world -- fighting against evil, and spreading the gospel of their faith. Others resent their inheritance, and rebel -- sometimes falling into evil and darkness -- as they try to establish an identity for themselves, outside of the plans the Gods may have for them.
+	}
+	{
+		\subparagraph*{Origins} Choose another Species to have been born into. You gain that species' appearance and \textit{basic} traits.
+		
+		\subparagraph*{Celestial Heritage} You have resistance to necrotic damage and radiant damage.
+
+		\subparagraph*{Light Bearer} You know the light cantrip. You have darkvision out to 60ft. 
+
+		\subparagraph*{Heavenly Revelation} As a bonus action, choose a creature you can see within 30ft of you. Choose one of the following options:
+
+		\begin{itemize}
+			\item \textbf{Be Not Afraid} The creature gains temporary hit points equal to half your level (rounded up). If it has the frightened condition, it may make another save (equal to the original save DC) to remove the effects.
+			\item \textbf{Fear Me} The creature must make a Wisdom Saving Throw (DC 8 + Proficiency Bonus + Charisma Modifier), or become frightened of you for one minute. 
+		\end{itemize}
+
+		You can use this ability a number of times equal to your Proficiency Bonus, regaining all expended uses when you finish a long rest. 
+
+	}
+
+	\def\image{\includegraphics[width=\linewidth,height=0.9\linewidth,keepaspectratio=true]{Images/Species/Dragonborn}}
+
+	\species[\image]{Dragonborn}
+	{
+		Dragonborn are tall, humanoid lizards, originally created by the True Dragons `in their own image' to act as slaves. Dragonborn have long since earned their freedom and have forged a valued part in most modern societies. 
+		
+		Although they have lifespans similar to humans, the memory of their original enslavement runs deep, and causes Dragonborn to swing between two extremes: they either oppose slavery with all of their heart; or they believe that it is a natural part of a being's existence, and that it is not only acceptable, but mandated by the gods, to impose it on others.
+
+		Although the dragonborn were once split into distinct lineages, each inheriting the elemental affinity (and lustrous colour) of the dragon who owned their clan, there has been such a long period of intermingling that the Dragonborn are now more of a mongrel; the elemental affinity often, but not always, follows familial lines, and although there tends to be a hint of colour to their scales betraying their lineage, most dragonborn have scales of a muted bronze colour. 
+	}
+	{
+		\subparagraph*{Basics}  You have a lifespan of 70 years, growing to maturity in just 10 years. Your size is Medium (around 6' 5 on average) and you have a walking speed of 30ft.
+
+		\subparagraph{Draconic Inheritance} All Dragonborn have scales coloured after one of the True Dragons. This often runs in families, but long-dormant genes sometimes flare up. You choose from the following:
+		\begin{RpgTable}{lXXX}
+			Colour & Category & Element & Shape
+			\\
+			Black & Chromatic & Acid & 30ft Line
+			\\
+			Blue & Chromatic & Lightning & 30ft Line
+			\\
+			Green & Chromatic & Poison & 30ft Line
+			\\
+			Red & Chromatic & Fire & 30ft Line
+			\\
+			White & Chromatic & Cold & 30ft Line
+			\\
+			Brass & Metallic & Fire & 15ft Cone
+			\\
+			Bronze & Metallic & Lightning & 15ft Cone
+			\\
+			Copper & Metallic & Acid & 15ft Cone
+			\\
+			Gold & Metallic & Fire & 15ft Cone
+			\\
+			Silve & Metallic & Cold & 15ft Cone
+		\end{RpgTable}
+
+		\subparagraph{Draconic Resistance} You have resistance to the damage type associated with your Draconic Inheritance.
+
+		\subparagraph{Breath Weapon} When you take the Attack action on your turn, you may replace one of your attacks with an exhalation of energy. The damage type and the shape of the effect is determined by your Draconic Inheritance. Those caught in the effect take damage, which is halved on a successful Dexterity saving throw (DC 8 + CON + Proficiency Bonus) or take damage. The damage dealt is:
+		\begin{itemize}
+			\item 1d10 (levels 1-5)
+			\item 2d10 (levels 6-11)
+			\item 3d10 (levels 12-17)
+			\item 4d10 (levels 18+)
+		\end{itemize} 
+		You can use this ability a number of times equal to your Proficiency Bonus, and recover all uses when you finish a short rest.
+
+		\subparagraph*{Familial Power} You gain an additional ability if your \textit{Inheritance} is from the Metallic or Chromatic family. You may use this ability once per long rest.
+
+		\subsubsection{Chromatic}
+			
+			\emph{\textbf{Dragon's Roar}} all creatures within 60ft must make a Wisdom Saving Throw (using your Breath DC). On a failure they become \textit{Frightened}. They may repeat this saving throw at the end of each of their turns, ending the effect on a success.
+		\subsubsection{Metallic}
+			
+			\emph{\textbf{Repulsion Breath}} Each creature in a 30ft cone must succeed on a Strength Saving Throw (against your Breath DC) or be pushed to the end of the cone.
+		
+	}
+
+	\def\image{\includegraphics[width=\linewidth,height=0.8\linewidth,keepaspectratio=true]{Images/Species/Dwarf}}
+	\species[\image]{Dwarf}
+	{
+		The common myths around dwarves holds that they are short, angry drunkards obsessed with gold. This is, generally, untrue. Dwarves are certainly shorter and stockier than humans, but there are many humans both shorter and stockier than the tallest and most slender dwarves. 
+		
+		The Dwarven people are not innately attuned to mines or the underground: they mostly live underground as a result of the various Filters killing off the surface dwellers; living underground has merely proven an effective survival strategy -- although the end result is indeed a larger number of dwarves living below the surface than above it. This is the defining quality of Dwarves, they are, fundamentally, \textit{survivors}, priding themselves on their ability to weather any storm.
+
+		The `drunken' myth is simply a misunderstanding arising from the potency of dwarven alcoholic beverages - their beer is approximately as strong as neat whiskey. In fact, Dwarves are supremely resistant to poisons -- these potent beverages are barely enough to leave them pleasantly tipsy; getting drunk for a dwarf is actually rather difficult.
+
+		Dwarves live slightly longer lives than humans -- up to around 150 years old -- but do not experience senility or frailty as they age; a dwarf of 140 is as sprightly as a 20 year old.
+	}
+	{
+		\subparagraph*{Basics}  You have a lifespan of 150 years, but do not experience old age. Your size is Medium (around 5' on average) and you have a walking speed of 30ft.
+
+		\subparagraph*{Darkvision} You have Darkvision with a range of 120 feet.
+
+		\subparagraph*{Dwarven Resilience} You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition.
+
+		\subparagraph*{Dwarven Toughness} Your Hit Point maximum increases by 1, and it increases by 1 again whenever you gain a level.
+
+		\subparagraph*{Dwarven Dwellings} Culturally, Dwarves define themselves into two camps -- the Surface Dwellers (sometimes called `Hill Dwarves') and the Stone Dwellers (sometimes called `Mountain Dwarfs'). Choose which of these you fall ito.
+
+			\subsection*{Surface Dweller}
+
+				{\it The vast majority of Dwarves in civilisation are Surface Dwellers; even if they spend time below ground, they do so more out of convenience than necessity.
+
+				Surface Dwarfs are generally renowned as artisans and merchants across toe Confluence; their craftsmanship known across the world.}
+
+				\subparagraph*{Artisan's Flair} You gain proficiency with two artisan's tools, and Expertise in an artisan's tool you have proficiency in.
+
+			\subsection*{Stone Dweller}
+
+				{\it Although there are exceptions, the Stone Dwellers are seen as eccentric kooks who are permanently waiting for the world to end, and so refuse to ever leave their underground fortresses. }
+
+				\subparagraph*{Stonecunning} As a Bonus Action, you gain Tremorsense with a range of 60 feet for 10 minutes. You must be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked.
+			
+				You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+	}
+	\def\image{\includegraphics[width=\linewidth,height=0.8\linewidth,keepaspectratio=true]{Images/Species/Elf}}
+	\species[\image]{Elves}
+	{
+		Elves are longer lived humanoids, typically around 5ft in height and possessing preternatural beauty and grace. Elven culture has long held that they are in fact a fallen species of Celestial, and not native to the Confluence. 
+
+		The result is something of an ingrained superiority complex which has resulted in several attempts to dominate the globe, most notably by the group who call themselves the \textit{High Elves}. A large minority of elves have eschewed this philosophy, instead trying to 
+		
+		
+		and instead tried to emphasise their connection to the Confluence rather than to the heavens; often manifesting as a 'love of nature', hence gaining the name \textit{Free Elves}, though they're as likely to be found in large cities as in scorching deserts.
+	}
+	{
+		\subparagraph*{Basics} You have a lifespan of up to 500 years, growing to maturity over 80 years. Your size is medium (5' 2 on average), and your walking speed is 30ft. 
+
+		\subparagraph*{Darkvision} You have darkvision out to 60ft.
+
+		\subparagraph*{Fey Ancestry} You have Advantage on saving throws you make to avoid or end the Charmed condition.
+		
+		\subparagraph*{Keen Senses} You have proficiency in the Insight, Perception, \textbf{or} Survival skill, chosen when you make your character.
+
+		
+		\subparagraph*{Trance}
+			You don't need to sleep, and magic can't put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness.
+
+		\subparagraph*{Elven Lineage} Your character is either a High Elf, or a Free Elf, gaining the associated benefits.
+		
+		\subspecies{High Elves}
+		{
+			The High Elves are a cultural group who believe in the innate superiority of the Elven Species; that they are a fallen form of Celestial who have had their immortality and heavenly existence stolen from them. 
+
+			High Elves are generally obsessed with furthering their knowledge of the Arcane, and undertakings which will further the goal of Elven Supremacy.
+		}
+		{
+			\subparagraph*{Fanatical Belief} When you succeed on a saving throw against the charmed or frightened condition, you gain Heroic Inspiration.
+
+			\subparagraph*{High Elf Magic} 
+			\innateSpells{Prestidigitation}{Detect Magic}{Misty Step}
+		}
+		\subspecies{Free Elves}
+		{
+			Not all Elves follow the fundamentalist teachings of the High Elves, and have instead tried to find a different path, a different means of defining themselves and their cultures. There are myriad forms of Free Elf, from the Wood Elves (who value the natural world and the forest), the Sun and Moon elves (who worship the opposing forces of Light and Shadow), the Star Elves (who draw inspiration from the majesty of the cosmos), and the City Elves (who have all but abandoned any notion of `elf-ness' and define themselves wholly by their home nation).
+		}
+
+			\subparagraph*{Strider} Your base speed is 35ft
+
+			\subparagraph*{Free Elf Magic}
+			
+			\innateSpells{Druidcraft \textit{or} Guidance}{Longstrider \textit{or} Jump}{Pass Without a Trace}
+	}
+	\def\image{\includegraphics[width=\linewidth,height=0.9\linewidth,keepaspectratio=true]{Images/Species/Genasi}}
+	\species[\image]{Genasi}
+	{
+		Like the Aasimar and the Tieflings, the Genasi are \textit{planetouched} -- individuals whose ancestry has been influenced by a being from beyond the Confluence. The Genasi are those who have been influenced by the Primordials from the Elemental Planes, most usually one of the Genies. Unlike the other planetouched, however, the Genasi genes do not bubble to the surface at random, instead passing reliably along familial lines. 
+		
+		Genasi can often pass for human at a distance, but on closer inspection, their elemental nature is evident: earth genasi have dry, dusty skin and dense, rocklike bones, the red hair of a fire genasi waves and shakes like a bonfire, water genasi are constantly drenched in perspiration, and the air genasi seem to move without entirely touching the ground.
+	}
+	{
+		\subparagraph*{Basics} You have a lifespan of around 100 years, maturing as a normal human would. Your size is medium (average 5' 6), and your speed is 30ft.
+
+		\subparagraph*{Primordial Ancestor} Each genasi can trace their lineage back to one of the elemental planes. Choose one of the following options.
+
+		\subspecies{Air Genasi}{
+			Descended from one of the Djinni or otherwise influenced by the Elemental Plane of Air, Genasi of this heritage move like mist, floating on their air like a dancer. They are frequently nomadic, never staying in one place too long.
+		}{
+			\subparagraph*{Lightning Resistance} You are resistant to lightning damage
+
+			\subparagraph*{Unending Breath} You can hold your breath indefinitely
+
+			\subparagraph*{Light Step} Your movement speed increases to 35ft
+
+			\subparagraph*{Wind Rider} You can cast \textit{Levitate} on yourself without expending a spell slot. You may do this a number of times equal to your proficiency bonus.
+		}
+
+		\subspecies{Earth Genasi}{
+			Descended from one of the Dao or otherwise influenced by the Elemental Plane of Earth, Genasi of this heritage have skin like baked earth and eyes like precious gems. They are frequently found in underground cities or in mining settlements, using their expertise to earn great riches.
+		}{
+			\subparagraph*{Roots of the Earth}{Whilst standing on solid ground, you cannot be moved against your will}
+
+			\subparagraph*{Earth Walk} You can move across difficult terrain made of earth or stone without expending extra movement.
+
+			\subparagraph*{Stoneskin} You have resistance to piercing damage from non-magical sources. 
+		}
+
+		\subspecies{Fire Genasi}{
+			Descended from one of the Efreeti or otherwise influenced by the Elemental Plane of Fire, Genasi of this heritage often have flame red hair which seems to flicker of its own accord; their skin is often hot to the touch and their personalities reflect the fickle nature of fire; their emotions changing seemingly without cause.}{
+				\subparagraph*{Fire Resistance} You have resistance to fire damage.
+
+				\subparagraph*{Darkvision} You have darkvision out to 60ft.
+
+ 				\subparagraph*{Inner Fire} You learn the \textit{produce flame} cantrip. Constitution is your casting statistic for this spell. Whenever you deal fire damage, deal additional damage equal to your proficiency bonus.
+			}
+
+		\subspecies{Water Genasi}{
+			Descended from one of the Marid or otherwise influenced by the Elemental Plane of Water, Genasi of this heritage often seem perpetually soaked, their hair plastered to bluish, dewy skin. Water Genasi are often found amongst Tritons, where they have found a great kinship; renowned for their great elegance, they often find work as dancers or gymnasts.}
+			{
+				\subparagraph*{Amphibious} You gain a swim speed of 30ft, and can breathe both air and water. 
+
+				\subparagraph*{Dilution} You have resistance to your choice of acid or poison damage.
+
+				\subparagraph*{Ocean's Flow} You learn the \textit{Acrobat} fighting style. 
+			}
+	}
+	\def\image{\includegraphics[width=\linewidth,height=0.9\linewidth,keepaspectratio=true]{Images/Species/Goblin}}
+	\species[\image]{Goblins}
+	{
+		For many centuries, Goblins have been considered little more than pests and vermin to be eradicated on sight. This is not helped by their rapid maturity, prodigious rate of reproduction, and proclivities for stealing everything not nailed down.
+		
+		Slowly, however, this instinctive revulsion to these pig-nosed little humanoids has been revealed to be little more than prejudice -- Goblins are fully sentient creatures, though they do possess a chaotic streak and a mistrust of authority -- perhaps understandable given the slaughter that has been perpetrated on them. 
+	}
+	{
+		\subparagraph*{Basics} You have a lifespan of 50 years, agin to maturity in a single year. You size is small (4' average) and you have a movement speed of 30ft.
+
+		\subparagraph*{Darkvision}{You gain darkvision out to 30ft}
+
+		\subparagraph*{Fury of the Small} When cause a creature of a larger size category than you to take damage, you deal additional damage equal to your Proficiency Bonus. You can deal this additional damage only once per turn.
+
+		\subparagraph*{Nimble Escape} You can take the disengage or Hide action as a bonus action. If you have an ability (such as the Rogue's Cunning action or the Monk's Step of the Wind) which would let you do this already, you may instead take \textbf{both} disengage and hide actions as a bonus action.
+	}
+
+	\def\image{\includegraphics[width=\linewidth,height=0.9\linewidth,keepaspectratio=true]{Images/Species/Goliath}}
+	\species[\image]{Goliaths}
+	{
+		The Goliaths are giantkin from the cold northern reaches. Hardy survivalists who have adapted to these frigid climes, they are often very severe and reserved individuals; their lives being short and brutal -- 40 is considered ancient by Goliath standards. 
+
+		Goliaths are typically nomadic wanderers, who revere the ways of their ancestors -- their 8ft bodies often covered with tattoos which speak to the great deeds performed by their ancestors. Many Goliaths go out into the world to adventure and earn a name worthy of being tattooed onto their descendants.
+	}
+	{
+		\subparagraph*{Basics} You have a theoretical lifespan of 100 years, but 40 is considered old. Your size is at the upper edge of medium (8'), and you have a movement speed of 30ft.
+
+		\subparagraph*{Little Giant} You count as Large when considering carrying capacity and grappling.
+
+		\subparagraph*{Natural Athlete} You have proficiency in the Athletics Skill
+
+		\subparagraph*{Mountain Born} You have resistance to cold damage
+
+		\subparagraph*{Stone's Endurance} When you take damage, you can use your reaction to roll a d12. Add your Constitution modifier to the number rolled and reduce the damage by that total.
+
+		You can use this trait a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+	}
+	\def\image{\includegraphics[width=\linewidth,height=0.9\linewidth,keepaspectratio=true]{Images/Species/Gnome}}
+	\species[\image]{Gnomes}
+	{
+		Often confused for their cousins, the Halflings, the Gnomes are a small race of peoples - it is an exceptionally tall Gnome who reaches the waist of a human. In this small package, however, is packed all the joy and mischievousness of the larger peoples of the Confluence: most Gnomes truly love life, finding joy in every aspect. They hum and whistle as they go to work, and they sing and dance when work is over; it is truly a rare gnome who is grumpy or angry towards anyone except those who have given them a serious grievance. 
+
+		Whilst many Hill Dwarves are renowned craftsman; they generally go about their business with a grim purpose, excelling in their craft out of necessity, drive and a sheer stubbornness of will. Gnomes, however, are renowned not only for the quality of their work, but the sheer joy that they extract from excelling, from learning a new skill, and going about their daily lives. 
+
+		Because they often suffer from wanderlust, gnomes are found in all corners of the Confluence - driven to explore and find new homes, new friends and new skills -- all for the sheer joy of it.
+		
+		% they can become expert craftsmen. Many Gnomes enjoy working with their hands; from weaving together branches into enormous living nests in the deep forests, to smithing and crafting complex items; wherever they find themselves, Gnomes are expert craftsman, adapting themselves to fit the situation. It is therefore no surprise that (aside from a general joie de vivre) no two Gnome societies - or even gnome houses! - are alike, the mountain-dwelling deep gnomes probably have more in common with the dwarves than their forest dwelling siblings - and those who live in cities have a culture and architecture unique to themselves.
+
+		% Gnomes are therefore common all across the confluence, partly due to their valued craftsmanship, but also because many Gnomes enjoy going on adventures and exploring the many joys the world has to offer. 
+	}
+	{
+		\subparagraph*{Basics} You have a lifespan of around 150 years, growing to maturity by around 30. You have a small size (3' on average) and have a movement speed of 25ft.
+
+		\subparagraph*{Gnome Cunning} You have advantage on all Intelligence, Wisdom, and Charisma saving throws against magic.
+
+		\subparagraph*{Gnomish Community} Because of their fickleness and joy of experimenting, no two Gnomish societies are alike; however two broad categories can be drawn: choose either a Forest Gnome or a Rock Gnome.
+
+		\subspecies{Forest Gnome}{
+			Typically heavily influenced by elven or halfling societies, Forest Gnomes have learned to live in harmony with nature, turning their prodigious talents to talking to the beasts, and working with the land. 
+		}
+		{
+			\subparagraph*{Natural Illusionist} You know the Minor Illusion cantrip (intelligence is your casting statistics for it)
+
+			\subparagraph*{Speak with Small Beasts} Through sounds and gestures, you can communicate simple ideas with Small or smaller beasts. 
+
+		}
+		\subspecies{Rock Gnome}{Typically heavuly influenced by human or dwarven cultures, Rock Gnomes are usually heavily industrialised, specialising in the development of technology and the artificing arts; Rock Gnomes are renowned across the world for their ability to meld magic and clockwork together into a cohesive whole -- as well as their love for high explosives.}{
+			\subparagraph*{Artificer's Lore}{You have advantage on any check required to decipher, manipulate or uncover the purpose of unknown magic, technology, or alchemical substances.}
+
+			\subparagraph*{Tinker}{ou have proficiency with tinker's tools. Using those tools, you can spend 1 hour and 10 gp worth of materials to construct a Tiny clockwork device (AC 5, 1 hp). The device ceases to function after 24 hours (unless you spend 1 hour repairing it to keep the device functioning), or when you use your action to dismantle it; at that time, you can reclaim the materials used to create it. You can have up to three such devices active at a time.
+
+			When you create a device, choose one of the following options:
+			\begin{itemize}
+				\item Clockwork Toy.
+			
+				This toy is a clockwork animal, monster, or person, such as a frog, mouse, bird, dragon, or soldier. When placed on the ground, the toy moves 5 feet across the ground on each of your turns in a random direction. It makes noises as appropriate to the creature it represents.
+				\item Fire Starter
+				
+				The device produces a miniature flame, which you can use to light a candle, torch, or campfire. Using the device requires your action.
+
+				\item Music Box
+				
+				When opened, this music box plays a single song at a moderate volume. The box stops playing when it reaches the song's end or when it is closed.
+			\end{itemize}
+			}
+
+		}
+	}
+	
+	\def\image{\includegraphics[width=\linewidth,height=0.7\linewidth,keepaspectratio=true]{Images/Species/Halfling}}
+	\species[\image]{Halflings}
+	{
+		Often called `hobbits'\footnote{Though not where the Tolkien estate can hear you}, Halflings are another diminutive race of peoples. Visually very similar to the Gnomes, the Halflings are distinguished by their more rotund bodies, their rounded ears, and their exceptionally hairy feet. 
+
+		Almost all of Halfling society is about seeking comfort and pleasure; a halfling without their creature comforts is a grumpy halfling indeed. As a people, they have an almost preternatural ability to make anywhere they find themselves into a home - leave a halfling alone in an empty room, and you'll come back to a roaring fireplace and a comfy chair. 
+
+		Halflings are generally very affable and kind, willing to share their homes and offer aid to those who ask for it, and they are easily moved to pity. Halfling friendships are forged in seconds, and last for lifetimes - they are renowned for being steadfast and loyal allies in times of needs. They have therefore been integrated into many different cultures across the Confluence - aside from Humans, they are perhaps the most widespread peoples. 
+	}
+	{
+		\subparagraph*{Basics} You have a lifespan of around a 100 years. Your size is small (typically 3' 5) and you have a walking speed of 25ft.
+
+		\subparagraph*{Lucky} When you roll a 1 on an attack roll, ability check, or saving throw, you can reroll the die and must use the new roll.
+
+		\subparagraph*{Brave} You have advantage on saving throws against being frightened. 
+
+		\subparagraph*{Halfling Nimbleness} 	You can move through the space of any creature that is of a size larger than yours.
+
+		\subparagraph*{Naturally Stealthy} You can attempt to hide even when you are obscured only by a creature that is at least one size larger than you.
+	}
+
+	\def\image{\includegraphics[width=\linewidth,height=0.9\linewidth,keepaspectratio=true]{Images/Species/Humans}}
+	\species[\image]{Humans}
+	{
+		Humans are just about the most populous people on the Confluence, having spread to every single corner of the World. 
+
+		The defining quality of humanity is not their affinity for one skill or another; in fact, for any given skill the average human is probably worse than the average dwarf, or the average elf and so on. Rather, humanity is defined by its extremes, its adaptability and flexibility. Although 99\% of humans are worse artists than the average elf, the best artist alive is, almost always, a human. Similarly, the best swordsman, the best mage and the best actor -- humans are diamonds in the rough, looking to find that one small niche where they excel.
+	}
+	{
+		\subparagraph*{Basics} You have a lifespan of around 100 years. You are medium (5' 6 on average) and have a movement speed of 30ft. 
+
+		\subparagraph*{Resourceful} At the end of every Long Rest, you gain one \emph{Heroic Inspiration}.
+
+		\subparagraph*{Skillful} You gain proficiency in one skill of your choice.
+
+		\subparagraph*{Versatile} You choose another Origin Feat of your choice.
+	}
+	\def\image{\includegraphics[height=0.5\paperwidth,keepaspectratio=true]{Images/Species/Orc}}
+	\species[\image]{Orcs}
+	{
+		On the outside, the Orcs are easily the most monstrous race of peoples common across the confluence; they are large - up to 7ft tall - hairy and with two wicked fangs protruding from their lower jaw, curving upwards, even when their mouth is closed.
+
+		In the deep past, the Orcish people were a violent and brutal people, feared and hated across the Confluence. The actions of Saint Gruumsh during the Necrotic Cycle, however, saw a turning point in the Orcish philosophy. The tenets of Gruumsh dictate that, Orcs should be peaceful, Orcs should never give in to their inner instincts. Orcs should always be aware of themselves, and their relations to others.
+
+		Orcs are therefore a deeply spiritual and introspective people, restrained in all things. Though they are often hot-tempered and emotional in their youth, they mellow as they age, with every action being thought through and considered.
+
+		Although many orcs reject using violence as their ancestors did, they hold the First Proclamation of Gruumsh close to their heart: \textit{A good Orc should not wage war, but may defend their peace with force}. The followers of Gruumsh may frown upon violence, but are not afraid to use it when needs must.
+
+		As a result, the once feared people have largely been welcomed into civilised society: though not as common a sight as humans, elves, dwarves and halflings, Orcs are found across the world, and are often seen as valuable sources of wisdom and insight.
+	}
+	{
+		\subparagraph*{Basics} You have a lifespan of around 80 years, growing to maturity by mid-teens. Your size is medium (6' on average) and your movement speed is 30ft. 
+
+		\subparagraph*{Powerful Build} You count as one size larger when determining carrying capacity and grappling. 
+
+		\subparagraph*{Primal Reflexes} You have advantage on opportunity attacks. If the attack misses, you may move up to half your speed towards your target's new location.
+
+		\subparagraph*{Inner Wisdom} You have proficiency in the Insight skill. 
+
+		\subparagraph*{Rebuke the Violent} When a creature deals damage to you or an ally you can see within 30ft, you may rebuke the attacker, dealing psychic damage equal to your proficiency modifier. A creature is immune to this damage if you or your allies have taken offensive action (with a weapon attack or spell) against them in the past 24 hours.
+	}
+
+	\def\image{\includegraphics[width=\linewidth,height=0.9\linewidth,keepaspectratio=true]{Images/Species/Tabaxi}}
+	\species[\image]{Tabaxi}
+	{
+		Catlike humanoids -- possessing a thick layer of fur, catlike eyes and a prehensile tail -- hailing from Anzor, the tabaxi are an intensely curious peoples, and thus they rarely stay in one place for long, preferring the novelty of new lands to the comfort of the familiar. As a result, the tabaxi have split apart into a nomadic diaspora - their propensity for sticking their (adorable) noses into the most dangerous places in the world have meant that -- although they breed in litters of dozens -- the number of Tabaxi on the Confluence are always relatively small, despite their wide distribution.
+
+		The presence of Tabaxi is generally seen as a bad omen, their reputation for riling up ancient evils, activating hidden curses and discovering long-buried secrets precedes them, and more than a few shops have been known to board up their shopfronts when Tabaxi arrive in town, knowing that the demonic hoard they angered last week will not be far behind.
+	}
+	{
+		\subparagraph*{Basics} You have a lifespan of around 60 years, your size is medium (5' 6 on average) and you have a 30ft movement speed.
+		
+		\subparagraph*{Cat's Claws} Your unarmed strikes deal 1d6 + strength slashing damage.
+
+		\subparagraph*{Cat's Eyes} You have darkvision out to 60ft.
+
+		\subparagraph*{Feline Agility} When you move on your turn in combat, you can double your speed until the end of your turn and gain a climbing speed equal to your movement speed. Once you use this ability, you cannot use it again until you move 0ft on your turn.
+
+		\subparagraph*{Curiosity} You have advantage when rolling Perception checks to spot treasure or locate items of value.
+	}
+	\def\image{\includegraphics[width=\linewidth,height=0.9\linewidth,keepaspectratio=true]{Images/Species/Tiefling}}
+	\species[\image]{Tieflings}
+	{
+		Tieflings are \textit{planetouched} individuals who, at some point in their ancestry, had a run-in with one of the denizens of the lower planes, usually a Devil from the hells. These tainted bloodlines run undetected for years, decades, and even centuries before bubbling to the surface, a child born to normal parents will be born with a reddish hue to their skin, a forked tail and curling horns erupting from their brow. 
+
+		Despite their infernal heritage, Tieflings are not inherently evil; whilst there are certainly those who eye them with suspicion, or shape hidden wards behind their backs, for the majority of people,  Tieflings are seen as victims, creatures to be pitied and cared for, a remnant of one of the apocalypses, suffering for the hubris of ancestors many centuries dead. 
+
+		As a result, Tiefling culture is largely non-existant; they are simply integrated into whatever culture their parents were a part of -- but there is always that nagging feeling, the unmissable signs which mark them out as \textit{different} than their peers.
+	}
+	{
+		\subparagraph*{Origins} Choose another Species to have been born into. You gain that species' appearance and basic traits.
+
+		\subparagraph*{Limited Devil Sight} You gain darkvision out to 60ft.
+
+		\subparagraph*{Hellish Resistance} You have resistance to Fire Damage. 
+
+		\subparagraph*{Infernal Legacy} You learn the Infernal language. \innateSpells{Thaumaturgy}{Hellish Rebuke}{Darkness}
+	}
+	\def\image{\includegraphics[width=\linewidth,height=0.9\linewidth,keepaspectratio=true]{Images/Species/Triton}}
+	\species[\image]{Tritons}
+	{
+		Once thought to be a branch of elven culture, the `sea elves', it has largely been accepted that the amphibious Tritons are in fact their own species, with their own heritage and culture. Their blue, mottled skin and the origin dorsal fins which run along the top of their ears mark out their piscine nature. 
+
+		Triton civilisation has typically found refuge from the horrors which plage the surface of the confluence by building their cities deep underwater, at the limit where natural sunlight can penetrate the frigid depths. There they 
+	}
+	{
+		\subparagraph*{Amphibious} You can breathe air and water and gain a swimming speed equal to your walking speed. 
+
+		\subparagraph*{Emissary of the Sea} You can communicate simple ideas to any creature (except Aberrations) which have a swimming speed. It can understand your words, though you gain only rudimentary communication in return. 
+
+		\subparagraph*{Guardian of the Depths} You have resistance to Cold damage.
+
+		\subparagraph*{Control Water} \innateSpells{Fog Cloud}{Melf's Acid Arrow}{Water Walk}
+	}
+
+
+	\def\image{\includegraphics[height=0.5\linewidth,keepaspectratio=true]{Images/Species/Warforged}}
+	\species[\image]{Warforged}
+	{
+		The Warforged are an artificial race of beings, a series of magical and clockwork constructs which have been imbued with a true soul, a life and consciousness of their own. 
+
+		It is this consciousness which marks the Warforged out as unique amongst the various constructs and golems which guard the forgotten tombs and hallways of the Confluence; the original creators of the Warforged claim to have been able to create a soul out of nothing; the modern construction of these devices, however, has to rely on capturing the soul of another being. 
+
+		For this reason, it is incredibly rare for Warforged to be constructed in any serious number, as they can only be created with the death of another sapient being. They are typically only used in times of war, when soldiers are able to opt in to programmes whereby, should they die in combat, their soul is captured and rehoused, allowing them to continue to serve their nation once more. 
+
+		When the furnaces which power the construction of Warforged are ignited, a nation has reached a crisis point.
+	}
+	{
+		\subparagraph*{Constructed in the Image} Choose another species - you gain their basic traits, aside from their lifespan. Your lifespan is 10 years.
+
+		\subparagraph*{Artificial Being} You do not need to eat or breathe, are immune to disease and cannot be made to sleep by any means. You have resistance to poison damage, and are immune to the poisoned condition.
+
+		\subparagraph*{Sentry's Rest} When you take a long rest, you must spend at least six hours in an inactive, motionless state, rather than sleeping. In this state, you appear inert, but it doesn't render you unconscious, and you can see and hear as normal.
+
+		\subparagraph*{Integrated Protection} You gain +1 to AC.
+
+		\subparagraph*{Specialised Design} Choose one of the following benefits:
+		\begin{itemize}
+			\item \textbf{Heavy Lifter} You count as one size larger for carrying capacity and grappling.
+			\item \textbf{Rapid} Your movement speed increases by 5ft
+			\item \textbf{Skilled} Gain one skill of tool proficiency of your choice
+			\item \textbf{Subterranean} You gain darkvision out to 60ft
+		\end{itemize}
+	}

@@ -1,0 +1,21 @@
+﻿Level,PB,Features,Hunter's Mark,Prepared Spells,1,2,3,4,5
+1,2,Deft Explorer; Hunter's Mark; Weapon Techniques,d4,2,-,-,-,-,-
+2,2,Spellcasting; Ranger's Flair,d4,3,2,-,-,-,-
+3,2,Ranger's Camp,d4,4,3,-,-,-,-
+4,2,ASI,d4,5,3,-,-,-,-
+5,3,Extra Attack,d4,6,4,2,-,-,-
+6,3,Roving; Relentless Hunter,d4,6,4,2,-,-,-
+7,3,Subclass Feature,d6,7,4,3,-,-,-
+8,3,ASI,d6,7,4,3,-,-,-
+9,4,Expertise,d6,8,4,3,2,-,-
+10,4,Nature's Veil,d6,8,4,3,2,-,-
+11,4,Subclass Feature,d6,10,4,3,3,-,-
+12,4,ASI,d8,10,4,3,3,-,-
+13,5,Prepared Hunter,d8,11,4,3,3,1,-
+14,5,Nature’s Veil,d8,11,4,3,3,1,-
+15,5,Subclass Feature,d8,12,4,3,3,2,-
+16,5,ASI,d8,12,4,3,3,2,-
+17,6,Precise Hunter,d10,14,4,3,3,3,1
+18,6,Feral Senses,d10,14,4,3,3,3,1
+19,6,Epic Boon,d10,15,4,3,3,3,2
+20,6,Foe Slayer,d10,15,4,3,3,3,2

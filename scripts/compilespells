@@ -1,0 +1,118 @@
+#!/usr/bin/python3
+import pandas as pd
+import numpy as np
+classes = ["Artificer","Bard","Cleric","Druid","Paladin","Ranger","Sorcerer","Warlock","Wizard"]
+schools = ["Abjuration","Conjuration","Divination","Enchantment","Evocation","Illusion","Necromancy","Transmutation"]
+
+def make_ordinal(n):
+    n = int(n)
+    if 11 <= (n % 100) <= 13:
+        suffix = 'th'
+    else:
+        suffix = ['th', 'st', 'nd', 'rd', 'th'][min(n % 10, 4)]
+    return str(n) + suffix
+
+def loadSpells():
+    file = "../Parts/Magic/SpellData.xlsx"
+
+    df = pd.read_excel(file)
+    return  df.applymap(lambda x: x.strip() if isinstance(x, str) else x)
+
+
+def buildClassLists(spells):
+    for type in classes:
+        s = ""
+        typeList = spells[np.logical_or(spells[type] == "y",spells[type] == "Y")]
+
+        s += f"\\section{{{type} Spells}}\n"
+        for level in range(0,10):
+            levelList = typeList[typeList["Level"]==level]
+            if len(levelList) > 0:
+                t = "Cantrips" if level == 0 else f"{make_ordinal(level)} Level Spells"
+                s += f"\t\\subsubsection{{{t}}}\n"
+                s += f"\t\t\\begin{{RpgTable}}{{lX}}\n\t\t\tSchool & Spells\n"
+                for school in schools:
+                    sublist = levelList[levelList['School'] == school]
+                    if len(sublist) > 0:
+                        sublist = sublist.sort_values("Name")
+                        s += f"\t\t\t\\\\ {school} & \\it {", ".join(sublist["Name"])}\n"
+                s += "\t\t\\end{RpgTable}\n"
+
+        classData = f"../Parts/Magic/ClassLists/spells_{type}.tex"
+        with open(classData,"w") as f:
+            f.write(s)
+
+def buildSpellDescriptions(spells):
+    s = ""
+    s2 = ""
+    spells = spells.sort_values("Name")
+    for i,row in spells.iterrows():
+        # s += row.Name + "\n"
+        temp = ""
+        temp += f"\\begin{{RpgSpell}}{{{row.Name}}}[\n"
+        temp += f"\t\tschool = {row.School},\n"
+        temp += f"\t\tlevel = {row.Level},\n"
+        temp += f"\t\tcasting-time = {{{row["Casting Time"]}}},\n"
+        temp += f"\t\trange = {{{row.Range}}},\n"
+        temp += f"\t\tduration = {{{row.Duration}}},\n"
+        temp += f"\t\tsource = {{{row.Source}}},\n"
+        componenttemp = ""
+        if row.Verbal == "Y":
+            componenttemp += "V"
+        if row.Somatic == "Y":
+            componenttemp += "S"
+        if row.Material == "Y":
+            componenttemp += "M"
+        temp += f"\t\tcomponents = {componenttemp},\n"
+        temp += f"\t]\n\t{row.Details}\n"
+        temp += "\\end{RpgSpell}\n"
+
+        s+= temp + "\n"
+
+        dangers = [" ","'","/","-"]
+        safename = row.Name
+        for danger in dangers:
+            safename = safename.replace(danger,"")
+        s2 += f"\\def\\spellListing{safename}{{\n{temp}"
+        # s2 += temp.replace(" ","~")
+        s2 += "}\n"
+        s2 += f"\\ExplSyntaxOn\\prop_put:Nen\\g__rpg_spell_list{{{row.Name.lower().replace(" ","~")}}}{{\\spellListing{safename}}}\\ExplSyntaxOff\n"
+
+
+
+    data = "../Parts/Magic/allspells.tex"
+    with open(data,"w") as f:
+        f.write(s)
+
+    builder = "../Parts/Magic/allspells_cards.tex"
+    with open(builder,"w") as f:
+        f.write(s2)
+
+def buildSpellBuilder(spells):
+    s = "\\ExplSyntaxOn"
+    for type in classes:
+        typeList = spells[np.logical_or(spells[type] == "y",spells[type] == "Y")]
+
+        for level in range(0,10):
+            levelList = typeList[typeList["Level"]==level]
+            if len(levelList) > 0:
+                temp = ""
+                for i,row in levelList.iterrows():
+                    
+
+                    dangers = [" ","'","/","-"]
+                    safename = row.Name
+                    for danger in dangers:
+                        safename = safename.replace(danger,"")
+                    temp += f"\\spellListing{safename}"
+                s += f"\n\n\\prop_put:Nen\\g__rpg_spell_list_filtered{{{type.lower().replace(" ","~")}_{str(level)}}}{{{temp}}}\n"
+    builder = "../Parts/Magic/allspells_cards.tex"
+    with open(builder,"a") as f:
+        f.write(s)
+
+                
+spells = loadSpells()
+
+buildClassLists(spells)
+buildSpellDescriptions(spells)
+buildSpellBuilder(spells)

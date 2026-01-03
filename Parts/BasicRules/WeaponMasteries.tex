@@ -1,0 +1,280 @@
+
+\chapter{Weapons \& Armour}
+
+
+	\section{Weapons}
+		Weapons are one of two primary means that heroes may reduce an enemy's hit points (the other being spells). The following tables list the available weapons, and describes their properties, including the following:
+
+		\subparagraph{Category} All weapons fall into one of four categories; simple melee, simple ranged, martial melee and martial ranged. These are primarily used to group weapons together for the purposes of granting proficiency: a wizard gains proficiency in all Simple Weapons, for example, whilst a Barbarian gets proficiency in Martial Melee weapons.
+
+		\subparagraph{Damage} The size of the damage dice, and the type of the damage, dealt when the weapon hits an enemy. A character proficient in a weapon additionally adds their strength modifier to this value.
+
+		\subparagraph{Cost} The average cost you might expect to purchase the weapon for when new.
+
+	
+		\newcommand\weapon[6]
+		{
+			\\ \footnotesize #1 & \parbox[t]{1.9cm}{\footnotesize #2 #3 \\ #4}  & {\footnotesize \raggedright #5 }
+			}
+		\newcommand\newweapon[6]
+		{
+			\\ #1 & \parbox[t]{2.8cm}{#2 #3} & #4 & #5 & #6
+			% \\ #1 & \parbox[t]{1.9cm}{\footnotesize #2 #3 \\ #4}  & {\footnotesize \raggedright #5 }
+			}
+
+	
+		\subsubsection{Unarmed Strikes}
+			Unarmed strikes are a special form of weapon attack, made without a weapon. Unarmed strikes do not have a damage dice - the damage dealt is equal to your Strength Modifier (minimum of 0). All characters are considered proficient in unarmed strikes, which can be made with fists, elbows, headbutts and knees. As such, you can make an unarmed strike even when your hands are full, you are grappled or are grappling someone.
+			
+			Even though characters might have two fists, it is not possible to use two-weapon fighting: you cannot make an unarmed strike as a bonus action (Monks are an exception). 
+			
+			The \textit{Binding Strike} and \textit{Antagonise Victim} techniques can be applied to unarmed strikes.
+			
+			
+			\begin{strip}
+			\subsection*{Melee Weapons}
+			
+			Melee weapons are used to make attacks within close range (usually 5ft). They usually use a character's \emph{Strength} modifier to determine their to-hit and damage bonus. 
+			
+			
+			\subsubsection{Simple Melee Weapons}
+				Simple Melee weapons are often repurposed tools which have been turned to lethal means, or cheap weapons used to arm the untrained masses; often clubs and spears.
+
+				\begin{RpgTable}{llXXc}
+					Name & Damage & Properties & Techniques & Cost
+					\newweapon{Club}{1d4}{Bludgeoning}{Light, Monk}{Confounding Blow, Antagonise Victim, Slow}{1cp} %}{Light, Blunt, Vexing}{1cp}
+					\newweapon{Dagger}{1d4}{Piercing}{Finesse, Light, Monk}{Hurl, Dual Strikes}{1gp}%{Finesse, Adaptable,Light}{1gp}
+					\newweapon{Greatclub}{1d8}{Bludgeoning}{Two-handed}{Push, Savage, Sweeping Blow}{1sp}% \weapon{Greatclub}{1d8}{Bludgeoning}{}{Two-Handed, Brutal, Blunt}{}%Brutalise, Topple}{2sp}
+					\newweapon{Handaxe}{1d6}{Slashing}{Light, Monk}{Hurl, Dual Strikes, Wounding}{2sp}% \weapon{Greatclub}{1d8}{Bludgeoning}{}{Two-Handed, Brutal, Blunt}{}%Brutalise, Topple}{2sp}
+					\newweapon{Light Hammer}{1d4}{Bludgeoning}{Light, Monk}{Counfound, Hurl, Savage}{2gp}
+					\newweapon{Mace}{1d6}{Bludgeoning}{Monk}{Confounding Blow, Antagonise Victim, Push}{4gp}
+					\newweapon{Net}{1d4}{Slashing}{Aquatic, Monk, Thrown (10/30)}{Binding Strike, Disarm, Slow}{5cp}
+					\newweapon{Quarterstaff}{1d6}{Bludgeoning}{Monk, Versatile (1d8)}{Topple, Parry, Push}{2sp}
+					\newweapon{Sickle}{1d4}{Slashing}{Light, Monk}{Antagonise Victim, Wounding}{6sp}
+					\newweapon{Spear}{1d6}{Piercing}{Monk, Versatile (1d8)}{Hurl, Penetrating Attack, Pinpoint}{6sp}
+					\newweapon{Whip}{1d4}{Slashing}{Reach, Finesse}{Binding Strike, Disarm, Topple}{1gp}
+				\end{RpgTable}
+				
+			\subsubsection{Martial Melee Weapons}
+				Martial melee weapons require dedicated training beyond what the average peasant might possess, but when held in skilled hands they can be far more devastating.
+				
+				\begin{RpgTable}{llXXc}
+					Name & Damage & Properties & Techniques & Cost
+					\newweapon{Battleaxe}{1d8}{Slashing}{Versatile (1d10)}{Graze, Savage, Wounding}{10gp}
+					\newweapon{Flail}{1d8}{Bludgeoning}{}{Binding Strike, Disarm, Topple}{10gp}
+					\newweapon{Glaive / Warscythe}{1d10}{Slashing}{Heavy, Reach, Two-Handed}{Penetrating Attack, Graze, Sweeping}{20gp}
+					\newweapon{Greataxe}{1d12}{Slashing}{Heavy, Two-Handed}{Penetrating Attack, Savage, Wounding}{20gp}
+				\end{RpgTable}
+				\vfill
+				\newpage
+				%break for manual page-splitting
+				\begin{RpgTable}[noheader]{llXXc}
+					\newweapon{Greatsword}{2d6}{Slashing}{Heavy, Two-Handed}{Penetrating Attack, Graze, Lunge}{50gp}
+					\newweapon{Halberd}{1d10}{Slashing or Piercing}{Heavy, Reach, Two-Handed}{Disarm, Parry, Unhorse}{20gp}
+					\newweapon{Lance}{1d12}{Piercing}{Heavy, Reach, Two-handed (unless mounted)}{Pinpoint, Topple, Unhorse}{45gp}
+					\newweapon{Longsword}{1d8}{Slashing or piercing}{Versatile (1d10)}{Feint, Lunge, Parry}{25gp}
+					\newweapon{Maul}{3d4}{Bludgeoning}{Heavy, Two-handed}{Push, Savage, Sweeping}{10gp}
+					\newweapon{Pike}{1d10}{Piercing}{Heavy, Reach, Two-handed}{Penetrating Attack, Slow, Unhorse}{35gp}
+					\newweapon{Poleaxe}{2d6}{Slashing or Bludgeoning}{Heavy, Reach, Two-handed}{Push, Topple, Sweeping}{35gp}
+					\newweapon{Rapier}{1d8}{Piercing}{Finesse}{Disarm, Feint, Lunge}{10gp}
+					\newweapon{Sabre}{2d4}{Slashing}{Finesse}{Feint, Graze, Parry}{10gp}
+					\newweapon{Scimitar}{1d6}{Slashing}{Finesse, Light}{Antagonise Victim, Dual Strikes, Wounding}{5gp}
+					\newweapon{Shortsword}{1d6}{Piercing}{Finesse, Light}{Disarm, Dual Strikes, Parry}{5gp}
+					\newweapon{Trident}{1d8}{Piercing}{Aquatic, Versatile (1d10)}{Disarm, Hurl, Wounding}{20gp}
+					\newweapon{Warhammer}{1d8}{Bludgeoning}{Versatile (1d10)}{Confounding Blow, Push, Savage}{10gp}
+					\newweapon{War pick}{1d8}{Piercing}{Versatile (1d10)}{Savage, Slow, Wounding}{5gp}
+				\end{RpgTable}
+				
+		\subsection{Ranged Weapons}
+			Ranged weapons are used to make attacks outside of melee range. They usually use a character's \emph{Dexterity} modifier to determine their to-hit and damage bonus. 
+
+			\subsubsection{Simple Ranged Weapons}
+				Simple Ranged weapons are adapted from those used by hunters, or as part of games and leisure, familiar to even the untrained.
+				
+				\begin{RpgTable}{llXXc}
+					Name & Damage & Properties & Techniques & Cost
+					\newweapon{Dart}{1d4}{Piercing}{Ranged (20/60), Finesse}{Hurl, Vexing}{1cp}
+					\newweapon{Javelin}{1d6}{Piercing}{Monk, Finesse, Ranged (30/120)}{Hurl, Slow}{5sp}% \weapon{Javelin}{1d6}{Piercing}{Thrown (30/120)}{Pinning}{5sp}
+					\newweapon{Light Crossbow}{1d8}{Piercing}{Ranged (80/180), Two-handed, Loading}{Penetrating Attack, Rapid Reload}{50gp}
+					\newweapon{Shortbow}{1d6}{Piercing}{Ranged (60/320), Two-handed}{Pinpoint, Wounding}{25gp}
+					\newweapon{Sling}{1d4}{Bludgeoning}{Ranged (30/120)}{Hurl, Topple}{1sp}
+				\end{RpgTable}
+
+				\subsubsection{Martial Ranged Weapons}
+				Martial Ranged weapons require specialist training to even begin to hit the broad side of a barn; they are the sole reserve of elite units.
+				\begin{RpgTable}{llXXc}
+					Name & Damage & Properties & Techniques & Cost
+					\newweapon{Blowgun}{1}{Poison}{Poisoned, Ranged (25/100), Loading}{Antagonise Victim, Slow, Pinpoint}{1gp}
+					\newweapon{Hand Crossbow}{1d6}{Piercing}{Light, Ranged, Loading, (30/60)}{Dual Strikes, Rapid Reload, Pinpoint}{100gp}
+					\newweapon{Heavy Crossbow}{1d10}{Piercing}{Heavy, Two-handed, Ranged (100/200)}{Arcing Shot, Penetrating Attack, Push}{75gp}
+					\newweapon{Longbow}{1d8}{Piercing}{Heavy, Ranged (150/600) Two-handed}{Arcing shot, Graze, Pinpoint}{25gp}
+				\end{RpgTable}
+
+			\subsubsection{Firearms}
+				Firearms have not found their way to every corner of the world; gunpowder is largely a myth to many people, and so the use of guns requires specialist training. 
+
+				\begin{RpgTable}{llXXc}
+					Name & Damage & Properties & Techniques & Cost
+					\newweapon{Musket}{1d12}{Piercing}{Heavy, Loading, Ranged (40/120), Two-handed}{Rapid Reload, Penetrating Attack, Savage}{500gp}
+					\newweapon{Pistol}{1d10}{Piercing}{Light, Loading, Ranged (30/90)}{Rapid Reload, Disarm, Wounding}{250gp}
+					\newweapon{Rifle}{2d10}{Piercing}{Heavy, Loading, Ranged (100/1000)}{Arcing Shot, Penetrating Attack, Pinpoint}{1000gp}
+				\end{RpgTable}
+			\end{strip}
+			% \clearpage
+				
+		~
+	\clearpage
+	\section{Weapon Techniques}
+
+		Those who are merely \textit{proficient} in a weapon are able to use it to harm an opponent, but those dedicated to a martial discipline are able to learn a number of \emph{techniques} which they can apply to their arracjs,
+
+		Each weapon lists a number of techniques that can be applied to attacks with that weapon; if you have learned that technique, then you may apply this ability. 
+
+		\subsection{Learning Techniques}
+
+			Techniques are class features gained from levels in certain classes: Barbarian, Fighter, Ranger, Paladin (optionally) and Rogue. When indicated by the class feature, choose a technique from the list below to learn.
+
+			Whenever you gain a level in one of these classes, you may swap out a Technique you have learned for a new one.
+
+			The monk class gains a subset of techniques which can be applied in a special way (see `Martial Arts').
+
+
+		\subsection{Using a Technique}
+			You must declare that you are using a Technique when you first make the attack (before any dice are rolled) and you may only use one Technique at a time. 
+			
+			If you have multiple attacks, you may apply different Techniques each time you attack.
+
+			There is no limit to the number of times you may activate a Weapon Technique. If a Technique ever calls for a saving throw, the DC is equal to:
+			\begin{align*}
+				\text{Technique DC} = & 8 + \text{PB} 
+				\\
+				& + \text{STR or DEX modifier (your choice)} 
+			\end{align*} 
+
+		\subsection{The Techniques}			
+
+		\newcommand\mastery[3]
+		{
+			% \subsubsection*{#1}
+			% {\it\footnotesize #2}
+			% \\
+			% {\small #3}
+			\begin{RpgItem}{#1}
+				{\it \small #2~}
+				\newline \vspace{0.1cm}
+				#3
+			\end{RpgItem}
+		}
+		\mastery{Antagonise Victim}{Club, Mace, Scimitar, Sickle, Unarmed Strike}
+		{
+			
+			When you hit a target with an attack, you can decide to deal only half damage, and taunt the target.
+			
+			The target then has disadvantage on attack rolls against anyone other than you until the start of your next turn.
+		}
+
+		\mastery{Arcing Shot}{Heavy Crossbow, Longbow, Rifle}
+		{
+			You may target a creature up to the long range of a ranged weapon without disadvantage. 
+		}
+
+		\mastery{Binding Strike}{Net, Unarmed Strikes, Whip, Flail,}{
+			If you hit a target which is already \textit{Restrained}, you bind their arms, preventing them from making attacks, using weapons, items or performing somatic components. The effect ends when the Grapple ends, or you make an attack without the \textit{Binding Strike} Technique.
+		}
+
+		
+		\mastery{Confounding Blow}{Club, Light hammer, Mace, Warhammer}
+		{
+			If you hit a target with an attack, they may not make Opportunity Attacks until the start of your next turn.
+		}
+		
+		\mastery{Disarm}{Flail, Halberd, Net, Pistol, Rapier, Shortsword, Trident, Whip} 
+		{
+			Instead of making an attack roll, you may instead force a target within your weapon's reach to make a Strength or Dexterity saving throw (their choice). On a failure, they drop their weapon or an item they are holding.
+
+			As a bonus action, you or another creature may pick up the dropped item, or kick it away up to 30ft.
+		}
+		\mastery{Dual Strike}{Dagger, Handaxe, Scimitar, Shortsword, Hand Crossbow}
+		{
+			You may immediately take the extra Two-Weapon Fighting attack (without requiring your bonus action). The target of these attacks must be against the same target as the first.
+
+			You may not apply a different technique to the off-hand attack.
+		}
+		\mastery{Feint}{Longsword, Rapier, Sabre}
+		{
+			If the attack hits, the target has disadvantage on the next saving throw they make.
+		}
+		\mastery{Guaranteed Graze}{Glaive, Greatsword, Sabre, Longbow}
+		{
+			When you miss with an attack, your target still receives damage equal to the ability score modifier you used to make the attack, but suffers no other penalties.
+		}
+		
+	
+		\mastery{Hurl}{Dagger, Dart, Handaxe, Javelin, Light Hammer, Spear, Trident,}
+		{
+			You grant the chosen weapon the Ranged (20/60), and may immediately draw a weapon to replace one you have thrown.
+			
+			If the weapon already has the Ranged property, you instead double both the long and the short ranges.
+		}
+		\mastery{Lunge}{Greatsword, Longsword, Rapier}
+		{
+			The weapon temporarily gains the \textit{Reach} property, at the penalty of reducing the damage dice by one level (d10 becomes d8, d8 to d6, d6 to d4).
+		}
+		
+	
+		\mastery{Parry}{Halberd, Longsword, Quarterstaff, Sabre, Shortsword}
+		{
+			When you deal damage to the target, you may choose to half the damage roll, but gain temporary hit points equal to this new damage roll. These temporary hit points last until the start of your next turn.
+		}
+		\mastery{Penetrating Attack}{Glaive, Greataxe, Greatsword, Heavy crossbow, Light crossbow, Pike, Rifle, Spear}
+		{
+			When you hit a target, you may additionally deal damage to another target within 5ft of the first. The damage is equal to the weapon damage dice, with no additional bonuses applied.
+		}
+		\mastery{Pinpoint}{Blowgun, Hand Crossbow, Lance, Longbow, Rifle, Shortbow, Spear}
+		{
+			If you have advantage on an attack, you may roll 3d20 and take the highest value.
+		}
+		\mastery{Push}{Greatclub, Heavy Crossbow, Mace, Maul, Poleaxe, Quarterstaff, Warhammer}
+		{
+			When you hit with an attack against an enemy of the same size as you (or smaller), you may move them up to 5ft in a direction of your choice. A creature may expend their Reaction to attempt a Strength Saving throw, becoming immune to this effect until the start of your next turn on a success.
+		}
+		
+		\mastery{Rapid Reload}{Hand Crossbow, Heavy Crossbow, Light Crossbow, Musket, Pistol, Rifle}
+		{
+			This attack does not count towards the \textit{loading} property's limitation of firing only once per turn.
+
+			You may still only fire one non-\textit{Rapid Reload} shot per turn.
+		}
+		
+		\mastery{Savage}{Battleaxe, Greataxe, Greatclub, Light Hammer, Maul, Musket, Warhammer, War Pick}
+		{
+			If you hit the target, you may force them to perform a Wisdom Saving Throw in addition to dealing damage. 
+			
+			On a failure, they become \textit{frightened} of you. They repeat this save at the end of each of their turns, ending the effect on a success. A creature which succeeds is immune to this effect for 24 hours.
+		}
+		\mastery{Slow}{Blowgun, Club, Javelin, Net, Pike}
+		{
+			If you hit the target, you reduce its Speed by half until the start of your next turn. This is not cumulative.
+		}
+		
+		\mastery{Topple}{Flail, Lance, Poleaxe, Quarterstaff, Sling, Whip}
+		{
+			% {\it\footnotesize Used with: Greatclub, Net, Quarterstaff, Lance, Maul, Whip}
+			If you hit the target, it must make a Strength or Constitution saving throw (their choice). On a failure, they drop prone.
+		}
+		\mastery{Unhorse}{Halberd, Lance, Pike}
+		{
+			If you hit a target which is mounted, they must choose to either use their reaction to dismount, or you deal an equal amount of damage to the creature they are riding.
+		}
+
+		\mastery{Sweeping}{Greatclub, Glaive, Maul, Poleaxe}
+		{
+			You do not roll to attack, instead all creatures within 5ft must make a Dexterity saving throw, or take damage equal to the weapon's damage dice (no additional bonuses).
+		}
+
+		\mastery{Wounding}{Battleaxe, Greataxe, Handaxe, Pistol, Scimitar, Shortbow, Sickle, Trident, War Pick}
+		{
+			If you hit the target, you deal an additional d4 damage. This damage is multiplied on a critical hit.
+		}
+		
+		

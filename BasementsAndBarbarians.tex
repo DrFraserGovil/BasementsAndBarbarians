@@ -1,0 +1,45 @@
+\documentclass[theme=dnd,size=10pt]{rpgbook}
+\graphicspath{Images/}
+\usepackage{amsmath}
+\usepackage{cuted}
+\usepackage{float}
+\geometry{left=0.5in,right=0.5in,top=0.3in}
+\title{Basements \& Barbarians}
+\subtitle{Jack's Official Rules Document for the world's greatest roleplaying game!}
+\author{Jack Fraser-Govil}
+\cover{Images/BarbariansTitle.jpg}
+
+
+\includeonly{Parts/BasicRules/main.tex,Parts/Classes/main.tex}
+\begin{document}
+    \frontmatter
+    \maketitle
+
+    \RpgSetThemeColor{BrGreen}
+    \input{Parts/dedication.tex}
+    \input{Parts/introduction.tex}
+    
+    
+    \tableofcontents
+    
+    \mainmatter
+    
+    \RpgSetThemeColor{PhbLightGreen}
+    \include{Parts/BasicRules/main.tex}
+    
+    \RpgSetThemeColor{PhbLightCyan}
+    \include{Parts/Character/main.tex}
+
+    \addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
+    
+    \RpgSetThemeColor{DmgCoral}
+    \include{Parts/Classes/main.tex}
+    \addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
+    \RpgSetThemeColor{DmgSlateGray}
+    \include{Parts/Magic/main.tex}
+    
+    \RpgSetThemeColor{PhbMauve}
+    \input{Parts/NewSystems/main.tex}
+
+
+\end{document}

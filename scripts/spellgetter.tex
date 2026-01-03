@@ -1,0 +1,35 @@
+\ExplSyntaxOn
+    \prop_new:N\g__rpg_spell_list
+    \prop_new:N\g__rpg_spell_list_filtered
+
+    \NewDocumentCommand\AddSpell{+m}{
+    \tl_set:Nn\l_tmpa_tl{\text_lowercase:n{\tl_trim_spaces:n{#1}}}
+    
+    \prop_if_in:NeTF\g__rpg_spell_list{\l_tmpa_tl}
+    {
+        \prop_item:Ne\g__rpg_spell_list{\l_tmpa_tl}
+    }
+    {
+        \begin{RpgSidebar}{Error}
+            #1~Not~Found
+        \end{RpgSidebar}
+    }
+
+    }
+
+    \NewDocumentCommand{\AddSpellList}{m m}{
+        \tl_set:Nn\l_tmpa_tl{\text_lowercase:n{\tl_trim_spaces:n{#1}}_\text_lowercase:n{\tl_trim_spaces:n{#2}}}
+
+        \prop_if_in:NeTF\g__rpg_spell_list_filtered{\l_tmpa_tl}
+        {
+            \prop_item:Ne\g__rpg_spell_list_filtered{\l_tmpa_tl}
+        }
+        {
+            \begin{RpgSidebar}{Error}
+                #1~Not~Found
+            \end{RpgSidebar}
+        }
+    }
+
+
+\ExplSyntaxOff

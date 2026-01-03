@@ -1,0 +1,576 @@
+\class{Monk}{
+	Monks use rigorous combat training and mental discipline to align themselves with the multiverse and tap into internal reservoirs of power. Different Monks conceptualize this power in various ways: as breath, energy, life force, essence, or self, for example. Whether channeled as a striking display of martial prowess or as a subtler focus of defense and speed, this power infuses all that a Monk does.
+
+	Many Monks find that a structured life of ascetic withdrawal from the mundane world helps them cultivate the physical and mental discipline they need to harness their power. Other Monks believe that immersing themselves in the vibrant confusion of life helps to fuel their determination and discipline.
+}{Monk.tex}
+{
+	
+	\classCore{{Dexterity and Wisdom}}{
+		{d8}{}}{
+		{Strength \& Dexterity}}{
+		{\textit{Choose 2}: Acrobatics, Athletics, History, Insight, Religion, and Stealth}
+		}{
+			Simple Weapons, Shortswords
+		}{None}{
+			\textit{Choose 2}: An Artisan's Tool, A Musical Instrument`'
+		}{
+			\begin{enumerate}
+				\item A weapon you are proficient int 
+				\item A Dungeoneer or Explorer's pack
+				\item 25GP
+			\end{enumerate}
+		}
+		{
+			\item Do not gain a skill or tool proficiency
+		}
+
+		\feature[1]{Unarmored Defense}
+			{
+				While you aren't wearing any armor or wielding a Shield, your base Armor Class equals 10 plus your Dexterity and Wisdom modifiers.
+			}
+		
+		\feature[1]{Martial Arts}
+			{
+				Your practice with martials arts give you special abilities when using your unarmed strikes or monk weapons (which are simple melee weapons and martial weapons that have the light property). You gain the following benefits while you are unarmed or wielding only Monk Weapons and you aren't wearing armor or wielding a Shield:
+
+				\subparagraph*{Dextrous Attack} You can use Dexterity instead of Strength for the attack and damage rolls of your Unarmed Strikes and Monk Weapons. In addition, when you choose the Grapple or Shove option, you can use your Dexterity modifier instead of Strength to determine the saving throw DC.
+
+				\subparagraph*{Martial Arts Die} You can roll a d6 in place of the normal damage of your Unarmed Strike or Monk Weapons. This die changes as you gain Monk levels, as shown in the Martial Arts column of the Monk table.
+			
+				In addition, you learn two Weapon Techniques from the following list: Bind, Confound, Feint, Harass, Hurl, Nick, Parry, Push, Slow, Topple
+
+				When you take the Attack Action on your turn, you may apply these to your Unarmed Strikes, even if they would normally not apply. \textbf{Note: attacks made using your Flurry of Blows feature do not benefit from these Weapon Techniques, as they are not made using the Attack Action}.
+
+				\begin{DndSidebar}{Nick}
+					The Nick property has a special meaning for monks.
+					
+					If you are dual wielding weapons, it functions as normal. Otherwise, use the following version:
+
+
+					When you make an Attack, you may immediately take your \textit{Flurry of Blows} action without expending a bonus action; all of your attacks must be against the same target.
+				\end{DndSidebar}
+			}
+
+		\feature[2]{Monk's Focus}
+			{
+				Your self-discipline and martial training allow you to harness a well of extraordinary energy within yourself; which some people call \textit{Ki}, whilst others see it merely as a supernatural degree of focus. Your access to this energy is represented by a number of Focus Points. Your Monk level determines the number of points you have, as shown in the Focus Points column of the Monk table.
+
+				You regain all expended Focus Points hwen you finish a Short or Long Rest. You can initially spend Focus points to \textit{empower} your Focus Abilities, and your Monastic Tradition will grant other means of spending these points.Some features that use Focus Points require your target to make a saving throw. The saving throw DC equals 8 plus your Proficiency Bonus plus your Wisdom modifier.
+			
+				You gain the following abilities. Each ability gives you an option you may use without cost, but you may also \textit{empower} these abilities by expending a Focus Point. Unless otherwise specified, you must choose to empower the ability first, before any checks are made.
+
+				\begin{DndTable}{lXX}
+					Ability & Normal & Empowered
+					\\
+					\parbox[t]{1.3cm}{\textbf{Flurry of Blows}} & You may make one Unarmed Strike as a Bonus Action & You may make two Unarmed Strikes as a Bonus Action
+					\\
+					\parbox[t]{1.3cm}{\textbf{Patient Defence}} & You can take the Dodge action as a Bonus Action & You take both the Disengage and the Dodge actions as a single bonus action
+					\\
+					\parbox[t]{1.3cm}{\textbf{Step of the Wind}} & You can take the Dash action as a Bonus Action & You can take both the Disengage and Dodge actions as a single bonus action
+				\end{DndTable}
+
+				Note that you may not use your Unarmed Techniques on your Flurry of Blows attacks.
+			}
+
+		
+		\feature[3]{Monastic Tradition}
+		{
+			You commit yourself to a monastic tradition: choose form the options at the end of the Monk section.
+		}
+
+		\feature[3]{Deflect Attacks}
+		{
+			You gain an additional Focus Ability (you may choose to empower this ability after you use it)
+
+			\subparagraph*{Deflect Attack (normal)} You can use your Reaction to deflect melee and ranged attacks against you that deal Bludgeoning, Piercing, or Slashing damage. When you do so, the total damage you take from the attack is reduced by 1d10 plus your Dexterity modifier plus your Monk level.
+
+			\subparagraph*{Deflect Attack (empowered)} If the normal action reduces the damage to 0, you may immediately make an attack (against a target within 5ft if the attack was melee, or a as a 60ft ranged attack if not) using your martial arts dice. 
+		}
+
+		\feature[4]{Slow Fall}
+		{
+			You can use your reaction when you fall to reduce any falling damage you take by an amount equal to five times your monk level.
+		}	
+
+		\feature[4]{Quickened Healing}
+		{
+			As an action, you can spend 2 focus points and roll a Martial Arts die. You regain a number of hit points equal to the number rolled plus your proficiency bonus.
+		}
+
+		\feature[5]{Extra Attack}
+		{
+			You can attack twice, instead of once, whenever you take the Attack action on your turn.
+		}
+
+		\feature[5]{Stunning Strike}
+		{
+			Once per turn when you hit a creature with a Monk Weapon or an Unarmed Strike, you can spend 1 Focus Point to attempt a stunning strike. The target must make a Constitution saving throw. On a failed save, the target has the Stunned condition until the start of your next turn. On a successful save, it's speed is halved until the start of your next turn and the next attack roll made against it has Advantage.
+
+			You may not use Stunning Strike on an attack to which you have already applied a Weapon Technique.
+		}
+
+		\feature[6]{Empowered Strikes}
+		{
+			Your unarmed strikes ignore resistance to bludgeoning damage. 
+		}
+
+		\feature[7]{Evasion}
+		{
+			When you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw, and only half damage if you fail.
+
+			You don't benefit from this feature if you have the Incapacitated condition.
+		}
+
+		
+		\feature[8]{Focused Aim}
+		{
+			When you miss with an attack roll, you can spend focus points to increase your attack roll by 2 for each of these point you spend, potentially turning the miss into a hit.
+		}
+
+		\feature[9]{Acrobatic Movement}
+		{
+			Whilst you benefit from you \textit{unarmoured movement}, you have the ability to move along vertical surfaces and across liquids on your turn without falling during the movement.
+		}
+
+		\feature[10]{Empowered Focus}
+		{
+			When you empower your Focus Abilities, you gain additional benefits:
+
+			\begin{itemize}
+				\item \textbf{Flurry of Blows}: make 3 unarmed strikes instead of 2.
+				\item \textbf{Patient Defence}: you gain Temporary Hit Points equal to twice the roll of your martial arts die.
+				\item \textbf{Step of the Wind}: A willing creature within 5ft of you may expend their reaction to move with you until the end of your turn (or until you end the effect)
+			\end{itemize}
+		}
+
+		\feature[13]{Deflect Energy}
+		{
+			You may use your \textit{Deflect Attacks} feature against any form of attack, not just those dealing bludgeoning, piercing or slashing damage.
+		}
+
+		\feature[14]{Will of Diamond}
+		{
+			Your physical and mental discipline grant you proficiency in all saving throws.
+
+			Additionally, whenever you make a saving throw and fail, you can spend 1 Focus Point to reroll it and take the second result.
+		}
+
+		\feature[15]{Transcendence}
+		{
+			As an action, you may spend 5 focus points to temporarily separate your soul and your body, casting \textit{astral projection} on yourself.
+		}
+
+		\feature[18]{Superior Defence}
+		{
+			At the start of your turn, you can expend 3 Focus Points to bolster yourself against harm for 1 minute or until you have the Incapacitated condition. During that time, you have Resistance to all damage except Force damage.
+		}
+
+		\feature[20]{Body and Mind}
+		{
+			You have honed your body and mind to new heights. Your Dexterity and Wisdom scores increase by 4. Your maximum for those scores is now 26.
+		}
+
+
+	\subclassList{Monastic Traditions}
+
+		A Monastic Tradition dictates how you have learned to harness and hone your focus and the energy within yourself.
+
+
+		The choices of subclass are:
+
+		\subparagraph*{Way of the Astral Self} Project your Focus into physical form, manipulating the world around you with displays of telekinesis and raw power
+
+		\subparagraph*{Way of the Drunken Master} Trick and decieve your opponents into underestimating you, and dance in and out of combat
+
+		\subparagraph*{Way of the Four Elements} Harness the power of the elements with your Focus, generating magical effects 
+
+		\subparagraph*{Way of the Kensei} Become the master of weapons, using them to their extreme
+
+		\subparagraph*{Way of Mercy} Channel you focus into magic which harms you foes, and heals your allies
+
+		\subparagraph*{Way of the Open Hand} The master of martial arts and unarmed combat; knock your foes down, and push them around
+
+		\subparagraph*{Way of the Shadow} Employ stealth and magical abilities to evade and ambush your foes.
+
+		\subparagraph*{Way of the Sun Soul} Harness the inner radiance to blast your foes with raw energy
+
+		\subclass{Way of the Astral Self}
+		{
+			A monk who follows the Way of the Astral Self believes their body is an illusion. They see their focus as a representation of their true form, an astral self. This astral self has the capacity to be a force of order or disorder, with some monasteries training students to use their power to protect the weak and other instructing aspirants in how to manifest their true selves in service to the mighty.
+
+			\begin{DndSidebar}{Forms of your Astral Self}
+				The astral self is a translucent embodiment of the monk's soul. As a result, an astral self can reflect aspects of a monk's background, ideals, flaws, and bonds, and an astral self doesn't necessarily look anything like the monk. For example, the astral self of a lanky human might be reminiscent of a minotaur—the strength of which the monk feels within. Similarly, an orc monk might manifest gossamer arms and a delicate visage, representing the gentle beauty of the orc's soul. Each astral self is unique, and some of the monks of this monastic tradition are known more for the appearance of their astral self than for their physical appearance.
+
+			When choosing this path, consider the quirks that define your monk. Are you obsessed with something? Are you driven by justice or a selfish desire? Any of these motivations could manifest in the form of your astral self.
+			\end{DndSidebar}
+		}
+		{
+			\feature[3]{Arms of the Astral Self}
+			{
+				Your mastery of your focus allows you to summon a portion of your astral self. As a bonus action, you can spend 1 focus point to summon the arms of your astral self. When you do so, each creature of your choice that you can see within 10 feet of you must succeed on a Dexterity saving throw or take force damage equal to two rolls of your Martial Arts die.
+
+				For 10 minutes, these spectral arms hover near your shoulders or surround your arms (your choice). You determine the arms' appearance, and they vanish early if you are incapacitated or die. While the spectral arms are present, you gain the following benefits:
+				\begin{itemize}
+					\item You may use Wisdom, instead of Dexterity when using your Martial Arts abilities, and in place of any Strength checks or Saving throws
+					\item You can use the spectral arms to make unarmed strikes.
+					\item When you make an unarmed strike with the arms on your turn, your reach for it is 5 feet greater than normal.
+				\end{itemize}
+			}
+
+			\feature[6]{Visage of the Astral Self}
+			{
+				You can summon the visage of your astral self. As a bonus action, or as part of the bonus action you take to activate Arms of the Astral Self, you can spend 1 focus point to summon this visage for 10 minutes. It vanishes early if you are incapacitated or die.
+
+				The spectral visage covers your face like a helmet or mask. You determine its appearance.
+
+				While the spectral visage is present, you gain the following benefits.
+
+				\subparagraph*{Astral Sight} You can see normally in darkness, both magical and nonmagical, to a distance of 120 feet.
+
+				\subparagraph*{Wisdom of the Spirit} You have advantage on Wisdom (Insight) and Charisma (Intimidation) checks.
+
+				\subparagraph*{Word of the Spirit} When you speak, you can direct your words to a creature of your choice that you can see within 60 feet of you, making it so only that creature can hear you. Alternatively, you can amplify your voice so that all creatures within 600 feet can hear you.
+			}
+
+			\feature[11]{Body of the Astral Self}
+			{
+				When you have both your astral arms and visage summoned, you can cause the body of your astral self to appear (no action required). This spectral body covers your physical form like a suit of armor, connecting with the arms and visage. You determine its appearance.
+
+				While the spectral body is present, you gain the following benefits.
+
+				\subparagraph*{Deflect Energy} When you use your Deflect Energy ability, you always roll the maximum value of the dice.
+
+				\subparagraph*{Empowered Arms} Once on each of your turns when you hit a target with the Arms of the Astral Self, you can deal extra damage to the target equal to your Martial Arts die.
+			}
+
+			\feature[17]{Awakened Astral Self}
+			{
+				Your connection to your astral self is complete, allowing you to unleash its full potential. As a bonus action, you can spend 5 focus points to summon the arms, visage, and body of your astral self and awaken it for 10 minutes. This awakening ends early if you are incapacitated or die.
+
+				While your astral self is awakened, you gain the following benefits.
+
+				\subparagraph*{Armor of the Spirit} You gain a +2 bonus to Armor Class.
+
+				\subparagraph*{Astral Barrage} Whenever you use the Extra Attack feature to attack twice, you can instead attack three times if all the attacks are made with your astral arms.
+			}
+		}
+
+		\subclass{Way of the Drunken Master}
+			{The Way of the Drunken Master teaches its students to move with the jerky, unpredictable movements of a drunkard. A drunken master sways, tottering on unsteady feet, to present what seems like an incompetent combatant who proves frustrating to engage. The drunken master's erratic stumbles conceal a carefully executed dance of blocks, parries, advances, attacks, and retreats.
+
+			A drunken master often enjoys playing the fool to bring gladness to the despondent or to demonstrate humility to the arrogant, but when battle is joined, the drunken master can be a maddening, masterful foe.}{
+			\feature[3]{Jester's Mirage}
+			{
+				You gain proficiency in the Performance skill if you don't already have it. Your martial arts technique mixes combat training with the precision of a dancer and the antics of a jester. You also gain proficiency with brewer's supplies if you don't already have it.
+			}
+
+			\feature[3]{Drunken Technique}
+			{
+				Your technique mimics the style of a drunk, whilst actually being a carefully calculated ploy
+
+				\subparagraph*{Duck in, Duck Out}	You learn how to twist and turn quickly as part of your Flurry of Blows. Whenever you empower your Flurry of Blows, you gain the benefit of the Disengage action, and your walking speed increases by 10 feet until the end of the current turn.
+
+				\subparagraph*{Feign Collapse (normal)} As a bonus action, you may drop prone and take the \textit{Hide} action, even when in plain sight. If you succeed, creatures see you, but believe you to already be dead, or otherwise unthreatening. A creature with an Intelligence of 8 or less is immune to this effect.
+				
+				\subparagraph*{Feign Collapse (empowered)} The first time you make an attack against a creature you are \textit{Hidden} from, they are considered \textit{vulnerable} to the damage of that attack.
+			}
+
+			\feature[6]{Tipsy Sway}
+			{
+				You can move in sudden, swaying ways. You gain the following benefits.
+
+				\subparagraph*{Leap to Your Feet} Once per turn, when you're prone, you can stand up by spending 5 feet of movement, rather than half your speed.
+
+				\subparagraph*{Redirect Attack} When a creature misses you with a melee attack roll, you can spend 1 focus point as a reaction to cause that attack to hit one creature of your choice, other than the attacker, that you can see within 5 feet of you.
+			}
+
+			\feature[11]{Drunkard's Luck}{
+				You always seem to get a lucky bounce at the right moment. When you make an ability check, an attack roll, or a saving throw and have disadvantage on the roll, you can spend 2 focus points to cancel the disadvantage for that roll.
+			}
+			
+			\feature[17]{Intoxicated Frenzy}
+			{
+				You gain the ability to make an overwhelming number of attacks against a group of enemies. When you use your Flurry of Blows, you can make up to three additional attacks with it (up to a total of five Flurry of Blows attacks), provided that each Flurry of Blows attack targets a different creature this turn.
+			}
+		}
+		\subclass{Way of the Four Elements}{
+			The tradition of the Four Elements encompasses Monks who tap into the power of the Elemental Planes through their practice of martial arts. Some of these Monks focus on a single element, learning to wreathe their fists in fire and cause explosive bursts of flame, or to wield mighty gusts of icy wind. Others weave the elements together and learn a variety of techniques to harness the appropriate elemental force for each particular circumstance.
+		}{
+			\feature[3]{Elemental Attunement}
+			{
+				You are attuned to one of the four elemental planes; Earth, Air, Fire and Water. You can change which plane you are attuned to at the start of your turn, by expending a Focus Point. 
+
+				Whilst attuned to an element, you have the following benefits:
+			
+				\subparagraph*{Air} you know the \textit{gust} cantrip
+				\subparagraph*{Earth} you know the \textit{mold earth} cantrip
+				
+				\subparagraph*{Fire} you know the \textit{control flames} cantrip
+
+				\subparagraph*{Water} you know the \textit{shape water} cantrip
+	
+				You can choose for your unarmed strikes to deal damage of a type associated with your current attuned element. Fire (Fire), Cold (Water), Acid or Poison (Earth), Lightning or Thunder (Air). If there is a choice, you make this choice when you assume your Affinity - you must spend a focus point to make different choice.
+			}
+
+			\feature[3]{Elemental Shroud}{
+				You may also enter into a state of heightened elemental power -- your Elemental Shroud -- by expending a Focus Point as a bonus action. This effect lasts for 10 minutes or until you are incapacitated. Whilst empowered in this way, you are wreathed in energy associated with your current element, and gain the following benefits:
+				
+				\subparagraph*{Fire} When you deal fire damage, you deal half the damage dealt to another creature witin 5ft of your target.
+
+				\subparagraph*{Water} Your unarmed strikes have a reach of 10ft
+
+				\subparagraph*{Earth} Your unarmed strikes deal additional damage equal to twice your proficiency modifier.
+
+				\subparagraph*{Wind} When you hit a target with an unarmed strike, the target must make a Strength saving throw; on a failure you may move the target up to 10ft in any direction
+			}
+
+			
+				
+			
+
+			\feature[6]{Elemental Burst}
+			{
+				As an action whilst your Elemental Shroud is active, you can spend 2 Focus points to cause energy to burst in a 20ft radius sphere centred on a point you can see within 120ft. 
+
+				\subparagraph*{Fire} Each creature in the sphere must make a Dexterity saving throw, or take fire damage equal to 3 rolls of your Martial Arts dice, halved on a successful save. 
+
+				\subparagraph*{Water} Each creature in the sphere must make Strength saving throw, or take damage equal to your Martial Arts dice, and be knocked prone. 
+
+				\subparagraph*{Earth} Each creature in the sphere must make a Constitution saving throw or become \textit{poisoned}. They may repeat this save at the end of each turn, ending the effect on a success.
+
+				\subparagraph*{Wind} Each creature in the sphere must expend their reaction, or take lightning damage equal to 3 rolls of your Martial Arts dice.
+			}
+
+			\feature[11]{Stride of the Elements}
+			{
+				Whilst your Elemental Shroud is active, you gain additional means of moving depending on your current attunement.
+
+				\subparagraph*{Fire} By expending all of your movement, you may teleport to an empty space you can see within 30ft.
+
+				\subparagraph*{Water} You gain a swimming speed equal to your walking speed
+
+				\subparagraph*{Wind} You gain a flying speed equal to half your walking speed
+
+				\subparagraph*{Earth} You gain a burrowing speed equal to half your walking speed. You are blind whilst you are burrowed.
+			}
+
+			\feature[17]{Elemental Epitome}
+			{
+				You have resistance to the damage type associated with your current Elemental Attunement. Whilst your Shroud is active, this becomes Immunity. 
+				
+				You also gain the following benefits when you use your Step of the Wind ability whilst your Shroud is active:
+
+				\subparagraph*{Fire} The first time you move within 5ft of a creature, it takes fire damage equal to your martial arts dice.
+				
+				\subparagraph*{Lightning} You may move through a creature's space, provided you have enough movement to reach the other side. 
+
+				\subparagraph*{Water} You freeze the surface of water or lava which you run across, leaving a solid path which your allies may follow.
+
+				\subparagraph*{Earth} If you move within 5ft of a creature, they must perform a Strength Saving Throw, or be moved with you as you move. When your movement finishes, they choose an empty space within 5ft of you to end up.
+			}
+
+
+		}
+		\subclass{Way of the Kensei}
+			{Monks of the Way of the Kensei train relentlessly with their weapons, to the point where the weapon becomes an extension of the body. Founded on a mastery of sword fighting, the tradition has expanded to include many different weapons.
+
+			A kensei sees a weapon in much the same way a calligrapher or painter regards a pen or brush. Whatever the weapon, the kensei views it as a tool used to express the beauty and precision of the martial arts. That such mastery makes a kensei a peerless warrior is but a side effect of intense devotion, practice, and study.}{
+				\feature[3]{Kensei Weapon}
+				{
+					As part of a long rest, you may focus on a weapon which lacks the heavy or special properties, or a longbow. You gain proficiency in that weapon if you did not have it, and you learn one additional Weapon Technique which can be applied to that weapon.
+
+					Unless this choice is also on the \textit{Unarmored Technique} list, you may only use this Technique with your Kensei Weapon.
+				}
+
+				\feature[3]{Path of the Kensei}
+				{
+					Depending on the weapon chosen as your Kensei weapon, you gain an additional benefit. If you chose a melee weapon, you gain \textbf{Agile Parry}, a ranged weapon grants \textbf{Kensei's Shot}
+
+					\subparagraph*{Agile Parry} If you take the Attack action, and are holding your kensei weapon, you can use it to defend yourself if it is a melee weapon. You gain a +2 bonus to AC until the start of your next turn, while the weapon is in your hand and you aren't incapacitated.
+
+					\subparagraph*{Kensei's Shot} You can use a bonus action on your turn to make your ranged attacks with a kensei weapon more deadly. When you do so, for the duration of your turn, any target you hit with a ranged attack using a kensei weapon takes an extra 1d4 damage of the weapon's type. 
+				}
+
+				\feature[6]{One with the Blade}
+				{
+					You extend your focus into your kensei weapons, granting you the following benefits.
+
+					\subparagraph*{Magic Kensei Weapons} Your attacks with your kensei weapons count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage.
+
+					\subparagraph*{Deft Strike} When you hit a target with a kensei weapon, you can spend 1 focus point to cause the weapon to deal extra damage to the target equal to your Martial Arts die. You can use this feature only once on each of your turns.
+
+					\subparagraph*{Additional Technique} You may learn two valid techniques whne you choose a Kensei weapon
+				}
+
+
+				\feature[11]{Sharpen the Blade}
+				{
+					You gain the ability to augment your weapons further with your focus. As a bonus action, you can expend up to 3 focus points to grant one kensei weapon you touch a bonus to attack and damage rolls when you attack with it. The bonus equals the number of focus points you spent. This bonus lasts for 1 minute or until you use this feature again. This feature has no effect on a magic weapon that already has a bonus to attack and damage rolls.
+				}
+
+				\feature[11]{Additional Weapon}
+				{
+					You may choose two weapons to be your Kensei weapon. When you choose Techniques, you may choose from those applicable to either weapon
+				}
+
+				\feature[17]{Unerring Accuracy}
+				{
+					Your mastery of weapons grants you extraordinary accuracy. If you miss with an attack roll using a monk weapon on your turn, you can reroll it. You can use this feature only once on each of your turns.
+				}
+
+
+			}
+		\subclass{Way of Mercy}
+			{Monks of the Way of Mercy learn to manipulate the life force of others to bring aid to those in need. They are wandering physicians to the poor and hurt. However, to those beyond their help, they bring a swift end as an act of mercy.
+
+			Those who follow the Way of Mercy might be members of a religious order, administering to the needy and making grim choices rooted in reality rather than idealism. Some might be gentle-voiced healers, beloved by their communities, while others might be masked bringers of macabre mercies.
+			
+			The walkers of this way usually don robes with deep cowls, and they often conceal their faces with masks, presenting themselves as the faceless bringers of life and death.}
+			{
+				\feature[3]{Implements of Mercy}
+				{
+					You gain proficiency in the Insight and Medicine skills, and you gain proficiency with your choice of the herbalism kit or the poisoner's kit. 
+				}
+				\feature[3]{Hand of Healing}
+				{
+					Your mystical touch can mend wounds. As an action, you can spend 1 focus point to touch a creature and restore a number of hit points equal to a roll of your Martial Arts die + your Wisdom modifier.
+
+					When you empower your Flurry of Blows, you can replace one of the unarmed strikes with a use of this feature without spending a focus point for the healing.
+				}
+				\feature[3]{Hand of Harm}
+				{
+					As you heal, so can you harm. When you hit a creature with an unarmed strike, you can spend 1 focus point to deal extra necrotic damage equal to one roll of your Martial Arts die + your Wisdom modifier. You can use this feature only once per turn.
+				}
+
+				\feature[6]{Physician's Touch}
+				{
+										You can administer even greater cures with a touch, and if you feel it's necessary, you can use your knowledge to cause harm.
+
+					When you use Hand of Healing on a creature, you can also end one disease or one of the following conditions affecting the creature: blinded, deafened, paralyzed, poisoned, or stunned.
+
+					When you use Hand of Harm on a creature, you can subject that creature to the poisoned condition until the end of your next turn.
+				}
+
+				\feature[11]{Flurry of Healing and Harm}
+				{
+					You can now mete out a flurry of comfort and hurt. When you empower your Flurry of Blows, you can now replace each of the unarmed strikes with a use of your Hand of Healing, without spending focus points for the healing.
+
+					In addition, when you make an hit a target with an empowered Flurry of Blows, you can use Hand of Harm with that strike without spending the focus point for Hand of Harm. You can still use Hand of Harm only once per turn.
+				}
+
+				\feature[17]{Hand of Ultimate Mercy}
+				{
+					Your mastery of life energy opens the door to the ultimate mercy. As an action, you can touch the corpse of a creature that died within the past 24 hours and expend 5 focus points. The creature then returns to life, regaining a number of hit points equal to 4d10 + your Wisdom modifier. If the creature died while subject to any of the following conditions, it revives with them removed: blinded, deafened, paralyzed, poisoned, and stunned.
+
+					Once you use this feature, you can't use it again until you finish a long rest.
+				}
+			}
+		\subclass{Way of the Open Hand}
+			{
+				Monks of the Way of the Open Hand are the ultimate masters of martial arts combat, whether armed or unarmed. They learn techniques to push and trip their opponents, manipulate focus to heal damage to their bodies, and practice advanced meditation that can protect them from harm.
+			}{
+			\feature[3]{Open Hand Technique}
+			{
+				You learn an additional Weapon Technique from the list in the \textit{Martial Arts} feature. When you use your Flurry of Blows feature, you may apply one of these Techniques.
+			}
+
+			\feature[6]{Wholeness of Body}
+			{
+				When you use your Quickened Healing feature, you roll two martial arts dice instead of one, and you may end the \textit{poisoned}, \textit{blinded} or \textit{deafened} conditions.
+			}
+
+			\feature[11]{Tranquil Steps}
+			{
+				When you end a turn without making an attack roll against a target, you may immediately take an additional \textit{Step of the Wind}, without expending a bonus action. 
+			}
+
+			\feature[17]{Quivering Palm}
+			{
+				When you hit a creature with an Unarmed Strike, you may expend up to 8 Focus Points. The target takes 2d12 force damage for each focus point you expended, or half as much if they succed in a Constitution Saving Throw (against your Focus DC).
+			}
+			}
+		\subclass{Way of the Shadow}{
+			Monks of the Way of Shadow follow a tradition that values stealth and subterfuge. These monks might be called ninjas or shadowdancers, and they serve as spies and assassins. Sometimes the members of a ninja monastery are family members, forming a clan sworn to secrecy about their arts and missions. Other monasteries are more like thieves' guilds, hiring out their services to nobles, rich merchants, or anyone else who can pay their fees. Regardless of their methods, the heads of these monasteries expect the unquestioning obedience of their students.
+		}{
+			\feature[3]{Shadow Arts}
+			{
+				Through rigorous training, you have learned to draw on the power of the Shadowfell, gaining the following benefits:
+
+				\subparagraph*{Darkvision} You gain Darkvision with a range of 60 feet. If you already have Darkvision, its range increases by 60 feet.
+
+				\subparagraph*{Dark Dweller} You gain proficiency in your choice of Stealth or Sleight of Hand.
+
+				\subparagraph*{Shadowy Figments} You know the Minor Illusion cantrip and use Wisdom as the spellcasting ability for it.
+			}
+
+			\feature[3]{Cloak of Shadows}
+			{
+				As an action, you may spend a focus point to douse the light around you, cloaking yourself in shadows for one minute. A 15ft radius sphere around you is filled with your choice of dim light, or darkness. This sphere remains dark and dim, regardless of other sources of light nearby. 
+
+				\subparagraph*{Dim Light} Everyone inside the sphere has advantage on Stealth checks.
+
+				\subparagraph*{Darkness} Everyone except you inside the sphere has the \textit{blinded} condition until they leave the sphere, and the sphere blocks anyone from outside seeing in (even if they have darkvision).
+
+				The sphere moves with you as you move, centred on your current square. The Dim Light option is generally not noticeable in itself (depending on Stealth Checks); but the Darkness Sphere is easily visible whilst in bright light (even if it cannot be seen through). When you take radiant damage, perform a Concentration Saving Throw; on a failure this effect ends early.
+			}
+
+			\feature[6]{Shadow Step}
+			{
+				Whilst your Cloak of Shadows is active, as a bonus action you may teleport to another region of shadow. Choose an unoccupied area you can see within 60ft which is within darkness or dim light. You have advantage on the next attack you make before the end of the turn.
+			}
+
+			\feature[11]{Emerge from Darkness}
+			{
+				When you use your Shadow Step ability, you may choose to teleport to a region which is not in dim light or darkness; this immediately ends your Cloak of Shadows ability.
+			}
+
+			\feature[17]{Invisible Stalker}
+			{
+				When your Cloak of Shadows ends (for any reason), you may expend your reaction to become invisible. You remain invisible until you make an attack, cast a spell, or enter an area of bright light.
+
+				Whilst you are invisible, you score a critical hit on a dice roll of 18, 19 or 20.
+			}
+		}
+		\subclass{Way of the Sun Soul}
+			{Monks of the Way of the Sun Soul learn to channel their life energy into searing bolts of light. They teach that meditation can unlock the ability to unleash the indomitable light shed by the soul of every living creature.}
+			{
+				\feature[3]{Radiant Bolt}
+				{
+					When you make an Unarmed Strike, you may replace the attack with a special ranged spell attack, which uses Wisdom as its modifier. Make a ranged spell attack roll; on a hit the target takes radiant damage equal to your martial arts dice + your Wisdom modifier. 
+				}
+				\feature[3]{Inner Radiance}
+				{
+					You learn the \textit{light} cantrip, and may cast it on yourself without requiring any components.
+				}
+
+				\feature[6]{Searing Arc}
+				{
+					As an action, you may project your Focus into a searing cone of energy. All targets in a 15ft cone must make a Constitution saving throw, or take radiant damage equal to two rolls of your martial arts dice + your Wisdom modifier, or half as much on a success.
+
+					You may empower this ability by expending focus points:
+					\subparagraph*{Scorching Heat} You expend up to 3 focus points; roll an additional martial arts dice for each focus point you spent. You may change the damage type dealt to Fire.
+
+					\subparagraph*{Blinding Light} Expend 1 Focus; targets which fail their save additionally become blinded until the end of your next turn.
+				}
+
+				\feature[11]{Radiant Soul}
+				{
+					You have \textit{resistance} to radiant damage. 
+				}
+				\feature[11]{Sunburst}
+				{
+					As an action, you magically create an orb and hurl it at a point you choose within 150 feet, where it erupts into a sphere of radiant light for a brief but deadly instant.
+
+					Each creature in that 20-foot-radius sphere must succeed on a Constitution saving throw or take radiant damage equal to two rolls of your martial arts dice. A creature doesn't need to make the save if the creature is behind total cover that is opaque.
+
+					You may apply the \textit{Scorching Heat} and \textit{Blinding Light} abilities to this attack.
+				}
+
+				\feature[17]{Sun Shield}
+				{
+					You become wreathed in a luminous, magical aura. You shed bright light in a 30-foot radius and dim light for an additional 30 feet. You can extinguish or restore the light as a bonus action.
+
+					If a creature hits you with a melee attack while this light shines, it takes radiant damage equal to twice your Wisdom modifier.
+				}
+			}
+}

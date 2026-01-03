@@ -1,0 +1,791 @@
+\class{Cleric}{
+	Clerics are intermediaries between the mortal world and the distant planes of the gods. As varied as the gods they serve, clerics strive to embody the handiwork of their deities. No ordinary priest, a cleric is imbued with divine magic: Clerics are the champions of the Gods they serves, and thus gain the ability to channel the power of the Divine.
+
+	Clerics combine the helpful magic of healing and inspiring their allies with spells that harm and hinder foes. They can provoke awe and dread, lay curses of plague or poison, and even call down flames from heaven to consume their enemies. For those evildoers who will benefit most from a mace to the head, clerics depend on their combat training to let them wade into melee with the power of the gods on their side.
+}{Cleric.tex}{
+
+	\classCore{
+		Wisdom
+		}{
+		d8
+		}{
+		Wisdom, Charisma
+		}{
+		\textit{Choose 2}:   History, Insight, Medicine, Persuasion, or Religion
+		}{
+			Simple Weapons
+		}{
+			Light and Medium armor and Shields
+		}{
+			\textit{(None)}
+		}{
+			An priest's pack, and (\textit{choose one}):
+			\begin{itemize}
+				\item Chain Shirt, Shield, Mace
+				\item Holy Water and 50gp
+			\end{itemize}
+		}
+		{
+			\item Gain no skills, and do not gain Shield proficiency
+		}
+
+	\feature[1]{Spellcasting}
+	{
+		You gain the \textit{Spellcasting} ability. Cleric Spellcasting has the following properties:
+	
+		\begin{itemize}
+			\item You can only learn spells and cantrips from the cleric spell list
+			\item The number of cantrips known and spell slots you have at each level is given by the Spell Slot list above.
+			\item You are a \textbf{Prepared Caster}, choosing from your entire spell list at the end of every long rest. The number of spells you can have prepared is equal to your Cleric Level + your Wisdom Modifier (minimum of 1).
+			\item Wisdom is your casting statistic.
+			\item You may cast Ritual Spells, if you have them prepared
+			\item You may use a \textit{Holy Symbol} as a spellcasting focus, and this may be emblazoned on a shield or other item.
+		\end{itemize}
+	}
+
+	\feature[1]{Divine Domain}
+	{
+		The defining quality of a Cleric is the God which they serve; this is manifest through a \textit{Domain}. This functions as your Subclass. Choose from one of the Divine Domain options at the end of the Cleric section.
+
+		This grants you additional spells, your Holy Orders, new ways to use your Channel Divinity and a number of other benefits, depending on the domain.
+	}
+
+	\feature[2]{Channel Divinity}
+	{
+		You gain the ability to channel divine energy directly from your deity, using that energy to fuel magical effects. You start with three such effects, and most domains grant you additional effects.
+
+		When you use your Channel Divinity, you choose which effect to create. Some Channel Divinity effects require saving throws. When you use such an effect from this class, the DC equals your cleric spell save DC.
+
+		You may use your Channel Divinity a number times equal to the `Channel Divinity' column in the Cleric Class Table, regaining used at the end of a short or long rest.
+
+		\subsubsection{Divine Spark}
+			As a bonus action, you touch your holy symbol, utter a prayer, and regain one expended spell slot, the level of which can be no higher than half your proficiency bonus (rounded up).
+
+		\subsubsection{Turn Undead}
+			As an action, you present your holy symbol and speak a prayer censuring the undead. Each undead that can see or hear you within 30 feet of you must make a Wisdom saving throw. If the creature fails its saving throw, it is turned for 1 minute or until it takes any damage.
+
+			A turned creature must spend its turns trying to move as far away from you as it can, and it can't willingly move to a space within 30 feet of you. It also can't take reactions. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If there's nowhere to move, the creature can use the Dodge action.
+	}
+
+	\feature[3]{Holy Orders}
+	{
+		You have settled into the role that you will play in serving your God. Choose from the following options:
+
+		\subparagraph*{Inquisitor} You gain proficiency in Martial Weapons and Heavy Armour.
+
+		\subparagraph*{Healer} You gain expertise in Medicine. Whenever you take an action which restores hitpoints, the target regains additional HP equal to your Proficiency Bonus.
+
+		\subparagraph*{Priest} You may learn one additional cantrip, and gain a bonus to Arcana and Religion checks equal to your Wisdom modifier.
+
+		\subparagraph*{Missionary} You gain expertise in the Persuasion and Insight skills, and your movement speed increases by 5ft.
+	}
+
+	\feature[5]{Destroy Undead}
+	{
+		When you use the \textit{Turn Undead} ability, you may choose to additionally sear them with divine energy. Roll a number of d8s equal to your Proficiency Bonus; all unead which fail their save take this amount of radiant damage. 
+
+		Undead reduced to 0HP in this fashion are reduced to ash and dust.
+	}
+
+	\feature[7]{Holy Office}
+	{
+		You gain another bonus based on the Holy Order you have chosen to follow:
+
+		\subparagraph*{Inquisitor} Once per turn when you hit a target with a melee weapon attack, you may add an additional 1d8 radiant or necrotic damage (your choice) to the damage.
+
+		\subparagraph*{Healer} When you take the Help Action, you may choose to grant Temporary Hit Points equal to your Wisdom Modifier to the individual you have helped.
+
+		\subparagraph*{Priest} You may add your Wisdom modifier to damage dealt with any Cleric cantrip
+
+		\subparagraph*{Missionary} Whilst you are not wearing armour, you gain a bonus to your AC equal to your Charisma modifier (minimum of 1).
+	}
+
+	\feature[10]{Divine Intervention}
+	{
+		You can call on your deity to intervene on your behalf when your need is great.
+
+		As an action, you describe the assistance you seek; you may only ask for assistance once per long rest.
+		
+		The most common use of this ability is to ask your God to permit you to (as part of the same action) cast any spell on the Cleric Spell list of 5th level or lower, without expending a spell slot or material component.
+		
+		Alternatively, you may ask for a more complex favour, or one which falls outside the scope of a cleric spell. The DM determines if your God would provide the requested assistance, and what form it would take; you must then roll a percentile dice. If you roll a number equal to or lower than your cleric level, your deity intervenes. If this check succeeds, you may not use this ability for 7 days.  
+	}
+
+	\feature[14]{Holy See}
+	{
+		\subparagraph*{Inquisitor} Increase the damage dealt by your Holy Office effect to 2d8.
+
+		\subparagraph*{Healer} Once per day, you may revive a dead creature, as if with \textit{Revivify} without expending a spell slot or material component. This effect does not count as magical.
+
+		\subparagraph*{Priest} When you cast a cleric cantrip which deals damage, you may additionally take the Help action.
+
+		\subparagraph*{Missionary} Whenever you roll initiative you gain the effects of the \textit{sancturary} spell.
+	}
+
+	\feature[20]{Divine Connection}
+	{
+		You have a direct connection to your deity, empowering your calls for Divine Intervention. 
+
+		When you call for Divine Intervention, your percentile check automatically succeeds, and you may use the ability to replicate cleric spells of up to 8th level. 
+
+		When you use your Divine Intervention in this fashion, you may not use it again for 7 days.
+	}
+	\spellList{}
+	\subclassList{Divine Domains}
+		{\small In a pantheon, every deity has influence over different aspects of mortal life and civilization, called a deity's domain; though some Domains overlap with multiple deities, and some deities overlap into multiple domains; as interpreted by those who worship them.}
+		\begin{DndSidebar}{Domains \& Deities}
+			The standard setting of D\&D assumes (more or less) that there is a `God for Everything'; this is not necessarily the case on the Confluence, where the Gods have a much narrower focus. There is, for example, no `God of Fire' on the Confluence; those who worship or revere fire instead Worship in the Primordial Temples; and it is from this abstract worship that the Clerics draw their power. Similarly, there are a few clerics who worship in the Elder Temples, giving praise to the `Elder Gods' Mystra, Lothal and Dunatis. These beings, though termed `Elder Gods' are unknowable and uncontactable; they may not even be `Gods' as many people understand them. 
+
+			A Cleric doesn't always gain their power from worshipping a God with whom they have a personal connection (though many do); some clerics gain their power through the sheer power of belief, and the connection that forges with the Divine.
+		\end{DndSidebar}
+
+		The available Domains are:
+
+
+		{\small 
+		\subparagraph*{Arcana Domain} The domain of clerics who blur the line between wizards and clerics; channeling acane forces through the power of their own belief. The Arcana domain is mostly followed by Clerics of the Wizard God Elminster, a handful of Clerics of Koios, and those of the Elder Temples of Mystra.
+
+		\subparagraph*{Death Domain} The domain of evil clerics who worship Gods of chaos and death, and gain the ability to channel the foul forces of necromancy. The Death domain is followed by Clerics of Asmodeus and Uhriman-Apep, and the more evil-leaning of the followers of Ianus.
+
+		\subparagraph*{Forge Domain} The domain of artisans and crafters who work with metal, forge mighty weapons and raise cities; Forge clerics have the ability to fortify weapons and armour, and to create new items seemingly from thin air. The Forge Domain is followed particularly by Clerics of Ormuzd, as well as Cheg'Sen and The Morrigan.
+
+		\subparagraph*{Grave Domain} The domain of those who watch over and protect the transition between life and death; giving them the ability to protect the living from crossing the line, and sense the presence of the undead. The Grave Domain is followed by most clerics of Ianus, and many priests of Moloch.
+
+		\subparagraph*{Knowledge Domain} The domain of those clerics who value learning and understanding above all; they have the ability to learn new knowledge and skills in a moment and are peerless in their chosen field of expertise. The Knowledge domain is followed primarily by Clerics of Koios and the many other minor Gods of secret and forgotten knowledge.
+
+		\subparagraph*{Life Domain} The domain of Clerics dedicated to the preservation of life, and the healing of the sick and the wounded; unparalleled healers, when most people envisage a cleric, they are of the Light Domain, and are typically followers of the Ashvins or Ba'al.
+
+		\subparagraph*{Light Domain} The Light domain is an unusual one since it is, primarily, the domain of the Primordial Temples; Light Clerics are typically associated with burning fires, purifying light and the radiance of the dawn. However, many clerics channel the powers of Righteousness, Joy and Beauty in a way which manifest in a similar fashion. As a result, there are many different kinds of Cleric who follow the Light Domain; from Primordial Clerics, to the Justice-imbued Clerics of Bahamut, or those clerics of Ufrosne who view light as a metaphor for beauty and love.
+
+		\subparagraph*{Nature Domain} The domain of those clerics who have sworn to protect the living creatures of the world; gaining the power to manipulate the beasts of the earth, and the plants which grow from them. The Nature domain is followed by almost all Clerics of Aja-Ashira and Ba'al; and a few from the Primordial Temple of Earth.
+
+		\subparagraph*{Order Domain} The domain of those who believe in the upholding of law, authority and the natural Order of things; gaining the ability to issue orders and commands with Divine Authority. The Order domain is followed by most Clerics of Cheg'Sen, and a few priests of Koios, and the scant few Clerics of Pathos which remain.
+
+		\subparagraph*{Peace Domain} The domain of those who would forgo violence and death, and instead promote unity and love; gaining the ability to protect their loved ones and calm angered spirits. The Peace domain is typically followed by Clerics of Ufrosne and Xu.
+
+		\subparagraph*{Tempest Domain} The domain of storms, lightning and energy; granting their clerics  the power of the storm. This is almost entirely a Primordial domain with no Gods -- though a few Clerics of Aja-Ashira venerate the storm for its chaotic impact on nature.
+
+		\subparagraph*{Trickery Domain} The domain of pranksters and the light hearted clerics; as well as the patron of rebels and those who would stand against authority. The Trickery domain grants the ability to hide, manipulate and decieve others, and is typically followed by Clerics of Zorya and Ufrosne.
+		
+		\subparagraph*{Twilight Domain} The domain of those who stand guard between the peace of day, and the terrors of night. The Twilight domain gives Clerics the power to wade into combat to fight the horrors which dwell in darkness, and protect others from them. Typically followed by Clerics of Bahamut and Zorya.
+
+		\subparagraph*{War Domain} The domain of those who have dedicated their priestly prowess to battle; either because of their Gods command, or because great hardship has demanded it. Almost all Clerics of the Morrigan follow the War Domain, but in times of crisis and need, Clerics of almost every chruch have taken up arms and followed the War Domain.
+		}
+
+	\newcommand\domainSpells[5]
+	{
+		\feature[1]{Domain Spells}
+		{
+			You always have the following spells prepared, and they count as Cleric spells for you:
+			\begin{DndTable}{cX}
+				Cleric Level & Spells
+				\\
+				1	& #1
+				\\
+				3 & #2
+				\\
+				5 & #3
+				\\
+				7 & #4
+				\\
+				9 & #5
+			\end{DndTable}
+		}
+	}
+
+	\subclass{Arcana Domain}{
+		Magic is an energy that suffuses the multiverse and that fuels both destruction and creation. Gods of the Arcana domain know the secrets and potential of magic intimately. For some of these gods, magical knowledge is a great responsibility that comes with a special understanding of the nature of reality. Other gods of Arcana see magic as pure power, to be used as its wielder sees fit.
+	}{
+		\domainSpells{Detect Magic, Magic Missile}
+		{Magic Weapon, Nystul's Magic Aura}
+		{Dispel Magic, Magic Circle}
+		{Arcane Eye, Leomund's Tiny Chest}
+		{Planar Binding, Teleportation Circle}
+
+		\feature[1]{Arcane Initiate}
+		{
+			You gain proficiency in the Arcana skill, and you gain two cantrips of your choice from the wizard spell list. For you, these cantrips count as cleric cantrips.
+		}
+
+		\feature[2]{Arcane Abjuration}
+		{
+			When you use your \textit{Turn Undead} feature (and at higher levels, \textit{Destroy Undead}), you may choose to affect one of Celestials, Elemental, Fey or Fiends, in place of Undead.
+
+			A creature (other than undead) which is reduced to 0HP by this feature is instead \textit{Banished} back to its home plane.
+		}
+
+		\feature[6]{Spell Breaker}
+		{
+			When you restore hit points to an ally with a spell of 1st level or higher, you can also end one spell of your choice on that creature. The level of the spell you end must be equal to or lower than the level of the spell slot you use to cast the healing spell.
+		}
+
+		\feature[17]{Arcane Mastery}
+		{
+			At 17th level, you choose four spells from the wizard spell list, one from each of the following levels: 6th, 7th, 8th, and 9th. You add them to your list of domain spells. Like your other domain spells, they are always prepared and count as cleric spells for you.
+		}
+	}
+	\subclass{Death Domain}{
+		The Death domain is concerned with the forces that cause death, as well as the negative energy that gives rise to undead creatures. Most Death Domain Clerics are evil, and follow the teachings of one of the less reputable Gods
+	}{
+		\domainSpells{False Life, Ray of Sickness}
+		{Blindness/Deafness, Ray of Enfeeblement}
+		{Animate Dead, Vampric Touch}
+		{Blight, Death Ward}
+		{Antilife Shell, Cloudkill}
+
+		\feature[1]{Reaper}
+		{
+			You learn the \textit{Chill Touch} cantrip; it counts as a Cleric Cantrip, and does not count against the number of cantrips you many learn.
+
+			Additionally, when you cast a necromancy cantrip that normally targets only one creature, you may instead target two creatures which are within range and within 5ft of each other.
+		}
+
+		\feature[1]{Vile Touch}
+		{
+			When you deal damage to a target with a spell or magical effect, you may choose to replace the damage type with necrotic. 
+
+			You \textit{must} use this feature when dealing radiant damage.
+		}
+
+		\feature[2]{Channel Divinity}
+		{
+			You gain a new use of your Channel Divinity:
+
+			\subsubsection{Touch of Death}
+
+				When you hit a creature with a melee attack, you can use Channel Divinity to deal extra necrotic damage to the target. The damage equals 5 + twice your cleric level.
+		}
+		\feature[6]{Inescapable Destruction}
+		{
+			Starting at 6th level, your ability to channel negative energy becomes more potent. Necrotic damage dealt by your cleric spells and Channel Divinity options ignores resistance to necrotic damage.
+		}
+
+		\feature[17]{Improved Reaper}
+		{
+			When you cast a Necrmancy Spell of 5th level (or less) which targets only one creature, you may instead target two creatures in range and within 5ft of each other. 
+		}
+	}
+	\subclass{Forge Domain}{
+		The gods of the forge are patrons of artisans who work with metal, from a humble blacksmith who keeps a village in horseshoes and plow blades to the mighty elf artisan whose diamond-tipped arrows of mithral have felled demon lords. The gods of the forge teach that, with patience and hard work, even the most intractable metal can be transformed from a lump of ore to a beautifully wrought object. 
+	}{
+
+		\domainSpells{Identify, Searing Smite}
+		{Heat Metal, Magic Weapon}
+		{Elemental Weapon, Protection from Energy}
+		{Fabricate, Wall of Fire}
+		{Animate Objects, Creation}
+
+		\feature[1]{Bonus Proficiencies}
+		{
+			You gain proficiency with Smith's tools
+		}
+
+		\feature[1]{Blessing of the Forge}
+		{
+			At 1st level, you gain the ability to imbue magic into a weapon or armor. At the end of a long rest, you can touch one nonmagical object that is a suit of armor or a simple or martial weapon. Until the end of your next long rest or until you die, the object becomes a magic item, granting a +1 bonus to AC if it's armor or a +1 bonus to attack and damage rolls if it's a weapon.
+
+			Once you use this feature, you can't use it again until you finish a long rest.
+		}
+
+		\feature[2]{Channel Divinity}
+		{
+			You gain a new use of your Channel Divinity:
+
+			\subsubsection{Artisan's Blessing}
+
+				You conduct an hour-long ritual that crafts a nonmagical item that must include some metal: a simple or martial weapon, a suit of armor, ten pieces of ammunition, a set of tools, or another metal object (see chapter 5, “Equipment,” in the Player's Handbook for examples of these items). The creation is completed at the end of the hour, coalescing in an unoccupied space of your choice on a surface within 5 feet of you.
+
+				The thing you create can be something that is worth no more than 100 gp. As part of this ritual, you must lay out metal, which can include coins, with a value equal to the creation. The metal irretrievably coalesces and transforms into the creation at the ritual's end, magically forming even nonmetal parts of the creation.
+				
+				The ritual can create a duplicate of a nonmagical item that contains metal, such as a key, if you possess the original during the ritual.
+		}
+
+		\feature[6]{Soul of the Forge}
+		{
+			Your mastery of the forge grants you special abilities. You gain Resistance to Fire damage, and when you would deal Radiant damage, you may instead choose to deal fire damage.
+
+			Additionally, you gain Proficiency in Heavy Armour. If you are already proficient, you instead gain +1AC whilst wearing heavy armour.
+		}
+
+		\feature[17]{Saint of Forge and Fire}
+		{
+			At 17th level, your blessed affinity with fire and metal becomes more powerful:
+			\begin{itemize}
+				\item You gain immunity to fire damage.
+				\item While wearing heavy armor, you have resistance to bludgeoning, piercing, and slashing damage from nonmagical attacks.
+			\end{itemize}
+	}
+	}
+	\subclass{Grave Domain}{
+		Gods of the grave watch over the line between life and death. To these deities, death and the afterlife are a foundational part of the multiverse. To desecrate the peace of the dead is an abomination. Followers of these deities seek to put wandering spirits to rest, destroy the undead, and ease the suffering of the dying. Their magic also allows them to stave off death for a time, particularly for a person who still has some great work to accomplish in the world. This is a delay of death, not a denial of it, for death will eventually get its due.
+	}{
+		\domainSpells{Bane, False Life}
+		{Gentle Repose, Ray of Enfeeblement}
+		{Revivify, Vampric Touch}
+		{Blight, Death Ward}
+		{Antilife Shell, Raise Dead}
+
+		\feature[1]{Circle of Mortality}
+		{
+			You gain the ability to manipulate the line between life and death. When you would normally roll one or more dice to restore hit points with a spell to a creature at 0 hit points, you instead use the highest number possible for each die.
+
+			In addition, you learn the spare the dying cantrip, which doesn't count against the number of cleric cantrips you know. For you, it has a range of 30 feet, and you can cast it as a bonus action.
+		}
+
+		\feature[1]{Eyes of the Grave}
+		{
+			You gain the ability to occasionally sense the presence of the undead, whose existence is an insult to the natural cycle of life. As an action, you can open your awareness to magically detect undead. Until the end of your next turn, you know the location of any undead within 60 feet of you that isn't protected from divination magic. This sense doesn't tell you anything about a creature's capabilities or identity.
+
+			You can use this feature a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a long rest.
+		}
+
+		\feature[2]{Channel Divinity}
+		{
+			You gain a new use of your Channel Divinity:
+
+			\subsubsection{Path to the Grave}
+				As an action, you choose one creature you can see within 30 feet of you, cursing it until the end of your next turn. The next time you or an ally of yours hits the cursed creature with an attack, the creature has vulnerability to all of that attack's damage, and then the curse ends.
+		}
+
+		\feature[6]{Sentinel at Death's Door}
+		{
+			You gain the ability to impede death's progress. As a reaction when you or a creature you can see within 30 feet of you suffers a critical hit, you can turn that hit into a normal hit. Any effects triggered by a critical hit are canceled.
+
+			You can use this feature a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a long rest.
+		}
+
+		\feature[17]{Keeper of Souls}
+		{
+			Starting at 17th level, you can seize a trace of vitality from a parting soul and use it to heal the living. When an enemy you can see dies within 60 feet of you, you or one creature of your choice that is within 60 feet of you regains hit points equal to the enemy's number of Hit Dice. You can use this feature only if you aren't incapacitated. Once you use it, you can't do so again until the start of your next turn.
+		}
+
+
+	}
+	\subclass{Knowledge Domain}{Some Clerics teach that knowledge is to be gathered and shared in libraries and universities, or promote the practical knowledge of craft and invention. Some deities hoard knowledge and keep its secrets to themselves. And some promise their followers that they will gain tremendous power if they unlock the secrets of the multiverse. Followers of these gods study esoteric lore, collect old tomes, delve into the secret places of the earth, and learn all they can. }{
+		\domainSpells{Command, Identify}
+		{Augury, Suggestion}
+		{Nondetection, Speak with Dead}
+		{Arcane Eye, Confusion}
+		{Legend Lore, Scrying}
+
+		\feature[1]{Blessings of Knowledge}
+		{
+			You learn two languages of your choice. You also become proficient in your choice of two of the following skills: Arcana, History, Nature, or Religion.
+
+			Your proficiency bonus is doubled for any ability check you make that uses either of those skills.
+		}
+		\feature[2]{Channel Diviniity}
+		{
+			You gain a new use of your Channel Divinity:
+
+			\subsubsection{Knowledge of Ages}
+				As an action, you choose one skill or tool. For 10 minutes, you have proficiency with the chosen skill or tool.
+		}
+
+		\feature[6]{Channel Divinity}
+		{
+			You gain a new use of your Channel Divinity:
+
+			\subsubsection{Read Thoughts}
+			You can use your Channel Divinity to read a creature's thoughts. You can then use your access to the creature's mind to command it.
+
+			As an action, choose one creature that you can see within 60 feet of you. That creature must make a Wisdom saving throw. If the creature succeeds on the saving throw, you can't use this feature on it again until you finish a long rest.
+			
+			If the creature fails its save, you can read its surface thoughts (those foremost in its mind, reflecting its current emotions and what it is actively thinking about) when it is within 60 feet of you. This effect lasts for 1 minute.
+			
+			During that time, you can use your action to end this effect and cast the suggestion spell on the creature without expending a spell slot. The target automatically fails its saving throw against the spell.
+		}
+
+		\feature[17]{Visions of the Past}
+		{
+			Starting at 17th level, you can call up visions of the past that relate to an object you hold or your immediate surroundings. You spend at least 1 minute in meditation and prayer, then receive dreamlike, shadowy glimpses of recent events. You can meditate in this way for a number of minutes equal to your Wisdom score and must maintain concentration during that time, as if you were casting a spell.
+
+			Once you use this feature, you can't use it again until you finish a short or long rest.
+
+			Object Reading. Holding an object as you meditate, you can see visions of the object's previous owner. After meditating for 1 minute, you learn how the owner acquired and lost the object, as well as the most recent significant event involving the object and that owner. If the object was owned by another creature in the recent past (within a number of days equal to your Wisdom score), you can spend 1 additional minute for each owner to learn the same information about that creature.
+
+			Area Reading. As you meditate, you see visions of recent events in your immediate vicinity (a room, street, tunnel, clearing, or the like, up to a 50-foot cube), going back a number of days equal to your Wisdom score. For each minute you meditate, you learn about one significant event, beginning with the most recent. Significant events typically involve powerful emotions, such as battles and betrayals, marriages and murders, births and funerals. However, they might also include more mundane events that are nevertheless important in your current situation.
+		}
+	}
+	\subclass{Life Domain}{
+		The Life domain focuses on the vibrant positive energy — one of the fundamental forces of the universe — that sustains all life. The gods of life promote vitality and health through healing the sick and wounded, caring for those in need, and driving away the forces of death and undeath.
+	}{
+		\domainSpells{Bless, Cure Wounds}
+		{Lesser Restoration, Spiritual Weapon}
+		{Beacon of Hope}{Revivify}
+		{Death Ward, Guardian of Faith}
+		{Mass Cure Wounds, Raise Dead}
+
+		\feature[1]{Disciple of Life}
+		{
+			Your healing spells are more effective. Whenever you use a spell of 1st level or higher to restore hit points to a creature, the creature regains additional hit points equal to 2 + the spell's level.
+		}
+
+		\feature[2]{Channel Divinity}
+		{
+			You gain an additional way to use your Channel Divinity
+
+			\subsubsection{Preserve Life}
+			As an action, you present your holy symbol and evoke healing energy that can restore a number of hit points equal to five times your cleric level. Choose any creatures within 30 feet of you, and divide those hit points among them. This feature can restore a creature to no more than half of its hit point maximum. You can't use this feature on an undead or a construct.
+		}
+
+		\feature[6]{Blessed Healer}
+		{
+			Beginning at 6th level, the healing spells you cast on others heal you as well. When you cast a spell of 1st level or higher that restores hit points to a creature other than you, you regain hit points equal to 2 + the spell's level.
+		}
+
+		\feature[17]{Supreme Healing}
+		{
+			Starting at 17th level, when you would normally roll one or more dice to restore hit points with a spell, you instead use the highest number possible for each die. For example, instead of restoring 2d6 hit points to a creature, you restore 12.
+		}
+	}
+	\subclass{Light Domain}{Light is often seen as either a manifestation of Elemental Fire, purifying and hot, driving away the darkness; or as a metaphor for beauty and justice, joy and love. Clerics of Light span all of these ideals, promoting the ideals of rebirth and renewal, truth, vigilance, and beauty. Clerics of a the Light Domain are enlightened souls infused with radiance and the power of their gods' discerning vision, charged with chasing away lies and burning away darkness. }{
+		\domainSpells{Burning Hands, Faerie Fire}
+		{Flaming Sphere, Scorching Ray}
+		{Daylight, Fireball}
+		{Guardian of Faith}
+		{Wall of Fire}
+		{Flame Strike, Scrying}
+
+		\feature[1]{Bonus Cantrip}
+		{
+			You learn either the \textit{Light} or \textit{Dancing Lights} cantrip. This counts as a cleric cantrip for you, but does not count against the number of cantrips you may learn.
+		}
+
+		\feature[1]{Holy Fire}
+		{
+			When you deal fire or radiant damage with a Cleric Spell, you may choose to change the damage type to either fire or radiant damage. 
+		}
+
+		\feature[1]{Warding Flare}
+		{
+			You can interpose divine light between yourself and an attacking enemy. When you are attacked by a creature within 30 feet of you that you can see, you can use your reaction to impose disadvantage on the attack roll, causing light to flare before the attacker before it hits or misses. An attacker that can't be blinded is immune to this feature.
+
+			You can use this feature a number of times equal to your Wisdom modifier (a minimum of once). You regain all expended uses when you finish a long rest.
+		}
+
+		\feature[2]{Channel Divinity}
+		{
+			You gain an additional way to use your Channel Divinity:
+
+			\subsubsection{Radiance of the Dawn}
+				As an action, you present your holy symbol, and any magical darkness within 30 feet of you is dispelled. Additionally, each hostile creature within 30 feet of you must make a Constitution saving throw. A creature takes radiant damage equal to 2d10 + your cleric level and is blinded until the end of your next turn; a creature which succeeds the Saving Throw takes half as much damage, and is not blinded. A creature that has total cover from you is not affected, and creatures immune to Blinding take no damage.
+
+		}
+
+		\feature[6]{Improved Flare}
+		{
+			Your may use your Warding Flare feature when a creature that you can see within 30 feet of you attacks a creature other than you.
+		}
+
+		\feature[17]{Corona of Light}
+		{
+			You can use your action to activate an aura of sunlight that lasts for 1 minute or until you dismiss it using another action. You emit bright light in a 60-foot radius and dim light 30 feet beyond that. Your enemies in the bright light have disadvantage on saving throws against any spell that deals fire or radiant damage.
+		}
+
+
+
+	}
+	\subclass{Nature Domain}{Druids revere nature as a whole and might serve one of the Gods of Nature, or the Primordials, practicing mysterious rites and reciting all-but-forgotten prayers in their own secret tongue. But many of these deities have clerics as well, champions who take a more active role in advancing the interests of a particular nature god. These clerics might hunt the evil monstrosities that despoil the woodlands, bless the harvest of the faithful, or wither the crops of those who anger their gods.}{
+		\domainSpells{Animal Friendship, Speak with Animals}
+		{Barkskin, Spike Growth}
+		{Plant Growth, Wind Wall}
+		{Dominate Beast, Grasping Vine}
+		{Insect Plague, Tree Stride}
+
+		\feature[1]{Acolyte of Nature}
+		{
+			You learn one druid cantrip of your choice. This cantrip counts as a cleric cantrip for you, but it doesn't count against the number of cleric cantrips you know. You also gain proficiency in one of the following skills of your choice: Animal Handling, Nature, or Survival.
+		}
+
+		\feature[2]{Channel Divinity}
+		{
+			You gain an additional way to spend your Channel Divinity:
+
+			\subsubsection{Bestial Nature}
+
+				You present your Holy Symbol and expend a Channel Divinity. For one minute, or until you take damage, you take on the form of a \textit{tiny} creature. Whilst in this form, you have a walking speed of 30ft (even if your form would grant you other types of movement), and an AC of 10. Whilst in this form you cannot speak or take any action other than \textit{dash} or \textit{dodge}, but you otherwise retain your mental statistics and skills. If you take any damage, you immediately revert back into your original form, with the damage being dealt to your HP.
+
+				Whilst in this form, you can communicate with animals, as if you had cast \textit{Speak with Animals}.
+		}
+
+		\feature[6]{Dampen Elements}
+		{
+			Starting at 6th level, when you or a creature within 30 feet of you takes acid, cold, fire, lightning, or thunder damage, you can use your reaction to grant resistance to the creature against that instance of the damage.
+		}
+
+		\feature[17]{Master of Forms}
+		{
+			Whilst you are using your \textit{Bestial Nature} ability, you may gain either a flying speed or climbing speed of 30ft (as appropriate to your form), and you may cast spells whilst in your Bestial Form.
+		}
+	}
+	\subclass{Order Domain}{The Order Domain represents discipline, as well as devotion to the laws that govern a society, an institution, or a philosophy. Clerics of Order meditate on logic and justice as they serve their gods.Clerics of Order believe that well-crafted laws establish legitimate hierarchies, and those selected by law to lead must be obeyed.}{
+		\domainSpells{Command, Heroism}
+		{Hold Person, Zone of Truth}
+		{Mass Healing Word, Slow}
+		{Compulsion, Locate Creature}
+		{Commune, Dominate Person}
+
+		\feature[1]{Bonus Proficiency}
+		{
+			You gain proficiency in Intimidation \textbf{or} Persuasion.
+		}
+
+		\feature[1]{Voice of Authority}
+		{
+			You can invoke the power of law to embolden an ally to attack. If you cast a spell with a spell slot of 1st level or higher and target an ally with the spell, one ally affected by the spell (your choice) can use their reaction immediately after the spell to make one weapon attack against a creature of your choice that you can see.
+
+		}
+
+		\feature[2]{Channel Divinity}
+		{
+			You gain an additional way to use your Channel Divinity
+
+			\subsubsection{Order's Demand}
+
+				As an action, you present your holy symbol, and each creature of your choice that can see or hear you within 30 feet of you must succeed on a Wisdom saving throw or be charmed by you until the end of your next turn or until the charmed creature takes any damage. 
+		}
+
+		\feature[6]{Embodiment of Law}
+		{
+
+			If you cast a spell of the enchantment school using a spell slot of 1st level or higher, you can change the spell's casting time to 1 bonus action for this casting, provided the spell's casting time is normally 1 action.
+
+			You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses of it when you finish a long rest.
+		}
+
+		\feature[17]{Order's Wrath}
+		{
+			Enemies you designate for destruction wilt under the combined efforts of you and your allies. Once per turn, when you hit a target with a melee weapon attack, you can curse that creature until the start of your next turn. The target takes an additional 1d8 psychic damage from every attack until the beginning of your next turn.
+		}
+	}
+	\subclass{Peace Domain}{The balm of peace thrives at the heart of healthy communities, between friendly nations, and in the souls of the kindhearted. The gods of peace inspire people of all sorts to resolve conflict and to stand up against those forces that try to prevent peace from flourishing.}{
+			\domainSpells{Heroism, Sanctuary}
+			{Aid, Warding Bond}
+			{Beacon of Hope, Sending}
+			{Aura of Purity, Otiluke's Resilient Sphere}
+			{Greater Restoration, Rary's Telepathic Bond}
+
+			\feature[1]{Implement of Peace}
+			{
+				You gain proficiency in one of Insight, Performance or Persuasion.
+			}
+
+			\feature[1]{Bond of Peace}
+			{
+				You can forge an empowering bond among people who are at peace with the world. You have a number of bonds equal to three times your Proficiency Bonus.
+				
+				As an action, you choose a number of willing creatures within 30 feet of you (this can include yourself), expending a bond for each individual chosen. You create a magical bond among them for 10 minutes or until you use this feature again. While any bonded creature is within 30 feet of another, the creature can roll a d4 and add the number rolled to an ability check, or a saving throw it makes. Each creature can add the d4 no more than once per turn, and this replaces the benefit gained from the Bless spell.
+
+				A creature is removed from the bond whenever they take hostile action against another creature.; if the hostile action is taken against a member of the Bond, they are immune to this effect for 7 days.
+			}
+
+			\feature[2]{Channel Divinity}
+			{
+				You gain an additional means to use your Channel Divinity
+
+				\subsubsection{Balm of Peace}
+				{
+					As an action, you can move up to your speed, without provoking opportunity attacks, and when you move within 5 feet of any other creature during this action, you can restore a number of hit points to that creature equal to 2d6 + your Wisdom modifier (minimum of 1 hit point). A creature can receive this healing only once whenever you take this action.
+				}
+			}
+
+			\feature[6]{Protective Bond}
+			{
+				The bond you forge between people helps them protect each other. When a creature affected by your Bond of Peace feature is about to take damage, a second bonded creature within 30 feet of the first can use its reaction to teleport to an unoccupied space within 5 feet of the first creature. The second creature then takes all the damage instead.
+			}
+
+			\feature[17]{Expansive Bond}
+			{
+				The benefits of your Bond of Peace and Protective Bond features now work when the creatures are within 60 feet of each other. Moreover, when a creature uses Protective Bond to take someone else's damage, the creature has resistance to that damage.
+			}
+
+
+
+
+	}
+	\subclass{Tempest Domain}{
+		The Tempest encompasses the violence of nature; normaly through destructive storms, colossal waves and striking lightning; but also through the shaking of the earth and the eruption of volcanoes. As such it is almost entirely the domain of the Primordial Elements, and has no governing Deity. Those who worship the Storm revere the raw, untameable power of the Elements, and in return, are granted great power. 
+	}{
+		\domainSpells{Fog Cloud, Thunderwave}
+		{Gust of Wind, Shatter}
+		{Call Lightning, Lightning Bolt}
+		{Control Water, Ice Storm}
+		{Destructive Wave, Insect Plague}
+
+		\feature[1]{Holy Wrath}
+		{
+			Whenever you would deal radiant damage, you may instead choose to deal either lightning or thunder damage (your choice).
+		}
+
+		\feature[1]{Wrath of the Storm}
+		{
+			You can thunderously rebuke attackers. When a creature within 5 feet of you that you can see hits you with an attack, you can use your reaction to cause the creature to make a Dexterity saving throw. The creature takes 2d8 lightning or thunder damage (your choice) on a failed saving throw, and half as much damage on a successful one.
+
+			You can use this feature a number of times equal to your Wisdom modifier (a minimum of once). You regain all expended uses when you finish a long rest.
+		}
+
+		\feature[2]{Channel Divinity}
+		{
+			You gain an additional means of expending your channel Divinity.
+
+			\subsubsection{Destructive Wrath}
+				When you roll lightning or thunder damage, you can use your Channel Divinity to deal maximum damage, instead of rolling.
+		}
+
+		\feature[6]{Thunderbolt Strike}
+		{
+			When you deal lightning damage to a Large or smaller creature, you can also push it up to 10 feet away from you.
+		}
+
+		\feature[17]{Stormborn}
+		{
+			You have a flying speed equal to your current walking speed whenever you are not underground or indoors.
+		}
+	}
+	\subclass{Trickery Domain}{Gods of trickery are mischief-makers and instigators who stand as a constant challenge to the accepted order among both gods and mortals. They're patrons of thieves, scoundrels, gamblers, rebels, and liberators. Their clerics are a disruptive force in the world, puncturing pride, mocking tyrants, stealing from the rich, freeing captives, and flouting hollow traditions. They prefer subterfuge, pranks, deception, and theft rather than direct confrontation.}{
+
+		\domainSpells{Charm Person, Disguise Self}
+		{Mirror Image, Pass Without A Trace}
+		{Blink, Dispel Magic}
+		{Dimension Door, Polymorph}
+		{Dominate Person, Modify Memory}
+
+		\feature[1]{Blessing othe Trickster}
+		{
+			You can use your action to touch a willing creature other than yourself to give it advantage on Dexterity (Stealth) checks. This blessing lasts for 1 hour or until you use this feature again.
+		}
+
+		\feature[2]{Channel Divinity}
+		{
+			You gain an additional way to use your Channel Divinity
+			\subsubsection{Invoke Duplicity}
+
+				As an action, you create a perfect illusion of yourself that lasts for 1 minute, or until you lose your concentration (as if you were concentrating on a spell). The illusion appears in an unoccupied space that you can see within 30 feet of you. As a bonus action on your turn, you can move the illusion up to 30 feet to a space you can see, but it must remain within 120 feet of you.
+
+				For the duration, you can cast spells as though you were in the illusion's space, but you must use your own senses. Additionally, when both you and your illusion are within 5 feet of a creature that can see the illusion, you have advantage on attack rolls against that creature, given how distracting the illusion is to the target.
+		}
+
+		\feature[6]{Channel Divinity}
+		{
+			You gain an additional way to use your Channel Divinity
+
+			\subsubsection{Cloak of Shadows}
+				As an action, you become \textit{invisibile} for one minute; the effect ends whenever you make an attack roll or cast a spell.
+		}
+
+		\feature[17]{Improved Duplicity}
+		{
+			You can create up to four duplicates of yourself, instead of one, when you use Invoke Duplicity. As a bonus action on your turn, you can move any number of them up to 30 feet, to a maximum range of 120 feet.
+		}
+
+	}
+	\subclass{Twilight Domain}{The twilit transition from light into darkness often brings calm and even joy, as the day's labors end and the hours of rest begin. The darkness can also bring terrors, but the gods of twilight guard against the horrors of the night. Clerics who serve this Domain bring comfort to those who seek rest and protect them by venturing into the encroaching darkness to ensure that the dark is a comfort, not a terror.}{
+			\domainSpells{Faerie Fire, Sleep}
+			{Moonbeam, See Invisibility}
+			{Aura of Vitality, Leomund's Tiny Hut}
+			{Aura of Life, Greater Invisibility}
+			{Circle of Power, Mislead}
+
+			\feature[1]{Eyes of Night}
+			{
+				You can see through the deepest gloom. You have darkvision out to a range of 300 feet. In that radius, you can see in dim light as if it were bright light and in darkness as if it were dim light.
+
+				As an action, you can magically share the darkvision of this feature with willing creatures you can see within 10 feet of you, up to a number of creatures equal to your Wisdom modifier (minimum of one creature). The shared darkvision lasts for 1 minute. Once you share it, you can't do so again until you finish a long rest.
+			}
+
+			\feature[1]{Vigilant Blessing}
+			{
+				The night has taught you to be vigilant. As an action, you give one creature you touch (including possibly yourself) advantage on the next initiative roll the creature makes. This benefit ends immediately after the roll or if you use this feature again.
+			}
+
+			\feature[2]{Channel Divinity}
+			{
+				You gain an additional use of your Channel Divinity.
+
+				\subsubsection{Twilight Sanctuary}
+					As an action, you present your holy symbol, and a sphere of twilight emanates from you. The sphere is centered on you, has a 30-foot radius, and is filled with dim light. The sphere moves with you, and it lasts for 1 minute, and you must maintain Concentration (as if Concentrating on a spell). Whenever a creature (including you) ends its turn in the sphere, you can grant it one of the following benefits:
+
+					\begin{itemize}
+						\item You grant it Temporary Hit Points equal to your 1d6 + half your cleric level (rounded up). These hit points vanish if the creature leaves the sphere.
+						\item You remove one effect causing it to be \textit{frightened}.
+					\end{itemize}
+					
+			}
+
+			\feature[6]{Steps of Night}{
+				As a bonus action when you are in dim light or darkness, you magically give yourself a flying speed equal to your walking speed. If you enter into a region of bright light, you fall to the ground and the effect ends. 
+
+				You can use this bonus action a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+			}
+
+			\feature[17]{Twilight Shroud}
+			{
+				The twilight that you summon offers a protective embrace: you and your allies have half cover while in the sphere created by your Twilight Sanctuary.
+			}
+
+
+	}
+	\subclass{War Domain}{
+		War has many manifestations. It can make heroes of ordinary people. It can be desperate and horrific, with acts of cruelty and cowardice eclipsing instances of excellence and courage. In either case, the gods of war watch over warriors and reward them for their great deeds. The clerics of such gods excel in battle, inspiring others to fight the good fight or offering acts of violence as prayers. Gods of war include champions of honor and chivalryas well as gods of destruction and pillage and gods of conquest and domination. Other war gods take a more neutral stance, promoting war in all its manifestations and supporting warriors in any circumstance.
+	}{
+			\feature[1]{Guided Strike}
+			{
+				When you miss an attack with a melee weapon, you may expend your reaction to grant yourself a bonus to the roll equal to your wisdom modifier. 
+
+				You may use this ability once, regaining the ability at the end of a short or long rest, or when you cast a spell which deals damage.
+			}		
+
+			\feature[2]{Channel Divinity}
+			{
+				You gain an additional use of your Channel Divinity
+
+				\subsubsection{War Priest}
+
+					You present your holy symbol and expend a use of your Channel Divinity. For 10 minutes you are imbued with martial prowess, gaining the following benefits:
+					\begin{itemize}
+						\item Your movement speed increases 5ft
+						\item When you use your action to Attack or Cast a spell, you can make one weapon attack as a bonus action.
+					\end{itemize}
+			}
+
+			\feature[6]{Weapon Technique}
+			{
+				Choose one Weapon Technique; you may use this whilst your War Priest ability is active.
+			}
+
+			\feature[6]{Channel Divinity}
+			{
+				You gain an additional use of your Channel Divinity
+
+				\subsubsection{War God's Blessing}
+					When a creature (including yourself) within 30 feet of you makes a weapon attack roll, you can use your reaction to grant that creature a +10 bonus to the roll, using your Channel Divinity. You make this choice after you see the roll, but before the DM says whether the attack hits or misses.
+			}
+
+			\feature[17]{Avatar of Battle}
+			{
+				You gain resistance to bludgeoning, piercing, and slashing damage from nonmagical attacks.
+			}
+
+					\newpage
+		\section{What Changed?}
+
+			The cleric \textit{looks} like it has gone through a major revision -- there are wholesale changes to every single one of the subclasses!
+
+			The changes are, in fact, less smaller than they seem; in line with one of the better ideas from 5e24 I moved the `heavy armour proficiency' and Blessed Strikes/Potent Cantrips choice out into the main class progression as `Holy Orders' which then also integrated the Tasha's changes to those features. 
+
+			In short; relatively little has actually changed for most clerics -- I just changed where the abilities are listed (and gave your some additional choices -- you can now have heavy armour on any cleric, rather than just certain subclasses); I also upped the level that heavy armour was granted (1st to 3rd) since it doesn't make that much difference for clerics, but prevents multiclass abuse where wizards would take 1 level of cleric to become tanks.
+
+			\subsection{Subclass Revisions}
+
+				Some subclasses did recieve some tweaks -- most are minor (making up for losing heavy armour proficiency which was often considered considered a substantial boost).
+
+				Three subclasses recieved a major redesign:
+				
+				\subparagraph*{Twilight Cleric} Widely considered the `best subclass that isn't quite bannable', I toned down the Twilight Sanctuary abilities considerably -- I reduced the THP scaling, added concentration and made the effects vanish when leaving the sphere. It's still \textit{amazing}, but it's not the single best option for clerics any more. 
+
+				\subparagraph*{Peace Cleric} Widely banned for being stupidly powerful, I have made some simple modifications which make this a useful support class, but not as ludicrously powerful in combat (it is the \textit{peace} cleric, after all); the emboldening bond (renamed 'Bond of Peace') now does not affect attack rolls (PEACE!), and ends when you take hostile action; it's basically a reverse \textit{sanctuary} spell. 
+
+				\subparagraph*{War Cleric} A very weak subclass that (gasp) got to do 5 additional attacks a day! I have reworked it in line with the new Weapon Techniques that have been added; I think it makes it more powerful, but without stepping on the martial's
+ 	}
+}

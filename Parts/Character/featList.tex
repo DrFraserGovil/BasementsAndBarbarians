@@ -1,0 +1,64 @@
+\def\origins{
+	\feat[Insight or Charisma 13+]{Actor}{You can unerringly mimic the speech of an individual (or sounds of a creature) you have used the \textit{Assess} action on.}
+	\feat[Insight or Dexterity 13+]{Alert}{Add your proficiency bonus to Initiative rolls. After rolling Initiative, you may swap your Initiative with a willing ally.}
+	\feat[Strength or Constitution 13+]{Athlete}{Your movement speed increases by 5ft, and standing from prone costs only 10ft of movement.}
+	\feat{Chef}{You gain proficiency in cook's utensils. When you use the Craft option, each creature which eats your food gains temporary hit points equal to half your level (rounded up).}
+	\feat{Artisan}{You gain proficiency with 3 Artisan's Tools. When you take the Craft action you may produce two items (either the same or different).}
+	\feat{Healer}{As an action, you can expend 1 use of a Healer's Kit on a creature within 5 ft. That creature can expend a hit die to heal by the roll of the hit die plus your proficiency bonus. You can reroll 1's you roll from healing someone with this feat or from a spell.}
+	\feat{Lucky}{You have a number of Luck Points equal to your proficiency bonus. You can expend 1 to give yourself advantage on a check, attack roll or saving throw; or give someone else disadvantage on an attack roll against you. You regain your Luck Points with a Long Rest.}
+	\feat[You lack the Spellcasting trait]{Magic Initiate}{You learn two cantrips and a Level 1 Spell of your choice from either the Cleric, Druid, or Wizard spell lists. You cast these spells with INT, WIS, or CHA. You can cast the spell once per Long Rest without expending a spell slot. When you gain a level, you can swap out these spells for others on the same spell list. }
+	\feat{Musician}{You gain proficiency with 3 Musical Instruments. When finishing a Short or Long Rest, you can give a number of allies equal to your proficiency bonus Heroic Inspiration.}
+	\feat{Skilled}{You gain proficiency with 3 skills or tools. You can take this feat more than once.}
+	\feat{Skulker}{When you miss a target with a ranged weapon attack whilst \textit{invisible}, you do not reveal your position. You may take the Hide action when only Lightly Obscured.}
+	\feat{Tough}{ Your HP max increases by 2 times your character level when you gain this feat. Every time you level up you gain an extra 2 max HP.}
+	% \feat[Strength or Dexterity 13+]{Veteran}{You gain proficiency in all simple weapons and a martial weapon of your choice. You also gain proficiency in light armour; if you are already proficient, you instead gain proficiency in medium armour.}
+	\feat{Veteran}{Choose \textbf{two} of the following benefits:\begin{itemize} \item You gain proficiency in martial melee weapons \item You gain proficiency in martial ranged weapons \item You gain proficiency in light armour and shields \item \textbf{If you already have proficiency in light armour}: gain proficiency in medium armour \item You learn a Fighting Style of your choice. \end{itemize} You may take this feat multiple times, each time making a new choice.}
+	\feat[Intelligence or Charisma 13+]{Well Travelled}{You learn three additional languages of your choice. You have advantage on checks to identify unknown languages or cultural artefacts.}
+	\feat[Constitution or Intelligence 13+]{Guard}{You may make an Opportunity Attack even when a target takes the disengage action. When you hit a target with an Opportunity Attack, their speed is reduced to 0ft until the start of your next turn.}
+	\feat{Lone Wolf}{When you have no allies within 15ft, you may use your reaction to impose disadvantage on an attack roll made against you.}
+}\def\hybrids{
+	\feat{Human Blood}{You gain one additional skill proficiency of your choice. At the end of every Long Rest, you gain one Heroic Inspiration.}
+	\feat{Elf Blood}{You may gain a bonus to a skill check, saving throw or attack roll equal to your Intelligence, Wisdom or Charisma statistic (your choice). You may use this ability a number of times equal to your Proficiency bonus, regaining all uses on a long rest. }
+	\feat{Orc Blood}{You are immortal, and do not age once you reach the age of 25. You are immune to disease and gain an additional 1HP every level. }
+	\feat{Dragonborn Blood}{Choose a Dragon type (see the Dragonborn options), you gain resistance to the associated damage type.}
+	\feat{Dwarf Blood}{You gain darkvision out to a range of 120ft, and increase your Constitution score by 1.}
+	\feat{Goblin Blood}{Your size becomes small, and you may take the disengage action as a bonus action on your turn.}
+	\feat{Goliath Blood}{If your size is small, it instead becomes medium, and you count as large when considering carrying capacity and grappling. Your height}
+	\feat{Gnome Blood}{Your size becomes small, and you have advantage on Wisdom, Charisma and Intelligence saving throws (your choice, made each time you finish a long rest) against magical effects.}
+	\feat{Halfling Blood}{Your size becomes small, and When you roll a 1 on an attack roll, ability check, or saving throw, you can reroll the die and must use the new roll.}
+	\feat{Triton Blood}{You gain a swimming speed equal to your walking speed, and can breathe both air and water.}
+}\def\allFeats{
+	\feat{Ability Score Improvement}{You gain +2 to a statistic of your choice, or +1 to two separate scores. }
+	\feat[Strength or Constitution]{Charger}{\bonus{Strength or Constitution} You gain +10 ft when Dashing. If you move at least 10 ft towards a target before hitting them with a melee attack, once per turn you can choose to either deal 1d8 extra damage or push the target up to 10ft away as long as it's no more than 1 size larger than you.}
+	\feat[Dexterity 13+]{Crossbow Expert}{\bonus{Dexterity} When you use the \textit{Rapid Reload} technique, you may additionally apply a second valid weapon technique. You do not have disadvantage when firing a crossbow whilst an enemy is within 5ft of you.}
+	\feat[Dexterity 13+]{Defensive Duelist}{\bonus{Dexterity} While holding a finesse weapon, you can use your Reaction to add your proficiency bonus to your AC when hit by a melee attack. This lasts until the start of your next turn but only for melee attacks.}
+	\feat[Strength or Dexterity 13+]{Dual Wielder}{\bonus{Strength or Dexterity} You may use Dual Wielding with any weapons which lack the Heavy or Two-Handed properties. Additionally, when you make your additional attack, you can choose one of the following benefits:
+	
+	\begin{itemize}
+		\item You make two additional attacks, instead of one
+		\item You gain +1AC until the start of your next round
+	\end{itemize}
+	}
+	\feat[Intelligence; Wisdom or Charisma 13+]{Elemental Adept}{\bonus{Intelligence; Wisdom or Charisma} Choose a damage type (from fire, cold, acid, lightning, thunder or poison). You ignore resistance to that damage type, and treat immunity as resistance. When you roll damage for your chosen type, you may reroll any number of dice, but must use the new result}
+	\feat[Intelligence; Wisdom or Charisma 13+]{Fey Touched}{\bonus{Intelligence; Wisdom or Charisma} When you take damage, you may expend your reaction to teleport to an unoccupied space you can see within 30ft. You can use this ability a number of times equal to your proficiency bonus. }
+	\feat[Strength or Dexterity 13+]{Grappler}{\bonus{Strength or Dexterity} Hitting with an Unarmed Strike can deal damage and grapple together (once per turn). You have advantage on Grappled targets and your speed isn't halved when you drag around grappled targets as long as they're your size or smaller.}
+	\feat[Strength or Constitution 13+]{Heavy Armour Master}{\bonus{Strength or Constitution} Whilst wearing heavy armour, damage you take (other than force or psychic) is reduced by an amount equal to your proficiency modifier.}
+	\feat[Charisma or Wisdom 13+]{Inspiring Leader}{\bonus{Charisma or Wisdom} When finishing a Short or Long Rest, you can give up to 6 allies (including yourself) temp. HP equal to your level plus WIS or CHA.}
+	\feat[Wisdom or Intelligence 13+]{Keen Mind}{\bonus{Wisdom or Intelligence} You gain proficiency in Arcana, History, Investigation, Nature, or Religion. If you already have proficiency you gain Expertise. When you take the Assess action, target two creatures.}
+	\feat[Dexterity or Constitution 13+]{Light Armour Master}{\bonus{Dexterity or Constitution} You gain +1AC whilst wearing light armour.}
+	\feat[Strength or Dexterity 13+]{Mage Slayer}{\bonus{Strength or Dexterity} When a creature within your weapon's reach begins to cast a spell, you may make an Opportunity Attack. The creature must make a Concentration check; on a failure they do not cast the spell.}
+	
+	\feat[Strength; Dexterity or Constitution 13+]{Medium Armour Master}{\bonus{Strength; Dexterity or Constitution} You can gain a maximum dexterity bonus of +3 instead of a +2 to your AC while wearing medium armor.}
+	\feat[Wisdom or Intelligence 13+]{Observant}{\bonus{Wisdom or Intelligence} You gain proficiency in Insight, Investigation, or Perception. If you already have proficiency you gain Expertise. You can also Search as a Bonus Action.}
+	\feat[Dexterity or Intelligence 13+]{Poisoner}{\bonus{Dexterity or Intelligence} You ignore resistance to Poison damage. With 1 hour and 50 gp, you gain proficiency bonus doses of poison. You can use a Bonus Action to apply the poison to a weapon or piece of ammunition which lasts for 1 minute or until you hit. When you hit, the target must make a CON save against your DEX or INT DC and if they fail they take 2d8 Poison damage and gain the Poisoned condition.}
+	\feat[Chosen Score 13+]{Resilient}{\bonus{Any Score} You gain proficiency in a Saving Throw of your choice.}
+	\feat[Intelligence; Wisdom or Charisma 13+]{Ritualist}{\bonus{Intelligence; Wisdom or Charisma} You learn a number of Level 1 ritual spells equal to your proficiency bonus (increasing as your PB increases). You can cast a ritual spell as a ritual without spending the extra 10 minutes once per Long Rest.}
+	\feat[Intelligence; Wisdom or Charisma 13+]{Shadow Touched}{\bonus{Intelligence; Wisdom or Charisma} When a creature within 30ft of you falls to 0HP, you may expend a hit dice and roll it to regain hit points, as if you were taking a short rest. }
+	\feat[Strength or Dexterity 13+]{Shield Master}{\bonus{Strength or Dexterity} Once per turn, when hitting a target within 5 ft with a melee weapon, you can force a STR save vs. your Technique DC. If failed, they are pushed back 5 ft and are Prone. You can also use your Reaction to take no damage from a successful DEX save that would normally deal half damage.}
+	\feat{Skill Expert}{\bonus{Any Score} You gain proficiency in one skill. You also gain expertise in one skill you are proficient in}
+	\feat[Dexterity or Constitution 13+]{Speedy}{\bonus{Dexterity or Constitution} You gain +10 ft speed, difficult terrain does not slow you down when Dashing, and opportunity attacks have disadvantage against you.}
+	\feat[Intelligence; Wisdom or Charisma 13+]{Spell Sniper}{\bonus{Intelligence; Wisdom or Charisma} Your spell attack rolls ignore half and 3/4 cover, being within melee does not impose disadvantage with ranged spell attack rolls, and spells with attack rolls}
+	\feat[Intelligence; Wisdom or Charisma 13+]{Telekinetic}{\bonus{Intelligence; Wisdom or Charisma} You learn Mage Hand, and can cast it without components. You may have a number of Mage Hands active equal to your proficiency bonus.}
+	\feat[Intelligence; Wisdom or Charisma 13+]{Telepathic}{\bonus{Intelligence; Wisdom or Charisma} You can speak telepathically to someone within 60 ft as long as you share a language. They cannot respond back. You also learn Detect Thoughts which can be cast without components and without expending a spell slot once per Long Rest.}
+	\feat[Intelligence; Wisdom or Charisma 13+]{Warcaster}{\bonus{Intelligence; Wisdom or Charisma} When you fail a concentration check you may expend a spell slot of first level or higher in order to succeed.}
+}

@@ -1,0 +1,111 @@
+
+\chapter{Feats}
+
+	
+	\newcommand\feat[3][]
+	{
+		\def\temp{#1}
+		\ifx\temp\empty
+		{
+			\begin{RpgFeat}{#2}
+			{
+				#3
+			}
+            \end{RpgFeat}
+		}
+		\else
+		{
+			\begin{RpgFeat}{#2}[requires={#1}]
+			{
+				#3
+			}
+            \end{RpgFeat}
+		}\fi
+	}
+	\input{Parts/Character/featList.tex}
+
+	 \section{Hybrid Feats}\label{S:Hybrid}
+
+        To some small amount of controversy, D\&D has removed the `Hybrid' species as options for players. Instead, you may take one of the following options in place of your normal Origin Feat, representing your dual heritage. 
+
+        You may not take these feats at any point after character creation.
+
+        \hybrids{}
+
+	\section{Origin Feats}\label{S:Origins}
+
+		Origin Feats are those which you may choose from when creating a character. You may also take these features at a later date.
+
+		\origins{}
+
+   
+		
+
+	\section{Normal Feats}
+
+		The following feats can be gained when a character reaches certain levels in their class; normally 4th, 8th, 12th, 16th and 19th level, though some classes may gain additional feats.
+
+		\newcommand\bonus[1]
+		{
+			Gain +1 to #1.
+		}
+		\allFeats{}
+
+\chapter{Fighting Styles}\label{S:Styles}
+
+	Many classes and several feats grant access to \textit{Fighting Styles}, which grant bonuses to certain ways of using weapons. Many new Fighting Styles have been released over the cycle of 5th edition; this is a curated list of those which you may choose from.
+
+	\section{Fighting Styles}
+
+	\subsubsection{Acrobat} 
+		On your turn, you may expend half your movement to impose disadvantage on the next attack roll made against you.
+
+	\subsubsection{Blind Fighting}
+		You have blindsight out to 10ft.
+	
+	\subsubsection{Brawling} Your unarmed strikes deal 1d6 + Strength modifier, or 1d8 if you are not holding a weapon or wielding a shield.
+
+		At the start of your turn, you can deal 1d4 bludgeoning damage to a creature you have grappled.
+	
+	\subsubsection{Defense}
+		You gain +1 to AC whilst holding a weapon
+	
+	\subsubsection{Deflection}
+
+		When a creature you can see hits a target, other than you, within 5 feet of you with an attack, you can use your reaction to make an attack roll; if you roll higher than the initial attack, it is negated. You must be wielding a shield or a simple or martial weapon to use this reaction.
+
+	\subsubsection{Duelling}
+
+		When you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon.
+
+	\subsubsection{Great Weapon Fighting}
+	
+		When you make an attack with a heavy melee weapon, you may take a penalty to the attack equal to your proficiency bonus. On a hit, you deal additional damage equal to twice your strength bonus.
+	
+
+	\subsubsection{Sharpshooting}
+
+		When you make a ranged weapon attack, you may take a penalty to the attack equal to your proficiency bonus. On a hit, you deal additional damage equal to twice your proficiency bonus.
+	
+		\subsubsection{Superior Technique}
+
+		You gain one \textit{Superiority Die} (d6) and a single maneuver of your choice, as if you had taken the Battlemaster Archetype.
+
+
+	\subsubsection{Two Weapon Fighting}
+		You may use Dual Wielding (and the Nick technique) if only one of the weapons you are holding has the Light property and you add your ability modifier to the off-hand attack. 
+
+		Additionally, when you draw a weapon, you may instead draw two.
+
+	
+
+
+	\section{Class Restrictions}
+
+		The following classes are restricted in what fighting styles they may take:
+
+		\begin{itemize}
+			\item Fighters may take any Fighting Style
+			\item Paladins may take Blind Fighting, Defence, Deflection, Duelling or  Great Weapon Fighting
+			\item Rangers may take Acrobat, Blind Fighting, Brawling, Defence, Duelling, Sharpshooting, Two Weapon Fighting
+		\end{itemize}

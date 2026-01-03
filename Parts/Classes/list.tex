@@ -1,0 +1,101 @@
+\newcommand\feature[3][0]
+		{
+			\def\val{#1}
+			\ifnum\val=0
+				\subsubsection*{#2}
+			\else
+				\subsection*{{\LARGE Level #1: #2}}
+			\fi
+			{\small #3}
+		}
+		
+	\newcommand\subclass[3]
+	{
+		
+		\section*{#1}
+		\addcontentsline{toc}{subsection}{#1}
+		{\small #2}
+
+		#3
+
+		\vspace{1cm}
+		% \vfill
+	}
+	\newcommand\classCore[9]
+	{
+		\feature[0]{Core \name{} Traits}
+		{
+		\begin{RpgTable}{XX}
+			
+			\emph{Key Abilities:}& #1
+			\\
+			\RpgFontEmphasis Hit Dice & #2
+			\\
+			\RpgFontEmphasis Saving Throws & #3
+			\\
+			\RpgFontEmphasis Skills & #4
+			\\
+			\RpgFontEmphasis Weapons Proficiencies: & #5
+			\\
+			\RpgFontEmphasis Armour Training: & #6
+			\\
+			\RpgFontEmphasis Tool Proficiencies & #7 
+			% \\
+			% Equipment & #8
+		\end{RpgTable}
+		\def\ifnot{#9}
+		\ifx\ifnot\empty
+
+		\else
+			\textbf{If \name{} is not your first class:}
+
+			\begin{itemize}
+				\item Do not gain Saving Throw Proficiencies
+				\item Do not gain equipment
+				\ifnot{}
+			\end{itemize}
+		\fi
+		}
+	}
+	\newcommand\classTable[1]
+	{
+		\section{\name{} Features}
+		\input{Parts/Classes/ClassTables/#1}
+	}
+	\newcommand\subclassList[1]{
+		\chapter*{#1}
+		\addcontentsline{toc}{section}{#1}
+
+	}
+	\renewcommand\class[4]
+	{
+		\chapter{#1}
+		\def\name{#1}
+		{\small  #2}
+        
+            \begin{strip}
+		    \noindent
+            \begin{fancypage}{\linewidth}
+		        \classTable{#3}
+		    \end{fancypage}
+        \end{strip}
+        
+			#4
+	}
+
+	\def\spellList{\input{Parts/Magic/ClassLists/spells_\name}}
+
+    \input{Parts/Classes/class_Artificer.tex}
+	\input{Parts/Classes/class_Barbarian.tex}
+	\input{Parts/Classes/class_Bard.tex}
+	\input{Parts/Classes/class_Cleric.tex}
+	\input{Parts/Classes/class_Druid.tex}
+	\input{Parts/Classes/class_Fighter.tex}
+	\input{Parts/Classes/class_Monk.tex}
+	\input{Parts/Classes/class_Paladin.tex}
+	\input{Parts/Classes/class_Ranger.tex}
+	\input{Parts/Classes/class_Rogue.tex}
+	\input{Parts/Classes/class_Sorcerer.tex}
+	\input{Parts/Classes/class_Warlock.tex}
+	\input{Parts/Classes/class_Wizard.tex}
+    % \twocolumn

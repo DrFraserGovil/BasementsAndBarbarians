@@ -1,0 +1,538 @@
+\class{Barbarian}
+{
+	Barbarians are the Warriors in the Wilds, defined by their ability to harness pure unbridled \textit{rage}. This might be a forthing at the mouth madness where all rational thought is thrown to the wind, or a cool calculated rage where the concerns of day to day life are stripped away, leaving behind only \textit{purpose}. For some, this altered state of perception is driven by a connection to the primal forces of the world, channeling the wrath of nature and the spirits of their ancestors; for others it is merely an expression of the pain and anger which lie within them. 
+
+	No matter the source or nature of their rage, when a barbarian utilises this ability, they become near-impossible to kill; gaining superhuman resilience and the ability to destroy those who oppose them. Barbarians often serve as protectors and leaders in their communities. They charge headlong into danger so those who are under their protection don't have to. 
+}
+{Barbarian.tex}
+{
+	% \subsection{Level 1}
+
+	
+		\classCore{
+			Strength, Constitution \& Dexterity
+			}{
+			d12
+			}{
+			Strength \& Constitution
+			}{
+			\textit{Choose 2}: Acrobatics, Animal Handling, Athletics, Insight, Intimidation, Perception or Survival
+			}{
+				Simple \& Martial Melee Weapons 
+			}{
+				Shields; Light \& Medium Armour
+			}{
+				\textit{Choose 1}: Herbalism Kit, Musical Instrument, Navigators Tools
+			}{
+				An explorer's pack and \textit{(Choose 1)}
+				\begin{enumerate}
+					\item A greataxe or greatclub
+					\item Two handaxes
+					\item 25GP
+				\end{enumerate}
+			}
+			{
+				\item Gain no skills or tool proficiencies
+				\item Do not gain Medium Armour proficiency
+			}
+			
+		\feature[1]{Rage}
+		{
+			As a bonus action, you can imbue yourself with a primal power that is called your Rage, a force that grants you extraordinary might and resilience. While active, your Rage has the following effects:
+
+			\subparagraph*{Damage Resistance} You have Resistance to Bludgeoning, Piercing, and Slashing damage.
+
+			\subparagraph*{Rage Damage} When you make an attack with a weapon using Strength or an Unarmed Strike and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Barbarian, as shown in the Rage Damage column of the Barbarian table.
+
+			\subparagraph*{Strength Advantage} You have Advantage on Strength checks and Strength saving throws (note that this does not include attack rolls!)
+
+			\subparagraph*{No Concentration or Spells} You can't maintain Concentration or cast spells.
+
+			\subparagraph*{Duration} The Rage lasts until the end of your next turn, and it ends early if you don Heavy Armor or have the Incapacitated condition. If your Rage is still active on your next turn, you can extend the Rage for another round by doing one or more of the following:
+
+				Make an attack roll against an enemy.
+				Force an enemy to make a saving throw.
+				Take a Bonus Action to extend your Rage.
+
+			\subparagraph*{Armour Limitation} You cannot rage if you are wearing Heavy Armour, and your rage early if you don such armour.
+
+			Each time the Rage is extended, it lasts until the end of your next turn. You can maintain a Rage for up to 10 minutes.
+
+			You can enter your Rage the number of times shown for your Barbarian level in the Rages column of the Barbarian table. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.
+		}
+
+		\feature[1]{Unarmoured Defence}
+		{
+			If you are not wearing armour, your base Armour Class is equal to 10 + Dexterity Modifier + Constitution Modifier. You may use a shield and gain this benefit.
+		}
+		\feature[1]{Weapon Techniques}
+		{
+			You may choose one weapon technique to learn; this technique must be applicable to a weapon which is granted as part of the Barbarian Core Trait proficiency (even if you did not gain this proficiency when taking the Barbarian class).
+
+			You additionally learn a special Barbarian Weapon Technique -- the Brutal Strike -- at second level.
+
+			You may choose another Weapon Technique at 4th level, and again at 8th and 12th level.
+		}
+	% \subsection{Level 2}
+
+		\feature[2]{Danger Sense}
+		{
+			You have an uncanny sense of awareness. You have advantage on Dexterity Saving Throws so long as you are not Incapacitated or Restrained.
+		}
+
+		\feature[2]{Reckless Attack}
+			{
+				You can throw caution to the wind when making an attack. When making an attack roll, you may declare it to be \textit{reckless} - you have advantage on all Strength-based attacks until the start of your next turn, but all attacks against you in that duration also have advantage.
+			}
+			
+		\feature[2]{Brutal Strike}
+			{
+				You learn a special Weapon Technique, which can be applied to any weapon which the Barbarian Core Traits grants proficiency in. 
+
+				\subsubsection{Brutal Strike}
+					When you have advantage on an attack roll (such as from Reckless attack, or another source), you may forgo rolling with advantage (as if you were additionally suffering from disadvantage), and instead declare the attack to be \textit{brutal}. If the attack hits, the target takes 1d10 additional damage.
+			}
+				
+	% \subsection{Level 3}
+
+		\feature[3]{Primal Path}{
+			You can choose to follow a \textit{Primal Path}, which functions as your subclass. The options you can choose are listed at the end of the Barbarian chapter.}
+
+		\feature[3]{Primal Knowledge}{
+			
+			You gain proficiency in one skill of your choice from the list of skills or tools in the Barbarian Core Traits table. 
+
+			You may make another choice at 10th level.}
+	
+	
+	% \subsection{Level 5}
+		\feature[5]{Extra Attack}{
+			When you take the attack action on your turn, you may attack twice instead of once.
+		}
+
+		\feature[5]{Fast Movement}
+		{
+			Your speed increases by 10ft if you are not wearing heavy armour.
+		}
+		
+	% \subsection{Level 7}
+
+		\feature[7]{Instinctive Pounce}
+			{
+				As part of the Bonus Action you take to enter your Rage, you can Move up to half your Speed.
+			}
+
+		\feature[7]{Feral Instinct}
+			{
+				You have advantage on initiative rolls. 
+
+				In addition, you gain the ability to instinctively understand when your emotions are being manipulated by external forces; as an action on your turn you may expend a use of your Rage feature to end early any effects which Charm you, change your alignment, or cause you to become \textit{Frightened}.
+			}
+
+	% \subsection{Level 9}
+		\feature[9]{Improved Brutal Strike}
+		{
+			When you use a Brutal Strike, you may also impose \textbf{one} of the following effects on the target:
+			\subparagraph*{Forceful Blow} The target is pushed 15ft straight away from you. You can then immediately expend movement towards them without triggering opportunity attacks.
+			\subparagraph*{Hamstring Blow} The target's speed is reduced by 15ft until the start of your next turn.
+		}
+
+	% \subsection{Level 11}
+		\feature[11]{Relentless Rage}
+		{
+			Your Rage can keep you fighting despite grievous wounds. If you drop to 0 Hit Points while your Rage is active and don’t die outright, you can make a DC 10 Constitution saving throw. If you succeed, your Hit Points instead change to a number equal to twice your Barbarian level.
+
+			Each time you use this feature after the first, the DC increases by 5. When you finish a Short Rest or Long Rest, the DC resets to 10.
+		}
+	% \subsection{Level 13}
+		\feature[13]{Improved Brutal Strike}
+			{	
+				You gain the following additional options to choose from when you use a Brutal Strike: 
+				\subparagraph*{Staggering Blow} The target has disadvantage on the next saving throw it makes, and cannot make opportunity attacks until the start of your next turn.
+				\subparagraph*{Sundering Blow} You create an opening in the target's defence until the start of your next turn. During that time, the next attack made against the creature gains a bonus equal to your Rage damage.
+			}
+	
+	% \subsection{Level 15}
+		\feature[15]{Persistent Rage}
+		{
+			Your Rage is so fierce that it now lasts for 10 minutes without you needing to do anything to extend it from round to round. Rage can now only end early if you have the Unconscious or Incapacitated condition or don Heavy Armor.
+		}
+	% \subsection{Level 17}
+		\feature[17]{Improved Brutal Strike}
+		{	
+			At level 17, your brutal Strikes deal 2d10 damage, and you may choose two options to activate each time.
+		}
+	% \subsection{Level 18}
+		\feature[18]{Indominatable Might}
+		{
+			When you make a Strength Check or a Strength saving throw (but not an attack roll), if the final result is less than your Strength Score, you use that value instead.
+		}
+
+	% \subsection{Level 20}
+		\feature[20]{Primal Champion}
+		{
+			You embody the power of the wilds. Your Strength and Constitution scores increase by 4. Your maximum for those scores is now 24.
+		}
+
+	\subclassList{Primal Paths}
+		{\small Rage burns in every barbarian's heart, a furnace that drives him or her toward greatness. Different barbarians attribute their rage to different sources, however. For some, it is an internal reservoir where pain, grief, and anger are forged into a fury hard as steel. Others see it as a spiritual blessing, or a gift of a totem animal.}
+		
+		The available Paths are:
+		\begin{enumerate}
+			\item Path of the Ancestral Guardian
+			\item Path of the Beast
+			\item Path of the Storm Herald
+			\item Path of the Totem Warrior
+			\item Path of the Zealot
+			\item Path of the Wild Mages
+		\end{enumerate}
+		\subclass{Path of the Ancestral Guardian}{
+			Some barbarians hail from cultures that revere their ancestors. These tribes teach that the warriors of the past linger in the world as mighty spirits, who can guide and protect the living. When a barbarian who follows this path rages, the barbarian contacts the spirit world and calls on these guardian spirits for aid.
+
+			Barbarians who draw on their ancestral guardians can better fight to protect their tribes and their allies. In order to cement ties to their ancestral guardians, barbarians who follow this path cover themselves in elaborate tattoos that celebrate their ancestors' deeds. These tattoos tell sagas of victories against terrible monsters and other fearsome rivals.}
+			{
+				% \subsection{Level 3}
+
+					\feature[3]{Ancestral Protectors}
+					{
+						Spectral warriors appear when you enter your rage. While you're raging, the first creature you hit with an attack on your turn becomes the target of the warriors, which hinder its attacks. Until the start of your next turn, that target has disadvantage on any attack roll that isn't against you, and when the target hits a creature other than you with an attack, that creature has resistance to the damage dealt by the attack. The effect on the target ends early if your rage ends.
+					}
+
+				% \subsection{Level 6}
+
+					\feature[6]{Spirit Shield}
+					{
+						The guardian spirits that aid you can provide supernatural protection to those you defend. If you are raging and another creature you can see within 30 feet of you takes damage, you can use your reaction to reduce that damage by 2d6.
+
+						At higher levels, you can reduce the damage by more: at 10th level the damage is reduced by 3d6, at 14th level the reduction is 4d6.
+					}
+
+				% \subsection{Level 10}
+
+					\feature[10]{Consult the Spirits}
+					{
+						You gain the ability to consult with your ancestral spirits. When you do so, you cast the augury or clairvoyance spell, without using a spell slot or material components. Rather than creating a spherical sensor, this use of clairvoyance invisibly summons one of your ancestral spirits to the chosen location. Wisdom is your spellcasting ability for these spells.
+
+						After you cast either spell in this way, you can't use this feature again until you finish a short or long rest.
+					}
+
+				% \subsection{Level 14}
+					\feature[14]{Vengeful Ancestors}
+					{
+						At 14th level, your ancestral spirits grow powerful enough to retaliate. When you use your Spirit Shield to reduce the damage of an attack, the attacker takes an amount of force damage equal to the damage that your Spirit Shield prevents.
+					}
+			}
+
+		\subclass{Path of the Beast}
+		{
+			Barbarians who walk the Path of the Beast draw their rage from a bestial spark burning within their souls. That beast bursts forth in the throes of rage, physically transforming the barbarian. Such a barbarian might be inhabited by a primal spirit or be descended from shape-shifters -- you can choose why your power manifested in this way.
+		}
+		{
+			% \subsection{Level 3}
+
+				\feature[3]{Form of the Beast}
+				{
+					When you enter your rage, you can transform, revealing the bestial power within you. Until the rage ends, you manifest a natural weapon. It counts as a simple melee weapon for you, and you add your Strength modifier to the attack and damage rolls when you attack with it, as normal.
+
+					You choose the weapon's form each time you rage:
+
+					\subparagraph*{Bite} Your mouth transforms into a bestial muzzle or great mandibles (your choice). It deals 1d8 piercing damage on a hit. Once on each of your turns when you damage a creature with this bite, you regain a number of hit points equal to your proficiency bonus, provided you have less than half your hit points when you hit.
+
+					\subparagraph*{Claws} Each of your hands transforms into a claw, which you can use as a weapon if it's empty. It deals 1d6 slashing damage on a hit. Once on each of your turns when you attack with a claw using the Attack action, you can make one additional claw attack as part of the same action.
+
+					\subparagraph*{Tail} You grow a lashing, spiny tail, which deals 1d8 piercing damage on a hit and has the reach property. If a creature you can see within 10 feet of you hits you with an attack roll, you can use your reaction to swipe your tail and roll a d8, applying a bonus to your AC equal to the number rolled, potentially causing the attack to miss you.
+				}
+
+			% \subsection{Level 6}
+
+				\feature[6]{Bestial Soul}
+				{
+					The feral power within you increases, causing the natural weapons of your Form of the Beast to count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage.
+
+					You can also alter your form to help you adapt to your surroundings. When you finish a short or long rest, choose one of the following benefits, which lasts until you finish your next short or long rest:
+					\subparagraph*{Climbing}	You gain a climbing speed equal to your walking speed, and you can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.
+
+					\subparagraph*{Jumping}	When you jump, you can make a Strength (Athletics) check and extend your jump by a number of feet equal to the check'’'s total. You can make this special check only once per turn.
+
+					\subparagraph*{Swimming}You gain a swimming speed equal to your walking speed, and you can breathe underwater.
+				}
+
+			% \subsection{Level 10}
+
+				\feature[10]{Infectious Fury}
+				{
+					When you hit a creature with your natural weapons while you are raging, the beast within you can curse your target with rabid fury. The target must succeed on a Wisdom saving throw (DC equal to 8 + your Constitution modifier + your proficiency bonus) or suffer one of the following effects (your choice):
+
+					\begin{enumerate}
+						\item The target must use its reaction to make a melee attack against another creature of your choice that you can see.
+						\item The target takes 2d12 psychic damage.
+					\end{enumerate}
+					
+
+					You can use this feature a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+				}
+
+			% \subsection{Level 14}
+				\feature[14]{Call of the Hunt}
+				{
+					The beast within you grows so powerful that you can spread its ferocity to others and gain resilience from them joining your hunt. When you enter your rage, you can choose a number of other willing creatures you can see within 30 feet of you equal to your Constitution modifier (minimum of one creature). You gain 5 temporary hit points for each creature that accepts this feature. Until the rage ends, the chosen creatures can each use the following benefit once on each of their turns: 
+					
+					{\it When you hit a target with an attack roll and deal damage to it, you can roll a d6 and gain a bonus to the damage equal to the number rolled.}
+
+					You can Call the Hunt a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+				}
+		}
+		\subclass{Path of the Storm Herald}{
+			All barbarians harbor a fury within. Their rage grants them superior strength, durability, and speed. Barbarians who follow the Path of the Storm Herald learn to transform that rage into a mantle of primal magic, which swirls around them. When in a fury, a barbarian of this path taps into the forces of nature to create powerful magical effects.
+
+			Storm heralds are typically elite champions who train alongside druids, rangers, and others sworn to protect nature. Other storm heralds hone their craft in lodges in regions wracked by storms, in the frozen reaches at the world’s end, or deep in the hottest deserts.
+		}{
+			% \subsection{Level 3}
+				\feature[3]{Storm Aura}
+
+					Starting at 3rd level, you emanate a stormy, magical aura while you rage. The aura extends 10 feet from you in every direction, but not through total cover. When you enter your rage, you may choose which kind of storm your aura is associated with.
+
+					If your Aura requires a saving throw, the DC is equal to 8 + your constitution modifier + your proficiency bonus.
+					\subparagraph*{Heat Burst}
+
+						A scorching heat emanates off you; any creature which starts its turn in your aura takes fire damage equal to your Proficiency Bonus.
+					
+					\subparagraph*{Howling Gale}
+
+						As a bonus action, you may force all creatures within your aura to perform a Strength saving throw; on a failure you may either push them 10ft away from you, or pull them towards you by 10ft. Creatures affected by this ability are knocked prone.
+
+					\subparagraph*{Lightning Strikes}
+
+						At the start of your turn, you \textbf{must} choose one creature (this can be yourself) inside your aura and force them to make a Dexterity saving throw. On a success, they take 1d6 lightning damage for each level of your rage damage (so 2d6 until level 9, then 3d6) ; halved on a success. If they are touching water, this always deals the maximum amount of damage. 
+
+					\subparagraph*{Polar Vortex}
+
+						All creatures which begin their turn in your aura have their speed reduced by 10ft.
+
+						
+			% \subsection{Level 6}
+				\feature[6]{Harness the Storm}
+				{
+					You gain a higher degree of control over your storm aura; creatures you designate as allies are immune to the effects of your aura. 
+					
+					In addition, whilst your aura is active you gain an additional benefit:
+
+					\subparagraph*{Heat Burst}
+
+						You can cast \textit{Control Flames}, even whilst raging. You may end your rage to immediately cast \textit{Scorching Ray}.
+					
+					\subparagraph*{Howling Gale}
+
+						You can cast \textit{Gust}, even whilst raging. You may end your rage to immediately cast \textit{Gust of Wind}.
+
+					\subparagraph*{Lightning Strikes}
+
+						Your movement speed is increased by 10ft. You may end your rage to immediately cast \textit{Misty Step}.
+
+					\subparagraph*{Polar Vortex}
+
+						You can cast \textit{Control Water}, even whilst raging. You may end your rage to immediately cast \textit{Sleet Storm}
+				}
+			% \subsection{Level 10}
+
+				\feature[10]{Shielding Storm}
+				{
+					At the end of every long rest, choose either Fire, Lightning or Cold damage -- you have resistance to that damage type. 
+
+					Whilst an ally is within your aura, they also share that resistance.
+				}
+
+			% \subsection{Level 14}
+				\feature[14]{Raging Storm}
+				{
+					Your storm reaches its apeothesis. Your Aura gains the following additional effects
+					\subparagraph*{Heat Burst}
+
+						Immediately after a creature in your aura hits you with an attack, you can use your reaction to force that creature to make a Dexterity saving throw. On a failed save, the creature takes fire damage equal to half the damage it dealt to you (before your Resistances applied).
+					
+					\subparagraph*{Howling Gale}
+
+						Targets automatically fail their saving throws against your Aura.
+
+					\subparagraph*{Lightning Strikes}
+
+						Once per turn when you hit a target with an attack, you may teleport them to a different space within your aura.
+
+					\subparagraph*{Polar Vortex}
+
+						As an action, you can force a target to make a Constitution save; on a failure they are frozen in ice, becoming \textit{paralyzed} until the start of your next turn.
+				}
+					
+
+
+		}
+
+			
+
+		\subclass{Path of the Wildheart}
+		{
+			The Path of the Wildheart is followed by Barbarians who see themselves as part of, and guided by, the natural world. This might be a more mundane connection as between a hunter in her well-trodden forests, or as a spiritual connection to the Wilds. However your connection manifests, your Rage heightens your connection to the creatures which inhabit the wild parts of the world.
+		}
+		{
+			% \subsection{Level 3}
+				\feature[3]{Spirit Seeker, Animal Speaker}
+				{
+					You can cast the Beast Sense and Speak with Animals spells, but only as Rituals. Wisdom is your spellcasting ability.
+				}
+				
+				\feature[3]{Rage of the Wilds}
+				{
+					Your Rage taps into the primal power of animals. You gain one of the following options of your choice. Whenever you finish a Long Rest, you can change your choice.
+					\subparagraph*{Bear} When you activate your Rage, choose two damage types, other than Force or Psychic. You have Resistance to the chosen types until the Rage ends.
+					\subparagraph*{Eagle} When you activate your Rage and as a Bonus Action while it's active, you can take both the Disengage and the Dash action.
+					\subparagraph*{Tiger} While your Rage is active, you add 10ft to your Long Jump distance, and 5ft to your High Jump.
+					\subparagraph*{Wolf} While your Rage is active, your allies have Advantage on melee attack rolls against any enemy of yours within 10 feet of you. 
+				}
+
+			% \subsection{Level 6}
+				\feature[6]{Animalian Aspect}
+				{
+					You gain one of the following options. As an Action, you may expend a Rage to make a new choice. 
+
+					\subparagraph*{Elephant} You gain proficiency in one of Animal Handling, Insight, Medicine, or Survival. If you are already Proficienct, you gain Expertise.
+					\subparagraph*{Owl} You gain proficiency in Perception, darkvision out to 1 mile and can see up to that distance without difficulty, able to discern fine details. 
+					\subparagraph*{Spider}{You gain a Climbing Speed equal to your Walking Speed, and can stick to seemingly impossible surfaces} 
+				}
+
+			% \subsection{Level 10}
+
+				\feature[10]{Spirit Walker}
+				{
+					You can cast the \textit{commune with nature} spell, but only as a ritual. When you do so, a spiritual version of one of the animals you chose for Rage of the Wilds or Animalian Aspect appears to you to convey the information you seek.
+				}
+
+			% \subsection{Level 14}
+
+				\feature[14]{One With Nature}
+				{
+					You gain one of the following options of your choice. Whenever you finish a Long Rest, you can change your choice. 
+					\subparagraph*{Lion} While your Rage is active, any of your enemies within 5 feet of you have Disadvantage on attack rolls against targets other than you or another Barbarian with this feature.
+					\subparagraph*{Falcon} While your Rage is active, you have a Fly Speed equal to your Speed, provided you aren’t wearing any armor.
+					\subparagraph{Ram} While your Rage is active, when you hit a Large or smaller creature with a melee attack, it must succeed on a Strength saving throw (DC equal to 8 + your Proficiency Bonus + your Strength modifier) or have the Prone condition. 
+				}
+		}
+
+
+		\subclass{Path of the Zealot}
+		{
+			Some deities inspire their followers to pitch themselves into a ferocious battle fury. These barbarians are zealots — warriors who channel their rage into powerful displays of divine power.
+		}
+		{
+			% \subsection{Level 3}
+				\feature[3]{Divine Fury}
+				{
+					Starting when you choose this path at 3rd level, you can channel divine fury into your weapon strikes. While you’re raging, the first creature you hit on each of your turns with a weapon attack takes extra damage equal to 1d6 + half your barbarian level. The extra damage is necrotic or radiant; you choose the type of damage when you gain this feature.
+				}
+				\feature[3]{Warrior of the Gods}
+				{
+					At 3rd level, your soul is marked for endless battle. You always restore the maximum amount of Hit Points from expending Hit Dice, drinking Potions, or healing spells.
+					
+					Additionally, if a spell, such as raise dead, has the sole effect of restoring you to life (but not undeath), the caster doesn’t need material components to cast the spell on you.
+				}
+			% \subsection{Level 6}
+
+				\feature[6]{Fanatical Focus}
+				{
+					Starting at 6th level, the divine power that fuels your rage can protect you. If you fail a saving throw while you’re raging, you can reroll it, and you must use the new roll. You can use this ability only once per rage.
+				}
+			% \subsection{Level 10}
+					\feature[10]{Zealous Presence}
+					{
+						At 10th level, you learn to channel divine power to inspire zealotry in others. As a bonus action, you unleash a battle cry infused with divine energy. Up to ten other creatures of your choice within 60 feet of you that can hear you gain advantage on attack rolls and saving throws until the start of your next turn.
+
+						Once you use this feature, you can't use it again until you finish a long rest.
+					}
+
+			% \subsection{Level 14}
+
+				\feature[14]{Rage Beyond Death}
+				{
+					Beginning at 14th level, the divine power that fuels your rage allows you to shrug off fatal blows.
+
+					While you're raging, having 0 hit points doesn't knock you unconscious. You still must make death saving throws, and you suffer the normal effects of taking damage while at 0 hit points. However, if you would die due to failing death saving throws, you don't die until your rage ends, and you die then only if you still have 0 hit points.
+				}
+		}
+
+
+		\subclass{Path of the Wild Mages}
+		{
+			Mages are typically thought of as studious people, who channel the powers of the arcane, the divine or the primal with their intelligence, belief or force of will. However, there is more to magic than chanting and mystic crystals: the Wild Mages are those individuals who interact with magic in some of the most primal ways; often in an uncontrolled and wild fashion. 
+
+			A Wild Mage's Rage is less a representation of their fury or anger, but rather an altered state of being where the raw magic of the cosmos flows through their body.
+		}
+		{
+			% \subsection{Level 3}
+				\feature[3]{Magic Awareness}
+				{
+					As an action, you can open your awareness to the presence of concentrated magic. Until the end of your next turn, you know the location of any spell or magic item within 60 feet of you that isn't behind total cover. When you sense a spell, you learn which school of magic it belongs to.
+
+					You can use this feature a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+				}
+
+				\feature[3]{Wild Surge}
+				{
+					The magical energy roiling inside you sometimes erupts from you. When you enter your rage, roll on the Wild Magic table to determine the magical effect produced.
+
+					If the effect requires a saving throw, the DC equals 8 + your proficiency bonus + your Constitution modifier.
+
+					\begin{DndTable}{lX}
+						d8 & Effect
+						\\
+						1 	& Shadowy tendrils lash around you. Each creature of your choice that you can see within 30 feet of you must succeed on a Constitution saving throw or take 1d12 necrotic damage. You also gain 1d12 temporary hit points.
+						\\
+						2 &	You teleport up to 30 feet to an unoccupied space you can see. Until your rage ends, you can use this effect again on each of your turns as a bonus action.
+						\\
+						3 	&An intangible spirit, which looks like a flumph or a pixie (your choice), appears within 5 feet of one creature of your choice that you can see within 30 feet of you. At the end of the current turn, the spirit explodes, and each creature within 5 feet of it must succeed on a Dexterity saving throw or take 1d6 force damage. Until your rage ends, you can use this effect again, summoning another spirit, on each of your turns as a bonus action.
+						\\
+						4 	& Magic infuses one weapon of your choice that you are holding. Until your rage ends, the weapon's damage type changes to force, and it gains the light and thrown properties, with a normal range of 20 feet and a long range of 60 feet. If the weapon leaves your hand, the weapon reappears in your hand at the end of the current turn.
+						\\
+						5 	&  Whenever a creature hits you with an attack roll before your rage ends, that creature takes 1d6 force damage, as magic lashes out in retribution.
+						\\
+						6 	& Until your rage ends, you are surrounded by multicolored, protective lights; you gain a +1 bonus to AC, and while within 10 feet of you, your allies gain the same bonus.
+					\end{DndTable}
+					\begin{DndTable}{lX}
+						d8 & Effect
+						\\
+						7 	& Flowers and vines temporarily grow around you; until your rage ends, the ground within 15 feet of you is difficult terrain for your enemies.
+						\\
+						8 	& A bolt of light shoots from your chest. Another creature of your choice that you can see within 30 feet of you must succeed on a Constitution saving throw or take 1d6 radiant damage and be blinded until the start of your next turn. Until your rage ends, you can use this effect again on each of your turns as a bonus action.
+					\end{DndTable}
+				}
+			% \subsection{Level 6}
+				\feature[6]{Bolstering Magic}
+				{
+					You can harness your wild magic to bolster yourself or a companion. As an action, you can touch one creature (which can be yourself) and confer one of the following benefits of your choice to that creature:
+					\begin{itemize}
+						\item For 10 minutes, the creature can roll a d3 whenever making an attack roll or an ability check and add the number rolled to the d20 roll.
+						\item Roll a d3. The creature regains one expended spell slot, the level of which equals the number rolled or lower (the creature's choice). Once a creature receives this benefit, that creature can't receive it again until after a long rest.
+					\end{itemize}
+
+					You can take this action a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+				}
+				
+			% \subsection{Level 10}
+				\feature[10]{Unstable Backlash}
+				{
+					When you are imperiled during your rage, the magic within you can lash out; immediately after you take damage or fail a saving throw while raging, you can use your reaction to roll on the Wild Magic table and immediately produce the effect rolled. This effect replaces your current Wild Magic effect.
+				}
+
+			% \feat[14]{Level 14}
+				\feature[14]{Controlled Surge}
+				{
+					Whenever you roll on the Wild Magic table, you can roll the die twice and choose which of the two effects to unleash. If you roll the same number on both dice, you can ignore the number and choose any effect on the table.
+				}
+		}
+
+	\section{What Changed?}
+
+		The majority of the changes to the Barbarian class are simply integrating the `Optional Class Features' from Tasha's Cauldron; as well as granting the Weapon Mastery features of 5e24.
+
+		The replacement of the Brutal Critical feature with \textit{Brutal Strike} (and moving it down to Level 3, from Level 9) is an adaption of the change introduced in 5e24; it replaces a lackluster feature (increasing average damage by a total of 1.5points) an instead replaces it with a tactical decision: do you use Reckless attack to make it more likely to hit (and score a critical?) or go instead for an attack which is guaranteed to do more damage?
+
+		The Beserker Subclass has now become almost totally defunct by these changes -- the only remaining `fun' feature I have integrated into the main chassis of the Barbarian (the `Feral Instinct' feature does not normally let you remove Fear/Charm). I have therefore removed this subclass from the list, as it is essentially the case that all barbarians are now beserkers.
+}

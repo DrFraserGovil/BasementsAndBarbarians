@@ -1,0 +1,651 @@
+\class{Druid}{Druids revere nature above all, gaining their spells and other magical powers either from the force of nature itself or from a nature deity. Many druids pursue a mystic spirituality of transcendent union with nature rather than devotion to a divine entity, while others serve gods of wild nature, animals, or elemental forces. The ancient druidic traditions are sometimes called the Old Faith, in contrast to the worship of gods in temples and shrines.
+
+Druid spells are oriented toward nature and animals—the power of tooth and claw, of sun and moon, of fire and storm. Druids also gain the ability to take on animal forms, and some druids make a particular study of this practice, even to the point where they prefer animal form to their natural form.}{Druid.tex}{
+
+	\classCore{
+		Wisdom
+		}{
+		d8
+		}{
+		Wisdom \& Intelligence
+		}{
+		\textit{Choose 2:} Animal Handling, Arcana, Insight, Medicine, Nature, Perception, Religion, or Survival
+		}{
+			Simple weapons
+		}{
+			Light Armour; Shields
+		}{
+			Herbalism Kit
+		}{
+			An explorer's pack and one of:
+			\begin{enumerate}
+				\item Sickle, Leather Armor and a Shield
+				\item Quarterstaff and herbalism kit
+			\end{enumerate}
+		}
+		{
+			\item Gain only 1 skill
+		}
+
+	\feature[1]{Spellcasting}
+	{
+		You gain the \textit{Spellcasting} ability. Druid Spellcasting has the following properties:
+	
+		\begin{itemize}
+			\item You can only learn spells and cantrips from the druid spell list
+			\item The number of cantrips known and spell slots you have at each level is given by the Spell Slot list above.
+			\item You are a \textbf{Prepared Caster}, choosing from your entire spell list at the end of every long rest. The number of spells you can have prepared is equal to your Druid Level + your Wisdom Modifier (minimum of 1).
+			\item Wisdom is your casting statistic.
+			\item You may cast Ritual Spells, if you have them prepared
+		\end{itemize}
+	}
+
+	
+
+	\feature[1]{Druidic}
+	{
+		You know Druidic, the secret language of druids. You always have \textit{speak with animals} prepared, and it doesn't count against the number of druid spells you can have prepared.
+		
+		You may also use Druidic to leave hidden messages. The message is indecipherable to those who cannot speak druidic, but druids will automatically spot it.
+	}
+
+	\feature[2]{Wild Shape}
+	{
+		As a Bonus Action, you shape-shift into a the form of a beast. You stay in that form for a number of hours equal to half your Druid level or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as a Bonus Action.
+
+		\subparagraph*{Number of Uses} You can use Wild Shape twice. You regain all expended uses when you finish a Short or Long Rest.
+
+		\subparagraph*{Known Forms} You can only transform into a beast that you Know. You know four Beast forms for this feature, chosen from among Beast stat blocks that have a maximum Challenge Rating of 1/4 and that lack a Fly Speed. Whenever you finish a Long Rest, you can replace one of your known forms with another eligible form. A beast is only eligible if you have seen one before.
+
+		When you reach certain Druid levels, your number of known forms increases, as shown in the `Forms' column of the Druid table. At levels 4 and 8, you gain the ability to assume more dangerous forms, and eventually those which can fly:
+
+		\begin{DndTable}{ccX}
+			Druid Level & Max CR & Fly Speed
+			\\
+			2 & 1/4 & No
+			\\
+			4 & 1/2 & No
+			\\
+			8 & 1 & Yes
+		\end{DndTable}
+
+		\subsubsection{Rules While Shapeshifted}
+			While in a form, you retain your personality, memories, and ability to speak, and the following rules apply:
+
+			\subparagraph*{Temporary Hit Points} When you use Wildshape, you gain a number of Temporary Hit Points equal to your Druid level.
+
+			\subparagraph*{Game Statistics} Your game statistics are replaced by the statistics of the Beast's stat block, but you retain your creature type; Hit Points; Hit Point Dice; Intelligence, Wisdom, and Charisma scores; class features; proficiency bonus; languages; and feats, in addition to the skill proficiency of the creature.
+
+			\subparagraph*{No Spellcasting} You can't cast spells, but shape-shifting doesn't break your Concentration or otherwise interfere with a spell you've already cast.
+
+			\subparagraph*{Objects} Your ability to handle objects is determined by the form's limbs rather than your own. In addition, any equipment that the new form can't wear must either fall to the ground or merge with the form. Equipment that merges with the form has no effect while you're in that form.
+
+	}
+
+	\feature[2]{Druid Circle}
+	{
+		You associate yourself with one of the Druid Circles, which functions as your subclass. Choose one of the options from the end of this section.
+	}
+
+	\feature[3]{Wild Companion}
+	{
+		You gain the ability to summon a spirit that assumes an animal form: as an action, you can expend a use of your Wild Shape feature to cast the find familiar spell, without material components.
+
+		When you cast the spell in this way, the familiar is a fey instead of a beast, and the familiar disappears after a number of hours equal to half your druid level.
+	}
+
+	\feature[3]{Primal Order}
+	{
+		Druids serve nature in different ways. Choose how you protect and serve the wilds:
+
+		\subparagraph*{Shaman} You learn one additional druid cantrip, and you gain a bonus to Arcana and Nature checks equal to your wisdom modifier.
+
+		\subparagraph*{Warden} Trained for battle, you gain proficiency with Martial weapons and training with Medium Armor.
+	}
+
+	\feature[5]{Wild Resurgence}
+	{
+		Once per turn, you may expend a spell slot (no action required), and recover one use of your wild shape.
+	}
+
+	\feature[17]{Timeless Body}
+	{
+		The primal magic that you wield causes you to age more slowly. For every 10 years that pass, your body ages only 1 year.
+	}
+
+	\feature[18]{Beast Spells}
+	{
+		While using Wild Shape, you can cast spells in Beast form, but cannot provide material components.
+	}
+
+	\feature[20]{Archdruid}
+	{
+		You can use your Wild Shape an unlimited number of times.
+
+		Additionally, you can ignore the verbal and somatic components of your druid spells, as well as any material components that lack a cost and aren't consumed by a spell. You gain this benefit in both your normal shape and your beast shape from Wild Shape.
+	}
+
+	\spellList{}
+	\newcommand\circleSpells[5][Circle Spells]
+	{
+		\feature[2]{#1}
+		{
+			You always have the following spells prepared, and they count as Druid spells for you:
+			\begin{DndTable}{cX}
+				Druid Level & Spells
+				\\
+				2 & #2
+				\\
+				5 & #3
+				\\
+				7 & #4
+				\\
+				9 & #5
+			\end{DndTable}
+		}
+
+
+	}
+	\subclassList{Druidic Circles}
+	
+		{\small Though their organization is invisible to most outsiders, druids are part of a society that spans the land, ignoring political borders. All druids are nominally members of this druidic society, though some individuals are so isolated that they have never seen any high-ranking members of the society or participated in druidic gatherings. Druids recognize each other as brothers and sisters. Like creatures of the wilderness, however, druids sometimes compete with or even prey on each other.
+
+		At a local scale, druids are organized into circles that share certain perspectives on nature, balance, and the way of the druid.}
+
+		The available domains are:
+		
+		\subparagraph*{Circle of Dreams} For the druids who want to consort with the Fey and channel the mysterious powers of Faerie. The circle of dreams gives you the ability to heal allies, hide unseen, teleport and eventually invade people's dreams.
+
+		
+		
+		\subparagraph*{Circle of the Land} The `plant druid', the Circle of the Land gives you a huge number of spells, and lets you manipulate the ground and plants around you, making you into the the true master of the wild lands.
+		
+		\subparagraph*{Circle of the Moon} This circle is about one thing only: making your Wild Shape as terrifying as possible. The circle of the moon makes wading into combat as a bear a viable option, and eventually gives you the power to teleport.
+		
+		
+		\subparagraph*{Circle of the Shepherd} This is the Witch/Shaman subclass, focusing on the ability to commune with spirits and summon creatures to aid you - it's not powerful on its own, but paired with the right spells, it is a formidable skill set.
+
+		\subparagraph*{Circle of Spores} Mushrooms, mold and decay are just as much a part of the circle of life, and the Circle of Spores lets you weaponise these; letting you drain the life from your foes, and wade into combat as a ferocious warrior.
+		
+		\subparagraph*{Circle of Stars} Draw on the power of the stars to manifest powerful and adaptable 'constellations', enhancing the ability of your spellcasting and manipulate the flow of fate.
+		
+		\subparagraph*{Circle of Wildfire} Burn baby, burn. The Circle of Wildfire is the most `offensive' of the Druid Subclasses, giving you the ability to attack and summon a spirit of raw elemental fire.
+	\subclass{Circle of Dreams}
+	{
+		Druids who are members of the Circle of Dreams hail from regions that have strong ties to the Feywild and its dreamlike realms. The druids' guardianship of the natural world makes for a natural alliance between them and good-aligned fey. These druids seek to fill the world with dreamy wonder. Their magic mends wounds and brings joy to downcast hearts, and the realms they protect are gleaming, fruitful places, where dream and reality blur together and where the weary can find rest.
+	}
+	{
+		\feature[2]{Dreamwarden}
+		{
+			Even whilst asleep and unconscious, you retain an awareness of your surroundings. If you are asleep, you can choose to wake yourself at any time.
+		}
+		\feature[2]{Balm of the Summer Court}
+		{
+			you become imbued with the blessings of the Summer Court. You are a font of energy that offers respite from injuries. You have a pool of fey energy represented by a number of d6s equal to your druid level.
+
+			As a bonus action, you can choose one creature you can see within 120 feet of you and spend a number of those dice equal to half your druid level or less. Roll the spent dice and add them together. The target regains a number of hit points equal to the total. The target also gains 1 temporary hit point per die spent.
+
+			You regain all expended dice when you finish a long rest.
+		}
+		\feature[6]{Hearth of Moonlight}
+		{
+			Home can be wherever you are. During a short or long rest, you can invoke the shadowy power of the Gloaming Court to help guard your respite. At the start of the rest, you touch a point in space, and an invisible, 30-foot-radius sphere of magic appears, centered on that point. Total cover blocks the sphere.
+
+			While within the sphere, you and your allies gain a +5 bonus to Dexterity (Stealth) and Wisdom (Perception) checks, and any light from open flames in the sphere (a campfire, torches, or the like) isn't visible outside it.
+
+			Creatures within the circle may complete a long rest in half the usual time.
+			
+			The sphere vanishes at the end of the rest or when you leave the sphere.
+		}
+		\feature[10]{Traverse Leylines}
+		{
+			You can use the hidden, magical pathways that some fey use to traverse space in the blink of an eye. As a bonus action on your turn, you can teleport up to 60 feet to an unoccupied space you can see. Alternatively, you can use your action to teleport one willing creature you touch up to 30 feet to an unoccupied space you can see.
+
+			You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses of it when you finish a long rest.
+		}
+		\feature[14]{Walker in Dreams}
+		{
+			The magic of the Feywild grants you the ability to travel mentally or physically through dreamlands.
+
+			When you finish a short rest, you can cast one of the following spells, without expending a spell slot or requiring material components: \textit{dream} (with you as the messenger), \textit{scrying}, or \textit{teleportation circle}.
+
+			This use of teleportation circle is special. Rather than opening a portal to a permanent teleportation circle, it opens a portal to the last location where you finished a long rest on your current plane of existence. If you haven't taken a long rest on your current plane, the spell fails but isn't wasted.
+
+			Once you use this feature, you can't use it again until you finish a long rest.
+		}
+	}
+
+	\subclass{Circle of the Land}
+	{
+		The Circle of the Land is made up of mystics and sages who safeguard ancient knowledge and rites through a vast oral tradition. These Druids meet within sacred circles of trees or standing stones to whisper primal secrets in Druidic. The circle's wisest members preside as the chief priests of communities that hold to the Old Faith and serve as advisors to the rulers of those folk.
+	}
+	{
+	
+		\feature[2]{Control the Land}
+		{
+			You may manipulate the land and plants around you to come to your aid. When a Creature you can see within 30ft begins to move, you may expend a reaction to cause roots and vines to tangle their legs. The target must succeed on a Strength Saving Throw against your spell DC, or have their speed set to 0ft.
+			
+		
+			You may use this ability a number of times equal to twice your proficiency modifier, regaining all uses when you finish a Long Rest.
+
+			You may expend a use of Wildshape (no action required) in order to recover all expended uses.
+		}
+
+		\feature[2]{Connection to the Land}
+		{
+			Your connection to nature infuses you with the ability to cast certain spells. 
+			
+			When you gain this feature, choose one type of land: arid, frigid, mountainous, temperate, or tropical. You may change this choice whenever you gain a level in the Druid class, or when you finish a Long Rest in an environment which matches that description.
+			
+			Consult the table below that corresponds to the chosen type; you have the spells prepared there that are listed for your Druid level and lower.
+
+			\newcommand\landSpells[6][Undefined]
+			{
+			\subsubsection{#1}
+			{\small
+				You know the {\it #6} Cantrip, and have the following spells prepared:
+				\begin{DndTable}{cX}
+					Druid Level & Spells
+					\\
+					2 & #2
+					\\
+					5 & #3
+					\\
+					7 & #4
+					\\
+					9 & #5
+				\end{DndTable}
+			}
+			}
+
+
+			\landSpells[arid]{Blur, Burning Hands}
+			{Fireball}
+			{Blight, Hallucinatory Terrain}
+			{Wall of Fire}{Firebolt}
+
+			When a creature fails its save against your \textit{control the land}, you may additionally cast Firebolt at them as part of the same reaction.
+
+			\landSpells[Frigid]{Fog Cloud, Hold Person}{Sleet Storm, Slow}{Ice Storm}{Cone of Cold}{Ray of Frost}
+
+			A creature which fails its save against your \textit{control the land} has its speed halved on its next turn.
+
+			\landSpells[Mountainous]{Spider Climb, Earth Tremor}{Erupting Earth, Meld into Stone}{Stone Shape}{Passwall, Wall of Stone}{Magic Stone}
+
+			A creature which fails its save against your \textit{control the land} is knocked prone.
+
+			\landSpells[Temperate]{Spike Growth, Barkskin}{Plant Growth, Haste}{Freedom of Movement}{Tree Stride}{Vine Whip}
+
+			When a creature which fails its save against your \textit{control the land}, you may move them up to 10ft in a direction of your choice.
+
+			\landSpells[Tropical]{Melf's Acid Arrow, Web}{Stinking Cloud}{Polymorph}{Insect Plague}{Acid Splash}
+
+			As a bonus action, you may expend a use of \textit{control the land} to force a creature you can see within 30ft to perform a Constitution Saving throw, becoming poisoned on a failure.
+
+		}
+
+		\feature[6]{Tangle the Land}
+		{
+			When you use your \textit{Control the Land} feature, you may choose to leave the 5ft square the creature was standing in as Difficult Terrain, until a creature uses an action to clear the area.
+		}
+		\feature[6]{Land's Stride}
+		{
+			Moving through nonmagical difficult terrain costs you no extra movement. You can also pass through nonmagical plants without being slowed by them and without taking damage from them if they have thorns, spines, or a similar hazard.
+
+			In addition, you have advantage on saving throws against plants that are magically created or manipulated to impede movement, such those created by the entangle spell.
+		}
+
+		\feature[10]{Nature's Ward}{You cannot be charmed or frightened by elementals or fey, and you are immune to poison and disease.}
+
+		\feature[14]{Nature's Sanctuary}
+		{
+			When a creature you can see within 30ft drops to 0HP, you may expend a use of \textit{Control the Land} to immediately cast \textit{Gentle Repose} on them, as flowers and vines protect them.
+		}
+
+	}
+
+	\subclass{Circle of the Moon}
+	{
+		Druids of the Circle of the Moon are fierce guardians of the wilds. Their order gathers under the full moon to share news and trade warnings. They haunt the deepest parts of the wilderness, where they might go for weeks on end before crossing paths with another humanoid creature, let alone another druid.
+
+		Changeable as the moon, a druid of this circle might prowl as a great cat one night, soar over the treetops as an eagle the next day, and crash through the undergrowth in bear form to drive off a trespassing monster. The wild is in the druid's blood.
+	}
+	{
+		\feature[2]{Improved Wildshape}
+		{
+			When you assume a Wild Shape form, you gain the following benefits, replacing the original wildshape rules where relevant:
+
+			\subparagraph*{Increased Ferocity} The maximum Challenge Rating for the form equals your Druid level divided by 3 (round down).
+
+			\subparagraph*{Increased Armour} Your AC equals 13 plus your Wisdom modifier or the Beast AC (whichever one is higher), until you leave the form.
+
+			\subparagraph*{Increased Health} You gain a number of Temporary Hit Points equal to three times your Druid level.
+
+			\subparagraph*{Increased Forms} You may learn 2 additional forms
+		}
+
+		
+		\feature[6]{Moonstruck}
+		{
+			Your attacks in beast form count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage.
+
+			In addition, when you deal damage to a creature with a weapon attack or with your Beast Form's attack, you may deal an additional 1d8 radiant damage.
+		}
+
+		\feature[10]{Moonlit Walk}
+		{
+			You magically transport yourself, reappearing amid a burst of moonlight. As a Bonus Action, you teleport up to 30 feet to an unoccupied space you can see, and you have Advantage on the next attack roll you make before the end of this turn.
+
+			You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest. You can also regain uses by expending a spell slot of level 2 or higher for each use you want to restore (no action required).
+		}
+
+		\feature[14]{Full Moon}
+		{
+			Whilst in your Beast Form, you shed dim light in a 10ft radius around you.
+
+			The damage bonus from Moonstruck increases to 2d8 radiant damage, and when you use your \textit{Moonlight Walk} feature, you may take one creature within 5ft of you, they appear in an empty space within 5ft of your destination. 
+		}
+		
+	}
+
+	\subclass{Circle of the Shepherd}
+	{
+		Druids of the Circle of the Shepherd commune with the spirits of nature, especially the spirits of beasts and the fey, and call to those spirits for aid. These druids recognize that all living things play a role in the natural world, yet they focus on protecting animals and fey creatures that have difficulty defending themselves. Shepherds, as they are known, see such creatures as their charges. They ward off monsters that threaten them, rebuke hunters who kill more prey than necessary, and prevent civilization from encroaching on rare animal habitats and on sites sacred to the fey. Many of these druids are happiest far from cities and towns, content to spend their days in the company of animals and the fey creatures of the wilds.
+
+		\begin{DndSidebar}{Summoning vs Conjuring}
+			The Circle of the Shepherd used to be one of the most powerful(/annoying) subclasses out there, due to the spells \textit{Conjure Animals} and \textit{Conjure Woodland Spirits} summoning dozens of small animals -- though they had very little HP, it would grind combat to a halt, and it is surprising how much damage 8 wolves can do to a dragon before it can kill them all; especially when the Shepherd added a bunch of hitpoints to them all!
+
+			The `Conjure' spells of the 2014 handbook have now been replaced by the `Summon' spells of Tasha's; the Shepherd has been redesigned to reflect the changes in how `Summoning' works.
+		\end{DndSidebar}
+	}
+	{
+		\circleSpells
+		{Find Familiar, Unseen Servant}{Summon Beast, Summon Fey}{Summon Aberration, Summon Elemental}{Summon Celestial}
+
+		\feature[2]{Spirit Totem}
+		{
+			You can call forth nature spirits to influence the world around you. As a bonus action, you can magically summon an incorporeal spirit to a point you can see within 60 feet of you. The spirit creates an aura in a 30-foot radius around that point. It counts as neither a creature nor an object, though it has the spectral appearance of the creature it represents.
+
+			As a bonus action, you can move the spirit up to 60 feet to a point you can see.
+
+			The spirit persists for 1 minute or until you're incapacitated. Once you use this feature, you can't use it again until you finish a short or long rest.
+
+			The effect of the spirit's aura depends on the type of spirit you summon from the options below.
+
+			\subparagraph{Bear Spirit} The bear spirit grants you and your allies its might and endurance. Each creature of your choice in the aura when the spirit appears gains temporary hit points equal to 5 + your druid level. In addition, you and your allies gain advantage on Strength checks and Strength saving throws while in the aura.
+
+			\subparagraph*{Hawk Spirit} The hawk spirit is a consummate hunter, aiding you and your allies with its keen sight. When a creature makes an attack roll against a target in the spirit's aura, you can use your reaction to grant advantage to that attack roll. In addition, you and your allies have advantage on Wisdom (Perception) checks while in the aura.
+
+			\subparagraph*{Unicorn Spirit} The unicorn spirit lends its protection to those nearby. You and your allies gain advantage on all ability checks made to detect creatures in the spirit's aura. In addition, if you cast a spell using a spell slot that restores hit points to any creature inside or outside the aura, each creature of your choice in the aura also regains hit points equal to your druid level.
+		}
+
+		\feature[6]{Mighty Summoner}
+		{
+			Starting at 6th level, beasts and fey that you conjure are more resilient than normal. Any beast or fey summoned, conjured or created by a spell that you cast gains the following benefits:
+
+			\begin{itemize}
+				\item The creature appears with more hit points than normal: 5 extra hit points per spell level used to summon it.
+				\item The creature's speed increases by 5ft
+				\item   The damage from its natural weapons is considered magical for the purpose of overcoming immunity and resistance to nonmagical attacks and damage.
+			\end{itemize}    
+		}
+
+		\feature[10]{Guardian Spirit}
+		{
+			Your Spirit Totem safeguards the creatures that you call forth with your magic. When a creature you summoned or created with a spell ends its turn in your Spirit Totem aura, that creature regains a number of hit points equal to half your druid level.
+		}
+
+		\feature[14]{Faithful Summons}
+		{
+			The nature spirits you commune with protect you when you are the most defenseless. If you are reduced to 0 hit points or are incapacitated against your will, you can immediately gain the benefits of one of your Circle Spells (your choice), cast as a 9th level spell.
+
+			The summoned creature will protect you from harm and attack your foes. The spell lasts for 1 hour, requiring no concentration, or until you dismiss it (no action required).
+
+			Once you use this feature, you can't use it again until you finish a long rest.
+		}
+
+	}
+
+	\subclass{Circle of Spores}
+	{
+		Druids of the Circle of Spores find beauty in decay. They see within mold and other fungi the ability to transform lifeless material into abundant, albeit somewhat strange, life. These druids believe that life and death are parts of a grand cycle, with one leading to the other and then back again. Death isn't the end of life, but instead a change of state that sees life shift into a new form.
+	}
+	{
+		\feature[2]{Additional Cantrip}
+		{
+			You learn the \textit{chill touch} cantrip. It does not count against your cantrips known, and is a druid cantrip for you.
+		}
+		\circleSpells{Blindness/Deafness, Gentle Repose}
+		{Animate Dead, Gaseous Form}
+		{Blight, Confusion}
+		{Cloudkill, Contagion}
+
+		\feature[2]{Halo of Spores}
+		{
+			You are surrounded by invisible, necrotic spores that are harmless until you unleash them on a creature nearby. When a creature you can see moves into a space within 10 feet of you or starts its turn there, you can use your reaction to deal 1d4 necrotic damage to that creature unless it succeeds on a Constitution saving throw against your spell save DC. 
+			
+			The necrotic damage increases to 1d6 at 6th level, 1d8 at 10th level, and 1d10 at 14th level.
+		}
+
+		\feature[2]{Symbiotic Entity}
+		{
+			You gain the ability to channel magic into your spores. As an action, you can expend a use of your Wild Shape feature to awaken those spores, rather than transforming into a beast form, and you gain 4 temporary hit points for each level you have in this class. While this feature is active, you gain the following benefits:
+			\begin{itemize}
+				\item When you deal your Halo of Spores damage, roll the damage die a second time and add it to the total.
+				\item Your melee weapon attacks deal an extra 1d6 necrotic damage to any target they hit.
+			\end{itemize}
+
+			These benefits last for 10 minutes, until you lose all these temporary hit points, or until you use your Wild Shape again.
+		}
+
+		\feature[6]{Fungal Infestation}
+		{
+			Your spores gain the ability to infest a corpse and animate it. If a beast or a humanoid that is Small or Medium dies within 10 feet of you, you can use your reaction to animate it, causing it to stand up immediately with 1 hit point. The creature uses the zombie stat block in the Monster Manual. It remains animate for 1 hour, after which time it collapses and dies.
+
+			In combat, the zombie's turn comes immediately after yours. It obeys your mental commands, and the only action it can take is the Attack action, making one melee attack.
+
+			You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses of it when you finish a long rest.
+		}
+
+		\feature[10]{Spreading Spores}
+		{
+			You gain the ability to seed an area with deadly spores. As a bonus action while your Symbiotic Entity feature is active, you can hurl spores up to 30 feet away, where they swirl in a 10-foot cube for 1 minute. The spores disappear early if you use this feature again, if you dismiss them as a bonus action, or if your Symbiotic Entity feature is no longer active.
+
+			Whenever a creature moves into the cube or starts its turn there, that creature takes your Halo of Spores damage, unless the creature succeeds on a Constitution saving throw against your spell save DC. A creature can take this damage no more than once per turn.
+
+			While the cube of spores persists, you can't use your Halo of Spores reaction.
+		}
+
+		\feature[14]{Fungal Body}
+		{
+			The fungal spores in your body alter you: you can't be blinded, deafened, frightened, or poisoned, and any critical hit against you counts as a normal hit instead, unless you're incapacitated.
+		}
+	}
+
+	\subclass{Circle of Stars}
+	{
+		The Circle of Stars allows druids to draw on the power of starlight. These druids have tracked heavenly patterns since time immemorial, discovering secrets hidden amid the constellations. By revealing and understanding these secrets, the Circle of the Stars seeks to harness the powers of the cosmos.
+
+		Many druids of this circle keep records of the constellations and the stars' effects on the world. Some groups document these observations at megalithic sites, which serve as enigmatic libraries of lore. These repositories might take the form of stone circles, pyramids, petroglyphs, and underground temples— any construction durable enough to protect the circle's sacred knowledge even against a great cataclysm.
+	}
+	{
+		\feature[2]{Star Map}
+		{
+			You've created a star chart as part of your heavenly studies. It is a Tiny object and can serve as a spellcasting focus for your druid spells. You determine its form by rolling on the Star Map table or by choosing one.
+
+			\begin{DndTable}{lX}
+				d6 & Map Form
+				\\
+				1 	&A scroll covered with depictions of constellations
+				\\
+				2 &	A stone tablet with fine holes drilled through it
+				\\
+				3 &	A speckled owlbear hide, tooled with raised marks
+				\\
+				4 &	A collection of maps bound in an ebony cover
+				\\
+				5 &	A crystal that projects starry patterns when placed before a light
+				\\
+				6 &	Glass disks that depict constellations
+			\end{DndTable}
+
+			While holding this map, you have these benefits:
+			
+			\begin{itemize}
+				\item  You know the \textit{guidance} cantrip.
+				\item You have the \textit{guiding bolt} spell prepared. It counts as a druid spell for you, and it doesn't count against the number of spells you can have prepared.
+				\item You can cast guiding bolt without expending a spell slot. You can do so a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+			\end{itemize}
+   
+			If you lose the map, you can perform a 1-hour ceremony to magically create a replacement. This ceremony can be performed during a short or long rest, and it destroys the previous map.
+		}
+		\feature[2]{Starry Form}
+		{
+			As a bonus action, you can expend a use of your Wild Shape feature to take on a starry form, rather than transforming into a beast.
+
+			While in your starry form, you retain your game statistics, but your body becomes luminous; your joints glimmer like stars, and glowing lines connect them as on a star chart. This form sheds bright light in a 10-foot radius and dim light for an additional 10 feet. The form lasts for 10 minutes. It ends early if you dismiss it (no action required), are incapacitated, die, or use this feature again.
+
+			Whenever you assume your starry form, choose which of the following constellations glimmers on your body; your choice gives you certain benefits while in the form:
+
+			\subparagraph*{Archer} A constellation of an archer appears on you. When you activate this form, and as a bonus action on your subsequent turns while it lasts, you can make a ranged spell attack, hurling a luminous arrow that targets one creature within 60 feet of you. On a hit, the attack deals radiant damage equal to 1d8 + your Wisdom modifier.
+
+			\subparagraph*{Chalice} A constellation of a life-giving goblet appears on you. Whenever you cast a spell using a spell slot that restores hit points to a creature, you or another creature within 30 feet of you can regain hit points equal to 1d8 + your Wisdom modifier.
+
+			\subparagraph{Dragon} A constellation of a wise dragon appears on you. When you make an Intelligence or a Wisdom check or a Constitution saving throw to maintain concentration on a spell, you can treat a roll of 9 or lower on the d20 as a 10.
+		}
+
+		\feature[6]{Cosmic Omen}
+		{
+			Whenever you finish a long rest, you can consult your Star Map for omens. When you do so, roll a die. Until you finish your next long rest, you gain access to a special reaction based on whether you rolled an even or an odd number on the die:
+
+			\subparagraph*{Weal (even)} Whenever a creature you can see within 30 feet of you is about to make an attack roll, a saving throw, or an ability check, you can use your reaction to roll a d6 and add the number rolled to the total.
+
+			\subparagraph*{Woe (odd)} Whenever a creature you can see within 30 feet of you is about to make an attack roll, a saving throw, or an ability check, you can use your reaction to roll a d6 and subtract the number rolled from the total.
+
+			You can use this reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+		}
+		\feature[10]{Twinkling Constellation}
+		{
+			The constellations of your Starry Form improve. The 1d8 of the Archer and the Chalice becomes 2d8, and while the Dragon is active, you have a flying speed of 20 feet and can hover.
+
+			Moreover, at the start of each of your turns while in your Starry Form, you can change which constellation glimmers on your body.
+		}
+		\feature[14]{Full of Stars}
+		{
+			While in your Starry Form, you become partially incorporeal, giving you resistance to bludgeoning, piercing, and slashing damage.
+		}
+	}
+
+	\subclass{Circle of Wildfire}
+	{
+		Druids within the Circle of Wildfire understand that destruction is sometimes the precursor of creation, such as when a forest fire promotes later growth. These druids bond with a primal spirit that harbors both destructive and creative power, allowing the druids to create controlled flames that burn away one thing but give life to another.
+	}
+	{
+		\circleSpells{Burning Hands, Cure Wounds \\ 3 & Flaming Sphere, Scorching Ray}{Plant Growth, Revivify}{Aura of Life, Fire Shield}{Flame Strike, Mass Cure Wounds}
+
+		\feature[2]{Summon Wildfire Spirit}
+		{
+			You can summon the primal spirit bound to your soul. As an action, you can expend one use of your Wild Shape feature to summon your wildfire spirit, rather than assuming a beast form.
+
+			The spirit appears in an unoccupied space of your choice that you can see within 30 feet of you. Each creature within 10 feet of the spirit (other than you) when it appears must succeed on a Dexterity saving throw against your spell save DC or take 2d6 fire damage.
+
+			The spirit is friendly to you and your companions and obeys your commands. See this creature's game statistics in the Wildfire Spirit stat block, which uses your proficiency bonus (PB) in several places. You determine the spirit's appearance. Some spirits take the form of a humanoid figure made of gnarled branches covered in flame, while others look like beasts wreathed in fire.
+
+			\begin{JndMonster}{Wildfire Spirit}
+				% \def\monster{Advespa}
+				\DndMonsterType{Small Elemental}
+			
+				\DndMonsterBasics[
+					armor-class = {13 (Natural Armour)},
+					hit-points  = {5 + 5 $\times$ Druid Level},
+					speed       = {30ft, 30ft fly (hover)},
+				  ]
+			
+				\DndMonsterAbilityScores[
+					str = 10,
+					dex = 14,
+					con = 14,
+					int = 13,
+					wis = 15,
+					cha = 11,
+				  ]
+			
+				\DndMonsterDetails[
+					senses = {Darkvision 60ft, passive perception 12},
+					languages = {Understands your languages},
+					damage-immunities = {Fire},
+					condition-immunities = {Charmed, frightened, grappled, prone, restrained},
+				  ]
+			  
+				%   Traits
+				% \DndMonsterAction{Lifedrain} At the end of any turn where a \textit{Bite} attack dealt damage, the \monster{} regains \DndDice{1d12} hitpoints.
+				
+				
+				\DndMonsterSection{Actions}
+			   
+			
+				\DndMonsterAttack[
+					name={Flame Seed},
+					distance=ranged, % valid options are in the set {both,melee,ranged},
+					type=weapon, %valid options are in the set {weapon,spell}
+					mod=your spell attack modifier,
+					% reach=5,
+					range=60ft,
+					%targets=one target,
+					dmg=1d6 + PB,
+					dmg-type=fire,
+					% plus-dmg=\DndDice{1d4},
+					% plus-dmg-type=Poison,
+					%or-dmg=,
+					%or-dmg-when=,
+					% extra= {the target must succeed on a DC 12 Constitution Saving throw or be poisoned for 1 minute. While poisoned in this way, the creature cannot talk, make sounds (as if \textit{silenced}) or regain hit points. The target may repeat the saving throw at the start of each of their turns, ending the effect on a success.},
+				]
+			
+				\DndMonsterAction{Fiery Teleportation}The spirit and each willing creature of your choice within 5 feet of it teleport up to 15 feet to unoccupied spaces you can see. Then each creature within 5 feet of the space that the spirit left must succeed on a Dexterity saving throw against your spell save DC or take 1d6 + PB fire damage.
+
+				
+			\end{JndMonster}
+
+			In combat, the spirit shares your initiative count, but it takes its turn immediately after yours. The only action it takes on its turn is the Dodge action, unless you take a bonus action on your turn to command it to take another action. That action can be one in its stat block or some other action. If you are incapacitated, the spirit can take any action of its choice, not just Dodge.
+
+			The spirit manifests for 1 hour, until it is reduced to 0 hit points, until you use this feature to summon the spirit again, or until you die.
+		}
+
+		\feature[6]{Enhanced Bond}
+		{
+			The bond with your wildfire spirit enhances your destructive and restorative spells. Whenever you cast a spell that deals fire damage or restores hit points while your wildfire spirit is summoned, roll a d8, and you gain a bonus equal to the number rolled to one damage or healing roll of the spell.
+
+In addition, when you cast a spell with a range other than self, the spell can originate from you or your wildfire spirit.
+		}
+		\feature[10]{Cauterizing Flames}
+		{
+			You gain the ability to turn death into magical flames that can heal or incinerate. When a Small or larger creature dies within 30 feet of you or your wildfire spirit, a harmless spectral flame springs forth in the dead creature's space and flickers there for 1 minute. When a creature you can see enters that space, you can use your reaction to extinguish the spectral flame there and either heal the creature or deal fire damage to it. The healing or damage equals 2d10 + your Wisdom modifier.
+
+You can use this reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+		}
+
+		\feature[14]{Blazing Revival}
+		{
+			The bond with your wildfire spirit can save you from death. If the spirit is within 120 feet of you when you are reduced to 0 hit points and thereby fall unconscious, you can cause the spirit to drop to 0 hit points. You then regain half your hit points and immediately rise to your feet.
+
+			Once you use this feature, you can't use it again until you finish a long rest.
+		}
+	}
+
+	\section{What Changed?}
+
+		The druid is \textit{largely} the same as the normal 2014 version. However, there have been some minor tweaks:
+
+		\subsubsection{Tasha's Options} As usual, I incorporated the majority of Tasha's changes; druidic now lets you speak to animals, and Druids can get a limited form of Find Familiar by expending their wildshape.
+
+		\subsubsection{Wild Shape} I adopted some of the 2024 rules for Wildshape -- you now get a small amount THP rather than the HP of the creature; but the upside is that it means that you don't get booted out of your wildshape when your 2HP spider gets stepped on.
+
+		\subsubsection{Circle of Dreams} Got a mild boost; it was always a bit weak. I gave them some more dream-related and sleep powers (Dreamwarden is new, and Hearth of Moonlight now speeds up a Long Rest)
+
+		\subsubsection{Circle of the Land} I have mashed this together with the 2014 and 20214 version; I also gave them an entirely new 'Control the Land' ability which makes them feel like the Plant Druid they should always have been. 
+
+		\subsubsection{Circle of the Moon} This uses the 2024 version, since Wildshape has now changed. It also includes some of the 2024 core druid features that I didn't want to include, but which were needed to make wildshape combat effective.
+
+		\subsubsection{Circle of the Shepherd} This has had a fairly major redesign, since the `Conjure' spells of 2014 have largely been considered stupid and broken; I have set up the Shepherd to now be the `Witch' subclass which is the master of the `Summon' spells.
+
+}

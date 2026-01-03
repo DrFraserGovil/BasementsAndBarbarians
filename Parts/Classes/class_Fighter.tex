@@ -1,0 +1,815 @@
+\newcommand\man[3][]
+{
+	\def\temp{#1}
+	\ifx\temp\empty
+		\subsubsection*{\normalsize \textbf{#2}} #3
+	\else
+	\subsubsection*{\normalsize \textbf{#2}}
+
+	{\it \temp}
+
+	#3
+	\fi
+}
+\class{Fighter}{}{Fighter.tex}
+{
+	
+	\classCore{{Strength or Dexterity}}{
+		{d10}{}}{
+		{Strength \& Constitution}}{
+		{\textit{Choose 2}: Acrobatics, Animal Handling, Athletics, History, Insight, Intimidation, Persuasion, Perception, or Survival}
+		}{
+			All Weapons
+		}{
+			All Armour \& Shields
+		}{
+			
+		}{
+			{\textit{Choose:}
+			\begin{enumerate}
+				\item Chain Mail, Greatsword, Flail, 8 Javelins, Dungeoneer's Pack, and 4 GP
+				\item Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Dungeoneer's Pack, and 11 GP
+				\item 155GP
+			\end{enumerate}}
+		}
+		{
+			\item Do not gain proficiency in Heavy Armour
+		}
+
+
+	\feature[1]{Fighting Style}
+	{
+		You learn any fighting style of your choice. Whenever you gain a Fighter level, you may change this choice for a different one.
+
+		You choices can be found on page \pageref{S:Styles}.
+	}
+
+	\feature[1]{Second Wind}
+	{
+		You have a limited well of physical and mental stamina that you can draw on. As a Bonus Action, you can use it to regain Hit Points equal to 1d10 plus your Fighter level.
+
+		You can use this feature twice. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.
+
+		When you reach certain Fighter levels, you gain more uses of this feature, as shown in the Second Wind column of the Fighter Features table.
+	}
+
+	\feature[1]{Weapon Mastery}
+	{
+		You learn any 3 Weapon Techniques of your choice. 
+
+		You learn additional Techniques when you increase your Fighter level, as shown in the Weapon Techniques column of the Fighter table.
+	}
+
+	\feature[2]{Action Surge}
+	{
+		Starting at 2nd level, you can push yourself beyond your normal limits for a moment. On your turn, you can take one additional action, during which time you cannot cast spells. 
+
+		You can use this ability a number of times as shown in the Action Surge Column of the Fighter table. You may only ever use this ability once on a turn, and you regain all expended uses on a short or long rest.
+	}
+
+	\feature[3]{Tactical Mind}
+	{
+		You have a mind for tactics on and off the battlefield. When you fail an ability check, you can expend a use of your Second Wind to push yourself toward success. Rather than regaining Hit Points, you roll 1d10 and add the number rolled to the ability check, potentially turning it into a success. If the check still fails, this use of Second Wind isn't expended.
+	}
+
+	\feature[3]{Martial Archetype}
+	{
+		you choose an archetype that you strive to emulate in your combat styles and techniques. Choose from the options at the end of the Fighter section.
+	}
+
+	\feature[5]{Extra Attack}
+	{
+		You can attack twice instead of once whenever you take the Attack action on your turn.
+	}
+
+	\feature[5]{Tactical Shift}
+	{
+		When you activate your Second Wind, rather than regaining Hit Points, you can move up to half your Speed without provoking Opportunity Attacks.
+	}
+
+	\feature[9]{Personal Technique}
+	{
+		Choose one Technique that you have learned, and a weapon which does not usually benefit from it.
+		
+		You may use that Technique with your chosen weapon. Whenever you learn a new Technique, you may change your choice.
+	}
+
+	\feature[9]{Indomitable}
+	{
+		When you fail a Saving Throw, you can instead choose to succeed. 
+
+		You may use this ability a number of times shown in the Indomitable column of the Fighter table. You regain all uses when you complete a Long Rest.
+	}
+
+	\feature[11]{Two Extra Attacks}
+	{
+		You can attack three times instead of once whenever you take the Attack action on your turn.
+	}
+
+	\feature[13]{Technical Flair}
+	{
+		Once per turn, you may use two Weapon Techniques as part of the same attack. 
+	}
+
+	\feature[20]{Three Extra Attacks}
+	{
+		You can attack four times instead of once whenever you take the Attack action on your turn.
+	}
+
+	\subclassList{Martial Archetypes}
+
+		Different fighters choose different approaches to perfecting their fighting prowess. The martial archetype you choose to emulate reflects your approach.
+
+
+		The choices of subclass are:
+
+		\subparagraph*{Arcane Archer} Gain the ability to shoot powerful magical arrows, raining down destruction from afar.
+
+		\subparagraph*{Battle Master} The undisputed tactical master; gain special \textit{maneuvers} which let you alter the flow of the battle.
+
+		\subparagraph*{Cavalier} The Cavalier is for those who want to be Knights; giving them abilities which let them fight whilst mounted, but more importantly, to defend and protect their allies.
+
+		\subparagraph*{Champion} The simplest and most streamlined Fighter; you don't get any new abilities, but your ability to be a fighter is vastly improved.
+
+		\subparagraph*{Eldritch Knight} The Fighter/Wizard mixture you always wanted -- running into battle and weaving spells to destroy their enemies. They're more fighter than wizard, so you'll get more mileage out of your sword, but they provide an excellent amount of flexibility and tactical options.
+
+		\subparagraph*{Psi Warrior} Want to be a Jedi Knight with the serial numbers filed off? The Psi Warrior is for you; utilising psychic powers to leap around and push their enemies, and protect themselves.
+
+		\subparagraph*{Rune Knight} The Rune Knight lets you become a semi-Artificer, modifying your weapons and armour and granting you unqiue non-magical abilities. You can also harness the power of the Giants and grow to be massive. 
+
+		\subparagraph*{Samurai} A Samurai is defined by their elegance, and their unwavering spirit, best suited to a noble warrior who mixes high society with fights to the death.
+
+		\subclass{Arcane Archer}
+		{
+			An Arcane Archer studies a unique elven method of archery that weaves magic into attacks to produce supernatural effects. Arcane Archers are some of the most elite warriors among the elves. They stand watch over the fringes of elven domains, keeping a keen eye out for trespassers and using magic-infused arrows to defeat monsters and invaders before they can reach elven settlements. Over the centuries, the methods of these elf archers have been learned by members of other races who can also balance arcane aptitude with archery.
+		}
+		{
+			\feature[3]{Archer's Lore}
+			{
+				At 3rd level, you learn magical theory or some of the secrets of nature — typical for practitioners of this elven martial tradition. You choose to gain proficiency in either the Arcana or the Nature skill, and you choose to learn either the prestidigitation or the druidcraft cantrip.
+			}
+
+			\feature[3]{Arcane Shot}
+			{
+				You learn to unleash special magical effects with some of your shots. When you gain this feature, you learn two Arcane Shot options of your choice (see “Arcane Shot Options” below).
+
+				Once per turn when you fire an arrow from a shortbow or longbow as part of the Attack action, you can apply one of your Arcane Shot options to that arrow. You decide to use the option when the arrow hits a creature, unless the option doesn't involve an attack roll. 
+				
+				You have have a number of uses of this ability equal to your Proficiency Bonus, and you regain all expended uses of it when you finish a short or long rest, or when you use your \textit{Second Wind} feature to regain Hit Points.
+
+				You gain an additional Arcane Shot option of your choice when you reach certain levels in this class: 7th, 10th, 15th, and 18th level. 
+
+				When you learn a new Arcane Shot option, you may additionally swap out one of your learned Shots for a new choice.
+			}
+
+			\feature[7]{Ethereal Arrow}
+			{
+				When you fire an arrow, you can choose to turn into into an ethereal arrow. Ethereal arrows deal force damage and ignore the effects of cover, but you must use Intelligence to make the attack roll (Dexterity is still used for damage).
+			}
+
+			\feature[7]{Trick Shot}
+			{
+				You can fire arrows in special ways which provide basic utility. You can sever ropes, extinguish candles, knock over items, open doors and other simple tasks within the range of your weapon, without requiring an ability check.
+
+				You may also deal non-lethal damage using a ranged weapon.
+			}
+
+			\feature[15]{Curving Arrow}
+			{
+				You learn how to direct an errant arrow toward a new target. When you make an attack roll with a magic arrow and miss, you can reroll the attack roll against a different target within 60 feet of the original target.
+			}
+
+			\begin{DndComment}{Arcane Shot Options}
+				The Arcane Shot feature lets you choose options for it at certain levels. The options are presented here in alphabetical order. They are all magical effects, and each one is associated with one of the schools of magic.
+
+				If an option requires a saving throw, your Arcane Shot save DC equals 8 + your proficiency bonus + your Intelligence modifier.
+
+				Some options have prerequisites; you can only take the option if you meet the prerequisite.
+
+				\man[Prerequisite: Level 10]{Banishing Arrow}
+					
+					You use abjuration magic to try to temporarily banish your target to a harmless location in the Feywild. After taking damage from the shot, the creature hit by the arrow must also succeed on a Charisma saving throw or be banished. While banished in this way, the target's speed is 0, and it is incapacitated. The effect is maintained for one minute, requiring your Concentration to maintain. When the effect ends, the target reappears in the space it vacated or in the nearest unoccupied space if that space is occupied.
+
+					At level 15, this arrow also deals and additional 2d10 force damage to the target. This increases to 3d10 at level 18.
+
+				\man[Prerequisite: Level 7]{Beguiling Arrow}
+					Your enchantment magic causes this arrow to temporarily beguile its target. The creature hit by the arrow takes an extra 2d6 psychic damage, and choose one of your allies within 30 feet of the target. The target must succeed on a Wisdom saving throw, or it is charmed by the chosen ally until the start of your next turn. This effect ends early if the chosen ally attacks the charmed target, deals damage to it, or forces it to make a saving throw.
+
+					At level 10, the charm effect lasts for one minute. 
+
+				\man{Bursting Arrow}
+
+					You imbue your arrow with force energy drawn from the school of evocation. Instead of rolling for an attack, choose a point within your weapon's normal range. Creatures within 10 feet of that point take 2d6 force damage each.
+
+					The force damage increases to 3d6 at 7th level, 4d6 at 10th level and 5d6 at 15th level.
+
+				\man[Prerequisite: Level 18]{Death Arrow}
+
+					The target hit by this arrow must make a Constitution Saving Throw, on a failure they take 100 necrotic damage. Succeed or fail, they are immune to this effect for 24 hours.
+
+				\man{Enfeebling Arrow}
+
+					You weave necromantic magic into your arrow. When a creature is hit by the arrow, the dealt by its weapon attacks is halved until the start of your next turn.
+
+					At 10th level, you choose one damage type (which the creature is not vulnerable or immune to); the creature must succeed on a Constitution Saving Throw or become Vulnerable to that damage type until the beginning of your next turn.
+
+				\man{Grasping Arrow}
+
+					When this arrow strikes its target, conjuration magic creates grasping, poisonous brambles, which wrap around the target. The creature hit by the arrow takes an extra 2d6 poison damage, its speed is reduced by 10 feet. The target or any creature that can reach it can use its action to remove the brambles with a successful Strength (Athletics) check against your Arcane Shot save DC. Otherwise, the brambles last for 1 minute or until you use this option again.
+					
+					At 7th level, the creature takes takes 2d6 slashing damage the first time on each turn it moves 1 foot or more without teleporting, or when an attempt is made to remove the brambles.
+
+					At 15th level, the creature takes 2d6 poison damage at the start of each of its turns that the brambles remain.
+
+				\man[Prerequisite: Level 15]{Psychotropic Arrow}
+					You weave illusion magic into this arrow. The target hit by the arrow must make a Wisdom saving throw. On a failed save, the target becomes frightened for the duration. At the end of each of the target's turns before the spell ends, the target must succeed on a Wisdom saving throw or take 4d10 psychic damage. On a successful save, the spell ends.
+
+				\man{Seeking Arrow}
+					Using divination magic, you grant your arrow the ability to seek out a target. When you use this option, you don't make an attack roll for the attack. Instead, choose one creature you have seen in the past minute. The arrow flies toward that creature, moving around corners if necessary and ignoring three-quarters cover and half cover. If the target is within the weapon's range and there is a path large enough for the arrow to travel to the target, the target must make a Dexterity saving throw. Otherwise, the arrow disappears after traveling as far as it can. On a failed save, the target takes damage as if it were hit by the arrow, plus an extra 1d6 force damage, and you learn the target's current location. On a successful save, the target takes half as much damage, and you don't learn its location.
+
+				
+					At 7th level you may choose two targets; if they are within 30ft of each other they both suffer this effect. At 10th level, choose three targets (each must be within the weapon's range, and within 30ft of the previous target), four targets at 15th level, and five targets at 18th level. 
+
+			  \man{Shadow Arrow}
+
+				You weave illusion magic into your arrow, causing it to occlude your foe's vision with shadows. The creature hit by the arrow takes an extra 2d6 psychic damage, and it must succeed on a Wisdom saving throw or be unable to see anything farther than 5 feet away until the start of your next turn.
+
+				At 10th level, the target is surrounded by 10ft sphere of magical darkness for the duration. 
+
+			\end{DndComment}
+		}
+
+	\subclass{Battle Master}
+	{
+		Those who emulate the archetypal Battle Master employ martial techniques passed down through generations. To a Battle Master, combat is an academic field, sometimes including subjects beyond battle such as weaponsmithing and calligraphy. Not every fighter absorbs the lessons of history, theory, and artistry that are reflected in the Battle Master archetype, but those who do are well-rounded fighters of great skill and knowledge.
+
+		\begin{DndSidebar}{Battle Master \& Techniques}
+			The Battle Master used to be the undisputed `master of choice' during combat; they had more options than any other fighter, and could do many maneuvers that no one else could. People loved them, and they were considered one of the best fighter subclasses in the game.
+
+			However, the addition of Weapon Techniques into the game has somewhat `eaten their lunch', insofar as many of the original class features now feel like duplicates of existing Techniques.
+
+			The subclass has therefore been tweaked and refocussed to give it a unique role to play.
+		\end{DndSidebar}
+
+		\feature[3]{Student of War}
+		{
+			You gain proficiency in History, and one type of artisan's tools of your choice.
+		}
+
+		\feature[3]{Combat Superiority}
+		{
+			You learn maneuvers that are fueled by special dice called superiority dice.
+
+			\subparagraph*{Maneuvers} You learn three maneuvers of your choice, which are detailed under “Maneuvers” below. You can use only one maneuver per attack, but may use them in conjunction with a Weapon Technique.
+
+			You learn two additional maneuvers of your choice at 7th, 10th, and 15th level. Each time you learn new maneuvers, you can also replace one maneuver you know with a different one.
+
+			\subparagraph*{Superiority Dice} You have four superiority dice, which are d8s. A superiority die is expended when you use it. You regain all of your expended superiority dice when you finish a short or long rest.
+
+			You gain another superiority die at 7th level and one more at 15th level.
+
+			\subparagraph{Saving Throws} Some of your maneuvers require your target to make a saving throw to resist the maneuver's effects. The saving throw DC is calculated as follows:
+
+				\textbf{Maneuver save DC} = 8 + your proficiency bonus + your Strength or Dexterity modifier (your choice)
+
+
+		
+
+			\begin{DndComment}{Maneuvers}
+				\man{Ambush}
+				{
+					When you make a Dexterity (Stealth) check or an initiative roll, you can expend one superiority die and add the die to the roll, provided you aren't incapacitated.
+				}
+
+				\man{Bait and Switch}
+				{
+					When you're within 5 feet of a creature on your turn, you can expend one superiority die and switch places with that creature, provided you spend at least 5 feet of movement and the creature is willing and isn't incapacitated. This movement doesn't provoke opportunity attacks.
+
+					Roll the superiority die. Until the start of your next turn, you or the other creature (your choice) gains a bonus to AC equal to the number rolled.
+				}
+
+				\man{Brace}
+				{
+					When a creature you can see moves into the reach you have with the melee weapon you're wielding, you can use your reaction to expend one superiority die and make one attack against the creature, using that weapon. If the attack hits, add the superiority die to the weapon's damage roll.
+				}
+
+				\man{Commander's Strike}
+				{
+					When you take the Attack action on your turn, you can forgo one of your attacks and use a bonus action to direct one of your companions to strike. When you do so, choose a friendly creature who can see or hear you and expend one superiority die. That creature can immediately use its reaction to make one weapon attack, adding the superiority die to the attack's damage roll.
+				}
+
+				\man{Commanding Presence}
+				{
+					When you make a Charisma (Intimidation), a Charisma (Performance), or a Charisma (Persuasion) check, you can expend one superiority die and add the superiority die to the ability check.
+				}
+
+				\man{Evasive Footwork}
+				{
+					When you move, you can expend one superiority die, rolling the die and adding the number rolled to your AC until the start of your next turn, or until an attack hits you.
+				}
+
+				\man{Leap Into Action}
+				{
+					When you roll initiative, you may choose a creature (including yourself) that can hear you within 30ft. That creature gains a bonus to its Initiative roll equal to your superiority dice.
+				}
+
+				\man{Rally}
+				{
+					On your turn, you can use a bonus action and expend one superiority die to bolster the resolve of one of your companions. When you do so, choose a friendly creature who can see or hear you. That creature gains temporary hit points equal to the superiority die roll + half your fighter level.
+
+					These temporary hit points last until either you or the target takes a short rest.
+				}
+
+				\man{Riposte}
+				{
+					When a creature misses you with a melee attack, you can use your reaction and expend one superiority die to make a melee weapon attack against the creature. If you hit, you add the superiority die to the attack's damage roll.
+				}
+
+				\man{Shake it Off}
+				{
+					When either you or a friendly creature within 30 feet of you that can see or hear you makes a saving throw to end an effect on themselves, you can expend one superiority die as a reaction. Roll your superiority die and add it to that saving throw.
+				}
+
+				\man{Situational Awareness}
+				{
+					When make a Insight, Perception or Investigation check, you may expend a superiority dice and add the amount rolled to the value of the check.
+				}
+
+
+			\end{DndComment}
+		}
+
+		\feature[7]{Adapt and Overcome}
+		{
+			When you take the Attack action, you may replace one of your attacks with a special action, in which you utilise the environment and items to modify your own attacks. 
+			
+			Describe how you modify your weapon or your fighting style to incorporate this new element (such as dipping your sword into lava, casting water with every sword strike, or coating your bracers in conductive substances). 
+
+			Choose acid, cold, fire, lightning, necrotic, poison, radiant and thunder damage (the GM may decide your choice is innapropriate and suggest an alternative); your weapon attacks deal this damage until the start of the next round.
+
+
+		}
+
+		\feature[7]{Know Your Enemy}
+		{
+			When you take the \textit{Assess} action, you may roll one of your Superiority Die (without expending it); you learn the information described in the table below.
+
+			You may choose to learn information associated with a lower number (but not a higher number).
+
+			\begin{DndTable}{lX}
+				Dice Roll & Information
+				\\
+				1-2 & Condition Immunities
+				\\
+				3-4 & Damage Immunities
+				\\
+				5-6 & Damage Vulnerabilities
+				\\
+				7-8 & Armour Class
+				\\
+				9+ & Remaning Hit Points 
+			\end{DndTable}
+
+			
+		}
+
+		\feature[10]{Improved Combat Superiority}
+		{
+			Your Superiority dice become d10s. 
+		}
+
+		\feature[10]{Shared Knowledge}
+		{
+			When you use your \textit{Adapt and Overcome} ability, you may share the benefits with an ally within 5ft of you.
+		}
+
+		\feature[15]{Relentless Superiority}
+		{
+			When you roll initiative and have no superiority dice remaining, you regain one superiority die.
+		}
+
+		\feature[18]{Improved Combat Superiority}
+		{
+			Your Superiority Dice become d12s.
+		}
+	}
+
+	\subclass{Cavalier}
+	{
+		The archetypal Cavalier excels at mounted combat. Usually born among the nobility and raised at court, a Cavalier is equally at home leading a cavalry charge or exchanging repartee at a state dinner. Cavaliers also learn how to guard those in their charge from harm, often serving as the protectors of their superiors and of the weak. Compelled to right wrongs or earn prestige, many of these fighters leave their lives of comfort to embark on glorious adventure.
+	}
+	{
+		\feature[3]{Bonus Proficiencies}
+		{
+			You learn one additional language of your choice, and you gain proficiency in one of the following: Animal Handling, History, Insight, Performance or Persuasion.
+		}
+
+		\feature[3]{Born to the Saddle}
+		{
+			Your mastery as a rider becomes apparent. You have advantage on saving throws made to avoid falling off your mount. If you fall off your mount and descend no more than 10 feet, you can land on your feet if you're not incapacitated.
+
+			Finally, mounting or dismounting a creature costs you only 5 feet of movement, rather than half your speed.
+		}
+
+		\feature[3]{Unwavering Mark}
+		{
+			You can menace your foes, foiling their attacks and punishing them for harming others. When you hit a creature with a melee weapon attack, you can mark the creature until the end of your next turn. This effect ends early if you are incapacitated or you die, or if someone else marks the creature.
+
+			While it is within 5 feet of you, a creature marked by you has disadvantage on any attack roll that doesn't target you.
+
+			In addition, if a creature marked by you deals damage to anyone other than you, you can make a special melee weapon attack against the marked creature as a bonus action on your next turn. You have advantage on the attack roll, and if it hits, the attack's weapon deals extra damage to the target equal to half your fighter level.
+
+			Regardless of the number of creatures you mark, you can make this special attack a number of times equal to your Strength modifier (minimum of once), and you regain all expended uses of it when you finish a long rest.
+		}
+
+		\feature[7]{Warding Maneuver}
+		{
+			You learn to fend off strikes directed at you, your mount, or other creatures nearby. If you or a creature you can see within 5 feet of you is hit by an attack, you can roll 1d8 as a reaction if you're wielding a melee weapon or a shield. Roll the die, and add the number rolled to the target's AC against that attack. If the attack still hits, the target has resistance against the attack's damage.
+
+			You can use this feature a number of times equal to your Constitution modifier (minimum of once), and you regain all expended uses of it when you finish a long rest.
+		}
+
+		\feature[10]{Hold the LIne}
+			{
+				You become a master of locking down your enemies. Creatures provoke an opportunity attack from you when they move 5 feet or more while within your reach, and if you hit a creature with an opportunity attack, the target's speed is reduced to 0 until the end of the current turn.
+			}
+
+		\feature[15]{Ferocious Charger}
+		{
+			You can run down your foes, whether you're mounted or not. If you move at least 10 feet in a straight line right before attacking a creature and you hit it with the attack, that target must succeed on a Strength saving throw (DC 8 + your proficiency bonus + your Strength modifier) or be knocked prone. You can use this feature only once on each of your turns.
+		}
+
+		\feature[18]{Vigilant Defender}
+		{
+			You respond to danger with extraordinary vigilance. In combat, you get a special reaction that you can take once on every creature's turn, except your turn. You can use this special reaction only to make an opportunity attack, and you can't use it on the same turn that you take your normal reaction.
+		}
+		
+	}
+
+	\subclass{Champion}
+	{
+		The archetypal Champion focuses on the development of raw physical power honed to deadly perfection. Those who model themselves on this archetype combine rigorous training with physical excellence to deal devastating blows.
+	}
+	{
+		\feature[3]{Improved Critical}
+		{
+			Your weapon attacks score a critical hit on a roll of 19 or 20.
+		}
+
+		\feature[3]{Heroic Warrior}
+		{
+			As a bonus action, you may grant yourself \textit{Heroic Inspiration}. 
+
+			You may use this ability a number of times equal to your Fighter Level, regaining all uses at the end of a Long Rest.
+		}
+
+		\feature[3]{Iconic Leader}
+		{
+			When you use \textit{Second Wind} to regain Hit Points, you may choose another creature within 10ft to gain the same number of hit points. 
+
+			Each creature may only benefit from this once per Long Rest.
+		}
+
+		\feature[7]{Remarkable Athlete}
+		{
+			You have advantage on Initiative Rolls, and Athletics and Acrobatics checks. 
+
+			In addition, immediately after you score a Critical Hit, you can move up to half your Speed without provoking Opportunity Attacks.
+		}
+
+		\feature[10]{Warrior of Ages}
+		{
+			You learn an additional fighting style, and an additional Weapon Technique.
+		}
+
+		\feature[10]{Heroic Inspiration}
+		{
+			As a reaction, you may expend a Heroic Inspiration on another creature's turn, granting them the effects.
+		}
+
+		\feature[15]{Superior Critical}
+		{
+			Your weapon attacks can now score a Critical Hit on a roll of 18, 19 or 20.
+		}
+		\feature[15]{Unwavering Loyalty}
+		{
+			You are immune to the \textit{Frightened} and \textit{Charmed} effects.
+		}
+
+		\feature[18]{Survivor}
+		{
+			You have advantage on Death Saving throws. When you are not incapacitated and begin a turn with less than half your hit points remaning you may make one of the following choices:
+			
+			\subparagraph*{Rally} You regain Hit Points equal to 5 + your Constitution modifier.
+
+			\subparagraph*{Charge} You gain a Heroic Inspiration
+		}
+
+	}
+
+	\subclass{Eldritch Knight}
+	{
+		The archetypal Eldritch Knight combines the martial mastery common to all fighters with a careful study of magic. Eldritch Knights use magical techniques similar to those practiced by wizards. They focus their study on two of the eight schools of magic: abjuration and evocation. Abjuration spells grant an Eldritch Knight additional protection in battle, and evocation spells deal damage to many foes at once, extending the fighter's reach in combat. These knights learn a comparatively small number of spells, committing them to memory instead of keeping them in a spellbook.
+	}
+	{
+		\feature[3]{Spellcasting}
+		{
+			You gain the \textit{Spellcasting} ability. Elditch Knight Spellcasting has the following properties:
+		
+			\begin{itemize}
+				\item You can only learn spells and cantrips from the wizard spell list
+				\item The number of cantrips known and spell slots you have at each level is given by the Spell Slot list below.
+				\item You are a \textbf{Known Caster}, choosing new spells each time you level up, as given in the Spells Known column.
+				\item Intelligence is your casting statistic.
+				\item You may \textbf{not} cast Ritual Spells
+				\item You must abide by the restrictions of your \textbf{Schools of Magic} (see below) when learning new spells.
+			\end{itemize}
+
+			\input{Parts/Classes/ClassTables/EldritchKnight.tex}
+		}
+
+		\feature[3]{Schools of Magic}
+		{
+			As an Elditch Knight, your knowledge of magic is more focused than a wizard; you have specialised into two of the eight schools of magic. 
+
+			Choose two from \textit{Abjuration, Conjuration, Divination, Enchantment, Evocation, Illusion, Necromancy} and \textit{Transmutation} (If you are unsure, {abjuration} and {evocation} provide the best defensive and offensive abilities respectively.)
+
+			When you learn a new spell (except for cantrips), they must be from one of your chosen schools of magic. There are exceptions to this:
+
+			\begin{itemize}
+				\item One of your first 3 spells learned may be from any school
+				\item At levels 8, 14 and 20 you may learn a new spell from any school
+			\end{itemize}
+		}
+
+		\feature[3]{Weapon Bond}
+		{
+			You learn a ritual that creates a magical bond between yourself and one weapon. You perform the ritual over the course of 1 hour, which can be done during a short rest. The weapon must be within your reach throughout the ritual, at the conclusion of which you touch the weapon and forge the bond.
+
+			Once you have bonded a weapon to yourself, you gain the following benefits:
+			
+			\begin{itemize}
+				\item you can't be disarmed of that weapon unless you are incapacitated. 
+				\item If it is on the same plane of existence, you can summon that weapon as a bonus action on your turn, causing it to teleport instantly to your hand.
+				\item This weapon may be used as an Arcane Focus for your Eldritch Knight spells.
+				\item When you take the Attack Action using your Bonded weapon, you may replace one attack with a cantrip
+			\end{itemize} 
+
+			You can have up to two bonded weapons, but can summon only one at a time with your bonus action. If you attempt to bond with a third weapon, you must break the bond with one of the other two.
+		}
+
+		\feature[7]{Elditch Augmentation}
+		{
+			You learn the following unique spell; this does not count against the number of spells you know.
+
+			\begin{RpgSpell}{Eldritch Augmentation}[
+				level=1,
+				school=Transmutation,
+				range=self,
+				components ={V,M (a weapon, which glows brightly)},
+				casting-time={1 bonus action},
+				duration = {1 minute}m
+			]
+			
+				\begin{itemize}
+					\item You automatically succeed on Constitution Saving throws
+					\item Your weapon deals an additional 1d4 damage of a type of your choice (chosen when you activate this effect)
+					\item Your movement speed increases by 5ft
+				\end{itemize}
+
+				\textbf{When cast at a higher level} your weapon damage increases by 1d4, and the duration increases by 1 minute, for each additional spell slot
+			\end{RpgSpell}
+		}
+
+		\feature[10]{Elditch Strike}
+		{
+			You learn how to make your weapon strikes undercut a creature's resistance to your spells. When you hit a creature with a weapon attack, that creature has disadvantage on the next saving throw it makes against a spell you cast before the end of your next turn.
+		}
+
+		\feature[15]{Arcane Charge}
+		{
+			You gain the ability to teleport up to 30 feet to an unoccupied space you can see when you use your Action Surge. You can teleport before or after the additional action.
+		}
+
+		\feature[18]{War Magic}
+		{
+			When you take the Attack action on your turn, you may substitute one attack with a spell. You may not do this in the same turn as you substitute an attack for a cantrip.
+
+			You may use this ability a number of times equal to your Intelligence modifier, regaining all expended uses on a Long Rest.
+		}
+
+	}
+
+	\subclass{Psi Warrior}
+	{
+		Awake to the psionic power within, a Psi Warrior is a fighter who augments their physical might with psi-infused weapon strikes, telekinetic lashes, and barriers of mental force. Many githyanki train to become such warriors, as do some of the most disciplined high elves. 
+
+		As a Psi Warrior, you might have honed your psionic abilities through solo discipline, unlocked it under the tutelage of a master, or refined it at an academy dedicated to wielding the mind's power as both weapon and shield.
+
+		\begin{DndSidebar}{Psionic Intelligence vs Wisdom}
+			The default Psi Warrior uses Intelligence as its key ability; however it is fairly clear that some interpretations of the Psi Warrior (i.e. the Jedi!) draw on Wisdom, not intelligence. 
+
+			So long as it is not part of some multiclass construction, there is no particular harm in letting the Psi Warrior replace Intelligence with Wisdom.
+		\end{DndSidebar}
+	}
+	{
+
+		\feature[3]{Psionic Master}
+		{
+			You learn the \textit{Mage Hand} ability, however it does not count as magical for you, and you do not need to perform the components to cast the spell.
+
+			When you attack with a weapon, you can use your Intelligence modifier, instead of Strength or Dexterity modifier, for the attack rolls -- but not for the damage.
+		}
+		\feature[3]{Psionic Power}
+		{
+			You harbor a wellspring of psionic energy within yourself. This energy is represented by your Psionic Energy dice, which are each a d6. You have a number of these dice equal to twice your proficiency bonus, and they fuel various psionic powers you have, which are detailed below.
+
+			Some of your powers expend the Psionic Energy die they use, as specified in a power's description, and you can't use a power if it requires you to use a die when your dice are all expended. You regain all your expended Psionic Energy dice when you finish a long rest. In addition, you regain one Psionic Die when you use \textit{Second Wind} to recover Hit Points.
+
+			When you reach certain levels in this class, the size of your Psionic Energy dice increases: at 5th level (d8), 11th level (d10), and 17th level (d12). The powers below use your Psionic Energy dice.
+
+			\man{Protective Field}{When you or another creature you can see within 30 feet of you takes damage, you can use your reaction to expend one Psionic Energy die, roll the die, and reduce the damage taken by the number rolled plus your Intelligence modifier (minimum reduction of 1), as you create a momentary shield of telekinetic force.}
+
+			\man{Psionic Strike}{You can propel your weapons with psionic force. Once on each of your turns, immediately after you hit a target within 30 feet of you with an attack and deal damage to it with a weapon, you can expend one Psionic Energy die, rolling it and dealing force damage to the target equal to the number rolled plus your Intelligence modifier.}
+
+			\man{Psionic Guidance} When you or another creature you can see within 30ft rolls an attack roll, or a Dexterity check or Saving throw (but before the DM says that it has succeeded or failed) you may expend one Psionic Energy die, rolling it and adding it to the final result, potentially turning failure into success. 
+
+			\man{Telekinetic Movement} You can move an object or a creature with your mind. As an action, you target one loose object that is Large or smaller or one willing creature, other than yourself. If you can see the target and it is within 30 feet of you, you can move it up to 30 feet to an unoccupied space you can see. Either way, you can move the target horizontally, vertically, or both. Once you take this action, you can't do so again until you finish a short or long rest, unless you expend a Psionic Energy die to take it again.
+		}
+
+		\feature[7]{Telekinetic Adept}
+		{
+			You have mastered new ways to use your telekinetic abilities, detailed below.
+
+			\man{Psi-Powered Leap} As a bonus action, you can propel your body with your mind. You gain a flying speed equal to twice your walking speed until the end of the current turn. Once you take this bonus action, you can't do so again until you finish a short or long rest, unless you expend a Psionic Energy die to take it again.
+
+			\man{Telekinetic Thrust} When you deal damage to a target with your Psionic Strike, you can force the target to make a Strength saving throw against a DC equal to 8 + your proficiency bonus + your Intelligence modifier. If the save fails, you can knock the target prone or move it up to 10 feet in any direction horizontally.
+		}
+
+		\feature[10]{Guarded Mind}
+		{
+			The psionic energy flowing through you has bolstered your mind. You have resistance to psychic damage. Moreover, if you start your turn charmed or frightened, you can expend a Psionic Energy die and end every effect on yourself subjecting you to those conditions.
+		}
+
+		\feature[15]{Bulwark of Force}
+		{
+			You can shield yourself and others with telekinetic force. As a bonus action, you can choose creatures, which can include you, that you can see within 30 feet of you, up to a number of creatures equal to your Intelligence modifier (minimum of one creature). Each of the chosen creatures is protected by half cover for 1 minute or until you're incapacitated.
+
+			Once you take this bonus action, you can't do so again until you finish a long rest, unless you expend a Psionic Energy die to take it again.
+		}
+
+		\feature[18]{Telekinetic Master}
+		{
+			Your ability to move creatures and objects with your mind is matched by few. You can cast the telekinesis spell, requiring no components, and your spellcasting ability for the spell is Intelligence. On each of your turns while you concentrate on the spell, including the turn when you cast it, you can make one attack with a weapon as a bonus action.
+
+			Once you cast the spell with this feature, you can't do so again until you finish a long rest, unless you expend a Psionic Energy die to cast it again.
+		}
+		
+
+		
+	}
+
+	\subclass{Rune Knight}
+	{Rune Knights enhance their martial prowess using the supernatural power of runes, an ancient practice that originated with giants. Rune cutters can be found among any family of giants, and you likely learned your methods first or second hand from such a mystical artisan. Whether you found the giant's work carved into a hill or cave, learned of the runes from a sage, or met the giant in person, you studied the giant's craft and learned how to apply magic runes to empower your equipment.}{
+		\feature[3]{Bonus Proficiencies}
+		{
+			You gain proficiency with smith's tools, and you learn to speak, read, and write Giant.
+		}
+
+		\feature[3]{Giant's Might}
+		{
+			You have learned how to imbue yourself with the might of giants. As a bonus action, you magically gain the following benefits, which last for 1 minute:
+			\begin{itemize}
+				\item If you are smaller than Large, you become Large, along with anything you are wearing. If you lack the room to become Large, your size doesn't change.
+				\item You have advantage on Strength checks and Strength saving throws.
+				\item You deal an additional 1d4 damage with unarmed strikes and melee weapons
+			\end{itemize}
+
+			You can use this feature a number of times equal to your proficiency bonus, and you regain all expended uses of it when you finish a long rest.
+		}
+
+		\feature[3]{Rune Carver}
+		{
+			You can use magic runes to enhance your gear. You learn two runes of your choice, from among the runes described below, and each time you gain a level in this class, you can replace one rune you know with a different one from this feature. When you reach certain levels in this class, you learn additional runes, as shown in the Runes Known table.
+
+			\begin{DndTable}{lX}
+				Fighter Level & Number of Runes
+				\\
+				3 & 2
+				\\
+				7 & 3
+				\\
+				10 & 4
+				\\
+				15 & 5
+			\end{DndTable}
+
+			Whenever you finish a long rest, you can touch a number of objects (which you must hold or wear) equal to the number of runes you know, and you inscribe a different rune onto each of the objects. Your rune remains on an object until you finish a long rest, and an object can bear only one of your runes at a time.
+
+			If a rune has a level requirement, you must be at least that level in this class to learn the rune. If a rune requires a saving throw, your Rune Magic save DC equals 8 + your proficiency bonus + your Constitution modifier.
+
+			\begin{DndComment}{}
+
+				\man{Cloud Rune}{This rune emulates the deceptive magic used by some cloud giants. While wearing or carrying an object inscribed with this rune, you have advantage on Dexterity (Sleight of Hand) checks and Charisma (Deception) checks.
+
+				In addition, when you or a creature you can see within 30 feet of you is hit by an attack roll, you can use your reaction to invoke the rune and choose a different creature within 30 feet of you, other than the attacker. The chosen creature becomes the target of the attack, using the same roll. This magic can transfer the attack's effects regardless of the attack's range. Once you invoke this rune, you can't do so again until you finish a short or long rest.}
+
+				\man{Fire Rune}{} This rune's magic channels the masterful craftsmanship of great smiths. While wearing or carrying an object inscribed with this rune, your proficiency bonus is doubled for any ability check you make that uses your proficiency with a tool.
+
+				In addition, when you hit a creature with an attack using a weapon, you can invoke the rune to summon fiery shackles: the target takes an extra 2d6 fire damage, and it must succeed on a Strength saving throw or be restrained for 1 minute. While restrained by the shackles, the target takes 2d6 fire damage at the start of each of its turns. The target can repeat the saving throw at the end of each of its turns, banishing the shackles on a success. Once you invoke this rune, you can't do so again until you finish a short or long rest.
+
+				\man{Frost Rune}{} This rune's magic evokes the might of those who survive in the wintry wilderness, such as frost giants. While wearing or carrying an object inscribed with this rune, you have advantage on Wisdom (Animal Handling) checks and Charisma (Intimidation) checks.
+			
+				In addition, you can invoke the rune as a bonus action to increase your sturdiness. For 10 minutes, you gain a +2 bonus to all ability checks and saving throws that use Strength or Constitution. Once you invoke this rune, you can't do so again until you finish a short or long rest.
+			
+				\man{Stone Rune}{} This rune's magic channels the judiciousness associated with stone giants. While wearing or carrying an object inscribed with this rune, you have advantage on Wisdom (Insight) checks, and you have darkvision out to a range of 120 feet.
+
+				In addition, when a creature you can see ends its turn within 30 feet of you, you can use your reaction to invoke the rune and force the creature to make a Wisdom saving throw. Unless the save succeeds, the creature is charmed by you for 1 minute. While charmed in this way, the creature has a speed of 0 and is incapacitated, descending into a dreamy stupor. The creature repeats the saving throw at the end of each of its turns, ending the effect on a success. Once you invoke this rune, you can't do so again until you finish a short or long rest.
+
+				\man[(7th Level or Higher)]{Hill Rune}{} This rune's magic bestows a resilience reminiscent of a hill giant. While wearing or carrying an object that bears this rune, you have advantage on saving throws against being poisoned, and you have resistance against poison damage.
+
+				In addition, you can invoke the rune as a bonus action, gaining resistance to bludgeoning, piercing, and slashing damage for 1 minute. Once you invoke this rune, you can't do so again until you finish a short or long rest.
+			\end{DndComment}
+			\begin{DndComment}{}
+				\man[(7th Level or Higher)]{Storm Rune}{} Using this rune, you can glimpse the future like a storm giant seer. While wearing or carrying an object inscribed with this rune, you have advantage on Intelligence (Arcana) checks, and you can't be surprised as long as you aren't incapacitated.
+
+				In addition, you can invoke the rune as a bonus action to enter a prophetic state for 1 minute or until you're incapacitated. Until the state ends, when you or another creature you can see within 60 feet of you makes an attack roll, a saving throw, or an ability check, you can use your reaction to cause the roll to have advantage or disadvantage. Once you invoke this rune, you can't do so again until you finish a short or long rest.
+			\end{DndComment}
+		}
+
+		
+
+		\feature[7]{Runic Shield}
+		{
+			You learn to invoke your rune magic to protect your allies. When another creature you can see within 60 feet of you is hit by an attack roll, you can use your reaction to force the attacker to reroll the d20 and use the new roll.
+
+You can use this feature a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
+		}
+
+		\feature[10]{Great Stature}
+		{
+			The magic of your runes permanently alters you. When you gain this feature, roll 3d4. You grow a number of inches in height equal to the roll.
+
+			Moreover, the extra damage you deal with your Giant's Might feature increases to 1d6.
+		}
+
+		\feature[15]{Master of Runes}
+		{
+
+
+You can invoke each rune you know from your Rune Carver feature twice, rather than once, and you regain all expended uses when you finish a short or long rest.
+		}
+
+		\feature[18]{Runic Juggernaut}
+		{
+			You learn how to amplify your rune-powered transformation. As a result, the extra damage you deal with the Giant's Might feature increases to 1d8. Moreover, when you use that feature, your size can increase to Huge, and while you are that size, your reach increases by 5 feet.
+		}
+	}
+
+	\subclass{Samurai}
+	{The Samurai is a fighter who draws on an implacable fighting spirit to overcome enemies. A Samurai's resolve is nearly unbreakable, and the enemies in a Samurai's path have two choices: yield or die fighting.}{
+
+		\feature[3]{Refined Warrior}
+		{
+			You have studied culture, as well as the ways of war; granting you the following benefits:
+			\begin{itemize}
+				\item You learn one additional language of your choice
+				\item You gain proficiency in your choice of History, Insight, Performance or Persuasion
+				\item You gain a bonus to your choice of History, Insight, Performance or Persuasion checks equal to your Wisdom modifier.
+			\end{itemize}
+		}
+
+		\feature[3]{Fighting Spirit}
+		{
+			Your intensity in battle can shield you and help you strike true. As a bonus action on your turn, you can give yourself advantage on weapon attack rolls until the end of the current turn. When you do so, you also gain 5 temporary hit points. The number of temporary hit points increases when you reach certain levels in this class, increasing to 10 at 10th level and 15 at 15th level.
+
+			You can use this feature a number of times equal to your Wisdom Modifer plus your Proficiency Bonus, and you regain all expended uses of it when you finish a long rest.
+		}
+
+		\feature[7]{Elegant Courtier}
+		{
+			Choose another skill to gain a bonus equal to your Wisdom modifier; you must make a different choice than you did for \textit{Refined Warrior}.
+
+			Your self-control also causes you to gain proficiency in Wisdom saving throws. If you already have this proficiency, you instead gain proficiency in Intelligence or Charisma saving throws (your choice).
+		}
+
+		\feature[10]{Tireless Spirit}
+		{
+			Whenever you use \textit{Second Wind} to regain Hit Points, you regain all expended uses of Fighting Spirit.
+		}
+
+		\feature[15]{Rapid Strike}
+		{
+			Starting at 15th level, you learn to trade accuracy for swift strikes. If you take the Attack action on your turn and have advantage on an attack roll against one of the targets, you can forgo the advantage for that roll to make an additional weapon attack against that target, as part of the same action. You can do so no more than once per turn.
+		}
+
+		\feature[18]{Strength Before Death}
+		{
+			Starting at 18th level, your fighting spirit can delay the grasp of death. If you take damage that reduces you to 0 hit points and doesn't kill you outright, you can use your reaction to delay falling unconscious, and you can immediately take an extra turn, interrupting the current turn. While you have 0 hit points during that extra turn, taking damage causes death saving throw failures as normal, and three death saving throw failures can still kill you. When the extra turn ends, you fall unconscious if you still have 0 hit points.
+
+			Once you use this feature, you can't use it again until you finish a long rest.
+		}
+	}
+
+	
+}

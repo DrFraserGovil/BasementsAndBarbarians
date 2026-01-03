@@ -1,0 +1,37 @@
+\part{Character Classes}
+
+
+\input{Parts/Classes/summary.tex}
+
+
+  \NewEnviron{fancypage}[2][0.3ex]
+  {%
+   
+    \begin{RpgFiligree}
+        \BODY
+    \end{RpgFiligree}
+  }
+
+\NewDocumentEnvironment{DndTable}{m}{
+    \begin{RpgTable}{#1}
+        
+        }{
+    \end{RpgTable}}
+\NewDocumentEnvironment{DndSidebar}{m}{
+    \begin{RpgSidebar}{#1}
+        
+        }{
+    \end{RpgSidebar}}
+\NewDocumentEnvironment{DndComment}{m}{
+    \begin{RpgTip}{#1}
+        }{
+    \end{RpgTip}}
+\NewDocumentEnvironment{JndMonster}{m +b}{
+    
+        \begin{RpgSidebar}{ERROR}
+            Unfortunately Jack hasn't written the handler to render the statblock for `#1'. It's probably cool though!
+        \end{RpgSidebar}    
+        }{
+    }
+
+\input{Parts/Classes/list.tex}

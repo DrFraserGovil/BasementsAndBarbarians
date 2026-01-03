@@ -1,0 +1,361 @@
+\chapter{Exploration}
+
+	\RpgDropCap{T}{here are three `pillars' to D\&D:} Combat, Exploration and Socialisation. Combat is well covered by the rules, and Socialisation is (primarily) left as a Role-Playing pillar. Exploration, however, is left somewhat high and dry with regards to useable rules. The Dungeon Master's Guide provides a vast number of tables and rules regarding how much water can be carried by one person, etc. etc. -- but then these rules are immediately invalidated by the Ranger Class or the Outlander background. 
+
+	The aim of this section is to provide some exploration rules which are actually usable, fun and interesting. 
+
+	\section{Hexmaps}
+		
+		When in an exploration phase, the map is split up into simplified, hexagonal regions - `hexes'. The size of the hex depends on the timescale over which your exploration is occurring, but in general they are around 6 miles across - enough that it would take around 2 hours at a normal walking pace to traverse from one hex to another. 
+
+		Each hex has an associated terrain type which (for simplicity) is assumed to cover the majority of the hex - the terrain is either \textit{easy} (roads, open farmland), \textit{normal} (grassland, sparse woodland, small hills), \textit{difficult} (swamps, forests, mountains) or \textit{impassable} (sheer cliffs, open water, magical barriers). Hexes can also have an associated elevation: hills and mountains can provide unobstructed views of the surroundings - and equally can block those views. 
+		
+		\NewDocumentCommand{\tile}{ m m m m }{%
+        \begin{scope}[shift={(#1,#2)}]
+                \coordinate (tile-#1-#2) at (0,0);
+                \foreach \l/\a in {tc/90:0.7,tw/150:0.57,bw/210:0.57,bc/270:0.7,be/330:0.57,te/30:0.57}
+                    \coordinate (#1-#2-\l) at (\a);
+    
+                \draw[#3] (#1-#2-tw) -- (#1-#2-tc) -- (#1-#2-te) -- (#1-#2-be) -- (#1-#2-bc) -- (#1-#2-bw) -- (#1-#2-tw);
+                \pgfmathtruncatemacro\myresult{#4<1?1:0}
+                \ifnum\myresult>0\relax%
+                    % skip putting number on this hex
+                \else%
+                    \node[circle,fill={rgb:orange,1;yellow,2;pink,5},draw={rgb:red,4;green,2;yellow,1}] at (0,0) {#4};
+                \fi
+ 
+        \end{scope}
+    }
+	\NewDocumentCommand{\drawNumRow}{m m m}{
+        \begin{scope}[shift={(#1,0)}]
+            \foreach[count=\x] \t/\n in {#3}
+                \tile{\x}{#2}{\t}{\n};
+        \end{scope}
+    }
+	\NewDocumentCommand{\drawRow}{m m m}{
+        \begin{scope}[shift={(#1,0)}]
+            \foreach[count=\x] \t in {#3}
+                \tile{\x}{#2}{\t}{0};
+        \end{scope}
+    }
+		\newenvironment*{hexmap}{
+			\begin{center}
+		\begin{tikzpicture}[%
+			blank/.style={opacity=0},
+            water/.style={fill=blue!50!white},
+            mountain/.style={fill=gray},
+            grass/.style={fill=green},
+			forest/.style={fill=green!40!black},
+            fields/.style={fill=green!30!white},
+		]
+		}
+		{
+		\end{tikzpicture}
+	\end{center}
+
+		}
+
+		\begin{hexmap}
+			\drawRow{0.0}{1}{fields,fields,fields,forest,grass}
+			\drawRow{0.5}{2}{fields,fields,mountain,forest,grass}
+			\drawRow{0}{3}{fields,fields,mountain,forest,forest}
+		\end{hexmap}
+		This hexmap might represent a series of fields (pale green) in the west, bordering onto a mountain or a steep hill (gray), on the other side of which lies a forest (Dark green) and some open grassland (bright green).  
+
+		Some Hexes have Points of Interest within them: villages, ruins, or monster nests. Some of these you will naturally encounter as you move into the hex, whilst others might remain hidden until you actively search for them. If a hex has multiple points of interest within it, they can be traversed between over the course of around one hour. 
+
+		\subsection{Player Hexmaps}
+
+			Whilst the DM will know what is in each of the Hexes, the entire purpose of this phase of the game is that the players do not!
+
+			Depending on how well the area being explored is known, the DM may provide the players with either a rough map highlighting approximate terrain features and known points of interest - or a completely blank hexmap. Within the Tetrarchy's borders, most of the broad strokes terrain is known - where a mountain is, or where the borders of a forest are might be known, though the specifics have no yet been charted.
+
+			The players then have the role of filling out and detailing the map as they explore. 
+		
+		\subsection{Dynamic Features}
+
+			Some Points of Interest might be mobile within the Hexmap - a travelling caravan, a drifting iceberg, or a monster stalking prey. The DM may move things around on the hexmap either randomly, following some intelligent purpose, or directly in response to the player actions. 
+	\section{Exploration Days}
+
+		It is generally assumed that the players will explore and travel during the day, and rest at night - though there may be cases where this is not true (i.e. a desert) - with two intermediary phases at dawn and dusk. 
+
+		\subsection{Dawn}
+			
+			At dawn, the players can \textbf{plan} the day ahead, \textbf{eat} breakfast and then break camp for the day's adventuring.
+
+			The DM uses this time to determine the \textbf{weather} (see below), and update the position of any mobile elements in the map.
+
+			
+		\subsection{Daytime}
+
+			During the daytime the players can take the following actions:
+			\begin{itemize}
+				\item {\bf Travel} 
+				\item {\bf Explore} 
+				\item {\bf Chart} 
+				\item {\bf Forage} 
+				\item {\bf Rest} 
+			\end{itemize}
+			
+			In addition, they may take other actions as appropriate. During the daytime, the exploration phase may be suspended as players uncover things: they might enter ruins, find beasts, or socialise in a village. 
+
+
+		\subsection{Dusk}
+
+			At dusk, players can set up camp, take the \textbf{eat} action, and prepare for sleep. If they remain lost, the Navigator can make an additional Planning Check - on a success, they realise that they are lost.
+
+		\subsection{Night}
+
+			It is assumed that most characters will spend the night taking the \textbf{Sleep} action, though \textbf{Keeping Watch} can also be important. Parties can continue to travel and take actions at night - however checks which rely on sight are performed at disadvantage, and going without sleep incurs the risk of \textit{Exhaustion}.
+	\section{Party Roles}
+		
+		Whilst exploring, there are various roles that need filling, each member of the party may choose to occupy one of the following roles. Some roles are only available when travelling at a certain pace - it is not possible to perform some actions whilst moving at a faster pace. 
+
+		Players can change their roles freely. 
+		\newcommand\role[3]
+		{
+			\subsection*{#1}
+			\textit{Available at: #2}
+
+			#3
+		}
+		\role{Navigator}{All paces}
+		{	
+			The Navigator is the key role in an adventuring exercise - there must \textbf{always} be at least one navigator in the party. At the start of each day, or when there is a significant change of direction or circumstance, the Navigator performs \textbf{Planning Checks} to determine if the party gets lost or not. 
+		}
+		\role{Lookout}{All paces}
+		{
+			The lookouts ensure that nothing is sneaking up on the party. The Passive perception of the party is the highest value out of the lookouts, with a bonus point for each additional lookout. 
+		}
+		\role{Packmule}{All paces}
+		{
+			The packmules have the unglamorous job of hauling the supplies the others need. Each packmule increases the Supply Capacity of the party by an amount equal to half their combined Strength Bonus. Packmules can put down their supplies and take on other roles whilst the party is at rest - but if the party sets off without the packmules in their role, the supplies are lost.
+
+			Any pack animals you bring along always occupy this role. 
+		}
+		\role{Forager/Hunter}{Normal \& Slow pace}
+		{
+			Carrying all your food and water on your person is impractical on all but the shortest journeys. The Foragers and Hunters are able to supplement those supplies whilst on the move. During a movement action, the hunters can perform a \textbf{Forage} action with disadvantage.
+		}
+		\role{Scout}{Slow pace}
+		{
+			The scouts leave the party behind, and delve into the wilderness to see what lies off the path, and ahead of the group. During a movement action, the scouts can perform a \textbf{Explore} action with disadvantage.
+		}
+
+		\role{Surveyor}{Slow pace}
+		{
+			Whilst the navigator is in charge of preventing the party from being lost, the Surveyor is in charge of charting the surrounding areas, measuring distances to landmarks, and building up a map which can be used to navigate the area in the future. During a movement action, the Surveyors can take the \textbf{Chart} action with disadvantage.
+		}
+
+	
+			\newcommand\plan[3]{\\\textbf{\textit{#1}} & \parbox[t]{5cm}{\small \raggedright #2} & #3}
+	\section{Exploration Actions}
+		\subsection{Eat \& Drink}
+			All creatures - including any pack animals - in the party must consume one ration of water and one ration of food each day, or else gain a level of exhaustion. It is assumed that the entire party eats and drinks simultaneously: when these actions are taken, deduct one group ration from the supplies. 
+		\subsection{Chart}
+			The Chart action allows one to attempt to survey and map a region. This action can be attempted whilst the party is at rest - or by a Surveyor (at disadvantage) whilst the party is moving at a Slow pace. 
+
+			A region which has been successfully Charted is easy to navigate again in the future (See the \textit{Planning} action), determines if the party is lost (and if so, learn where you are) - and in addition, can earn a bounty with the Expeditionary Collective, which offers 10gp for each charted region. 
+
+			A Chart action uses an Intelligence (Cartography Tools) check, with the DC determined by the complexity of the terrain in the region:
+			\begin{RpgTable}{lXl}
+				\bf Complexity	&	\bf Example	& \bf DC
+				\plan{Simple}{Flat, open plains \& grassland}{10}
+				\plan{Normal}{Small hills, rivers, woods}{13}
+				\plan{Complex}{Canyons, mountains, dense forest}{18}
+			\end{RpgTable}
+			Performing a chart action takes two hours. However, you may choose to take an entire day to perform the action, in which case the check automatically succeeds. 
+		\subsection{Explore}
+			The Explore action allows one to determine the contents of a region beyond those you might encounter as you traverse the landscape - uncovering hidden ruins, lairs and other such secrets, as well as creatures or ambushes which might lie ahead. The Explore action can be taken whilst the party is at rest, or by Scouts (at disadvantage) whilst the party is moving at a slow pace. 
+
+			The explore action takes 2 hours, with the DC set by the DM based on the contents of the region. The players may also dedicate an entire day to searching the region, in which case the action automatically succeeds. 
+		\subsection{Forage}
+			The forage action allows the party to acquire new food and water to replenish their supplies. The action can be taken whilst the party is at rest, or by Hunters (at disadvantage) if the party is moving at a slow or a normal pace. 
+
+			Each hunter performs a Wisdom (Survival) check, with the DC determined by the abundance of (safe) resources the region:
+			\begin{RpgTable}{lXl}
+				\bf Resources	&	\bf Example	& \bf DC
+				\plan{Abundant}{Farmland, oases, tamed forests}{10}
+				\plan{Limited}{Wild forests, jungles, open plains}{15}
+				\plan{Scarce}{Mountains, deserts, badlands}{20}
+			\end{RpgTable}
+			On a success, the party gains one unit of food or water, at the DMs choice. The Foraging action takes two hours to complete, alternatively, the party might dedicate an entire day to foraging, in which case they gain 3 units of food or water per forager (in Limited or Scarce regions), or completely fill their stocks (in Abundant regions). 
+			
+			The party might also encounter things on their journey which can be easily converted into resources: at a river or a stream it is trivial to stock up on water, for example.
+		
+		\subsection{Keep Watch}
+			Keeping Watch overnight allows one to ensure that the camp is not snuck up on by unsavoury individuals. If an individual is taking the Watch action, ambushes become much less likely. Taking a few hours to Keep Watch does not prevent you from getting sleep the rest of the night - but the watch must be shared across the party in order for everyone to get sleep. 
+		
+		\subsection{Planning}
+
+			A planning action is called for whenever the party sets off for the day, changes direction, changes Navigator, or a material change in circumstance occurs - such as an onset of a violent storm.
+			
+			The planning action is a Wisdom (Survival) or Intelligence (Cartography Tools) check - depending on the circumstance. The DC is determined by the travel plan:
+			\begin{center}
+				
+				\begin{RpgTable}{lXl}
+					\bf Plan	&	\bf Example	& \bf DC
+					\plan{Trivial}{Follow well defined navigable feature such as a river, wall or road, head towards clearly visible but distant landmark such as a mountain}{-}
+					\plan{Easy}{Head towards distant landmark partially obscured by trees or clouds, head in a cardinal direction on easy terrain, travel through a region which has been \textit{Charted}}{8}
+					\plan{Moderate}{Follow poorly defined terrain feature, such as the edge of a forest, or head in a cardinal direction on normal terrain.}{13}
+					\plan{Difficult}{Follow vague directions and poor landmarks, or head in a cardinal direction on difficult terrain}{15}
+					\plan{Impossible}{Navigate without landmarks or a clear direction}{20}
+				\end{RpgTable}
+			\end{center}
+			Poor weather or other circumstances can make navigation harder: increasing the difficulty of navigation by one level (or two in extreme scenarios such as blizzards): a trivial action becomes Esy in heavy rain, whilst a Moderate action becomes Difficult.
+			
+			If the action succeeds, the players are able to follow their plan. If the planning fails, however, they become \textbf{lost}. When this happens, the players veer off course by one hex clockwise or counterclockwise every time they take a movement action. The players do not realise that they are lost, until:
+			\begin{itemize}
+				\item They encounter a point of interest or feature they recognise (or lose one they expected to find)
+				\item They succeed on a new Planning action (which requires a new plan)
+				\item They succeed on a Surveying Action
+			\end{itemize}
+		\subsection{Rest}
+			An hour's rest allows the party to recover their stamina. The rest action counts as a short rest, allows you to Eat, and resets the accumulating DC associated with travelling at a Breakneck pace. 
+		\subsection{Sleep}
+			Unless the players manage to find a village or other \textit{Sanctuary}, they are not able to benefit from a Long Rest whilst out in the wilds. They must still sleep, however. Creatures which do not take the Sleep action (for at least 6 hours) once every 24 hours gain a level of Exhaustion. 
+
+		
+		\subsection{Travel}
+			The players can attempt to move from one hex to another. The time required depends on the pace which is chosen, and the difficulty of the terrain. The choice of pace determines which roles are available for the party. 
+
+			\begin{center}
+				\begin{RpgTable}{l l l l}
+					\bf Terrain	&	\bf Breakneck	&	\bf Normal	&	\bf Slow
+					\\
+					Easy	&	1 hour	&	2 hours	&	3 hours
+					\\
+					Normal & 2 hours	&	3 hours	& 4 hours
+					\\
+					Difficult & 3 hours	& 4 hours	& 5 hours
+				\end{RpgTable}
+			\end{center}
+			At a slow pace, the movement is stealthy and quiet, not alerting creatures ahead of the approach. At a breakneck pace, the party makes a lot of noise, and each member must succeed on a DC 10 Constitution Saving throw or gain a level of exhaustion. The DC increases by 2 for each additional Travel action taken at a breakneck pace, resetting when the party takes the Rest or Sleep action. 
+
+	\section{Resources}
+		
+		The key resources to track whilst exploring are your \textit{Food} and \textit{Water}. For simplicity, this is tracked globally per party. 
+
+		The party can carry 6 units of food - one unit is enough to feed the entire party for a day - and 4 units of water. Assigning some party members as \textit{Pack Mules} can increase this number by an amount equal to half their combined strength bonus - the bonuses can be distributed to either food or water. 
+
+		When the party eats or drinks, the deduct one unit from the appropriate tally. Conversely, taking the \textbf{Forage} action can refill the supplies by one unit per success. 
+
+		If the party acquires anything particularly heavy - a chest of gold, or a valuable statue - the DM may rule that it displaces a slot (or several) used for food or water, in which case the party must decide which they value more. 
+
+		Some things can change how quickly you need to consume resources:
+		\begin{itemize}
+			\item Consuming an additional food ration can remove one level of exhaustion from the group
+			\item If more than half of the group are exposed to extreme heat, the group consumes more water rations per day, rather than one
+			\item Similarly, extreme cold exposure to more than half the group forces you to consume two food rations per day
+		\end{itemize}
+		
+	
+	\section{DM Tools}
+		\subsection{Weather}
+			Weather can provide additional challenges - or benefits - to an exploration. There are three components to weather: the \textbf{temperature}, the \textbf{wind} and the \textbf{precipitation}.
+			
+			\subsubsection{Temperature}
+				Ranging from freezing cold, to boiling hot, the temperature alters the rate at which you consume resources. At the start of each day, the DM rolls a d6. On a 1, the temperature decreases by one category, on a 6, the temperature increases by one - otherwise it stays the same as the previous day. The DM might rule that in certain climates the scale is truncated: in the far northern reaches it might never get hotter than `chilly', and deserts might never get colder than `Hot'.
+
+				Temperature affects you differently depending on how well prepared you are: scaling a mountain in thick coats and gloves is less impactful than doing so naked. Depending on the efforts taken by the party to acclimatise themselves to the environment (suitable clothes, magical assistance etc.), the DM can declare them `prepared' - else they are considered `unprepared'. Creatures which have resistance or immunity to fire or cold damage are always considered `prepared' against hot and cold temperatures respectively. 
+				\newcommand\tprt[3]{\\#1 & \footnotesize #2 & \parbox[t]{3.3cm}{\raggedright \footnotesize #3} }
+				\begin{RpgTable}{lXX}
+					\bf Temp.	&	\bf Consequences (unprepared)	& \bf Consequences (prepared)
+					% \\
+					% Frigid	& DC10 CON save each hour, or gain exhaustion. &	
+					\tprt{Frigid}{DC10 CON save each hour, or gain exhaustion.}{Food consumption tripled.}
+					\tprt{Cold}{Moving slowly causes food consumption to triple}{Food consumption doubled.}
+					\tprt{Chilly}{DC 10 group CON save at end of day, on group failure, food consumption doubled that day}{}
+					\tprt{Mild}{}{} 
+					\tprt{Warm}{Moving at breakneck pace, or if more than half the group wearing medium or heavy armour doubles water consumption that day}{}
+					\tprt{Hot}{Moving any faster than a slow pace, or wearing any armour, or thick clothing triples water consumption}{Water consumption doubled that day} 
+					\tprt{Scorching}{DC 10 CON save after every hour without drinking water, or gain exhaustion}{Water consumption tripled}
+				\end{RpgTable}
+				\newcommand\verdantForestEncounter
+				{
+					\encounter[title = Verdant Forest Encounter,
+						one={A friendly unicorn (MM 293)},
+						two={A majestic Giant Owl silently observes from the treetops},
+						three={A monument to a forgotten god, surrounded by whispers and magic.},
+						four={A nymph guards a sacred pool -- all who bathe in peace gain a Long Rest},
+						five={1d4 centaurs (MM 38)},
+						six={A black bear (MM 318). Roll again on this table, if the result is a creature, the bear is in conflict with that creature.},
+						seven={A treant stands guard over the forest},
+						eight={An owlbear (MM249)},
+						nine={The body of 1d4 humanoids, containing a random magic item (DMG 144),1d4 vine blights, and 2d4 needle blights (MM 31) wait in ambush},
+						ten={1d4 scouts (MM 349)},
+						eleven={A hermit's cabin -- grumpy but offers assistance},
+						twelve={A group of 1d4 bandits pretending to be lost, ambush the group},
+						thirteen={A displacer beast},
+						fourteen={A dense patch of razorvine},
+						fifteen={Mischievous pixies play pranks on the group},
+						sixteen={A Giant Boar defends its territory},
+						seventeen={A nest of Giant Centipedes are unearthed},
+						eighteen={A shambling mound stalking a brown bear},
+						nineteen={A wight and 1d4 zombies guarding a collapsed prison. Inside is a Beholder Zombie and 1000gp},
+						twenty={A young green dragon circling overhead},
+						]
+				}
+			\subsubsection{Wind}
+				An exceptionally high wind can cause problems for adventurers - particularly those who are airborne. At the start of each day, the DM rolls a d6. On a 1, the windspeed decreases by one category, on a 6, it increases by one - otherwise it stays the same as the previous day.
+				\newcommand\wind[2]{\\#1 & #2 }
+				\begin{RpgTable}{lX}
+					\bf Windspeed	&	\bf Consequences 
+					\wind{Still}{Sounds carry particularly far}
+					\wind{Light Breeze}{}
+					\wind{Heavy Winds}{Disperses fog \& extinguishes open flames. Ranged weapon attacks \& Perception checks which rely on hearing at disadvantage. In snowy or desert conditions, whips up surface to cause light obscuration everywhere.}
+					\wind{Gale}{As with Heavy Winds, and flying creatures must land at the end of their turn, or take 1d6 bludgeoning damage. In snowy or desert conditions, creatures are blinded.}
+				\end{RpgTable}				
+			\subsubsection{Precipitation}
+				The form of precipitation depends on the temperature: in chilly conditions or warmer it falls as rain, or hangs in the air as fog. In cold conditions, it falls as snow or hail. In extremely hot conditions, the DM might not use this table at all, as rain is an anomaly. t the start of each day, the DM rolls a d6. On a 1, the precipitation decreases by one category, on a 6, it increases by one - otherwise it stays the same as the previous day.
+
+				\newcommand\rain[2]{\\#1 & #2 }
+				\begin{RpgTable}{lX}
+					\bf Precipitation	&	\bf Consequences
+					\rain{Clear}{}
+					\rain{Cloudy (or Foggy)}{Reduces line of sight, Increases navigation difficulty}
+					\rain{Light}{As with Cloudy, and Small fires extinguished}
+					\rain{Heavy}{As with Light, and Perception checks relying on hearing at disadvantage}
+					\rain{Deluge}{As with Heavy, open fires extinguished}
+				\end{RpgTable}
+
+
+				
+
+		\subsection{Random Encounters}
+
+			
+			In an extremely dense hexmap, there is no need for random encounters, as every hex contains something of interest to interact with. However, the DM can also leave the populations of a hex up to chance, and use random encounter tables to populate the map. 
+
+			There are many different random encounter tables (the DMG has one on page 87, XGtE has several on pages 92-112 for different terrain types), and you might choose to create your own, tailored to a specific adventure. Random Encounter tables typically have 19 entries, and are generated by rolling d12 + d8 - which produces a flattened symmetrical distribution, with 9, 10, 11, 12 and 13 being equally likely. 
+			
+			Random encounter tables are typically arranged such that `good' results are biased towards lower numbers, and `bad' or over-levelled results occur on higher numbers. In this way, if the party has a guide, an exceptional map, or other aid which would tip results in their favour, the DM can roll only the d12, and therefore make the encounters more likely to be beneficial to the party. Some tables therefore can include a result for `1' - which is a positive result which can only occur when the dice is reduced to 1d12.
+			
+			An example random encounter table (adapted fom the DMG87 one) is demonstrated below, for the case of a verdant, life-filled forest.
+			
+			In addition to determining what is encountered in each square, it is also important to determine the \textit{attitude} of the creatures: not every encounter should devolve into combat, and the world will feel more realistic and lived in if the creatures encountered are doing something other than simply waiting to attack the party.
+			
+			\newcommand\mot[2]
+			{
+				\\{\scriptsize #1} & {\scriptsize \raggedright #2}
+			}
+			\begin{minipage}{0.23\textwidth}
+			\begin{RpgTable}{l X}
+				\bf 1d8	&	\bf Motivation
+				\mot{1-4}{Hunting, grazing or gathering}
+				\mot{5-6}{Passing through or travelling}
+				\mot{7}{Lost or Searching for something}
+				\mot{8}{Defending young, territory or region}
+			\end{RpgTable}
+			\end{minipage}~~\begin{minipage}{0.23\textwidth}
+				\begin{RpgTable}{l X}
+					\bf 1d8	&	\bf Attitude
+					\mot{1}{Friendly}
+					\mot{2}{Wounded or Scared}
+					\mot{3-5}{Neutral}
+					\mot{6}{Wary}
+					\mot{7}{Lying in ambush}
+					\mot{8}{Hostile}
+				\end{RpgTable}
+			\end{minipage}
+			Sometimes rolling will not be necessary - the random encounter provides sufficient context to infer the motivation and attitude of the creatures within it (the unicorn on the Verdant Forest table, for example, will always be friendly, and the Blights lying in ambush will always by hostile!) Equally, the DM can truncate the rolls from either end: if the players are moving at Breakneck pace, then it might make encountering Friendly or Scared creatures less likely: they made so much noise that such creatures would flee: 

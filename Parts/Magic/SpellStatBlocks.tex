@@ -1,0 +1,650 @@
+\def\SummonBeastBlock{
+% \begin{JndMonster}{Bestial Spirit}
+% 		% \def\monster{Advespa}
+% 		\DndMonsterType{Small Beast}
+	
+% 		\DndMonsterBasics[
+% 			armor-class = {11 + Spell Level (Natural Armour)},
+% 			hit-points  = {10 (Air) or 20 (Land \& Water) + 5 $\times$ Spell Level},
+% 			speed       = {30ft, 30ft climb (Land), 30ft swim (Water), 60ft fly (Air)},
+% 			]
+	
+% 		\DndMonsterAbilityScores[
+% 			str = 18,
+% 			dex = 11,
+% 			con = 16,
+% 			int = 4,
+% 			wis = 14,
+% 			cha = 5,
+% 			]
+	
+% 		\DndMonsterDetails[
+% 			senses = {Darkvision 60ft, passive perception 12},
+% 			languages = {Understands your languages},
+% 			% damage-immunities = {Poison, psychic},
+% 			% condition-immunities = {Charmed, exhaustion, poisoned},
+% 			]
+		
+% 		%   Traits
+% 		% \DndMonsterAction{Lifedrain} At the end of any turn where a \textit{Bite} attack dealt damage, the \monster{} regains \DndDice{1d12} hitpoints.
+% 		\DndMonsterAction{Flyby (Air)} The beast does not provoke Opportunity Attacks
+		
+% 		\DndMonsterAction{Pack Tactics (Air \& Water)} The beast has advantage on attacks if at least one (non-incapacitated) ally is within 5ft of their target.
+		
+% 		\DndMonsterAction{Water Breathing (Water)} The beast can only breathe underwater.
+		
+% 		\DndMonsterSection{Actions}
+		
+% 			\DndMonsterAction{Multiattack} The beast makes a number of attacks equal to half this spell's level (rounded down).
+% 		\DndMonsterAttack[
+% 			name={Maul},
+% 			distance=melee, % valid options are in the set {both,melee,ranged},
+% 			type=weapon, %valid options are in the set {weapon,spell}
+% 			mod=your spell attack modifier,
+% 			reach=5,
+% 			% range=20/40,
+% 			%targets=one target,
+% 			dmg=\DndDice{1d8} + 4 + Spell Level,
+% 			dmg-type=piercing,
+% 			% plus-dmg=\DndDice{1d4},
+% 			% plus-dmg-type=Poison,
+% 			%or-dmg=,
+% 			%or-dmg-when=,
+% 			% extra= {the target must succeed on a DC 12 Constitution Saving throw or be poisoned for 1 minute. While poisoned in this way, the creature cannot talk, make sounds (as if \textit{silenced}) or regain hit points. The target may repeat the saving throw at the start of each of their turns, ending the effect on a success.},
+% 		]
+	
+
+		
+% 	\end{JndMonster}
+}
+
+\def\SummonCelestialBlock{
+	% \begin{JndMonster}{Celestial Spirit}
+	% 	% \def\monster{Advespa}
+	% 	\DndMonsterType{Large Celestial}
+	
+	% 	\DndMonsterBasics[
+	% 		armor-class = {11 + Spell Level (Natural Armour) + 2 (Defender)},
+	% 		hit-points  = {10 $\times$ Spell Levell-10},
+	% 		speed       = {30ft, 40ft fly},
+	% 		]
+	
+	% 	\DndMonsterAbilityScores[
+	% 		str = 16,
+	% 		dex = 14,
+	% 		con = 16,
+	% 		int = 10,
+	% 		wis = 14,
+	% 		cha = 16,
+	% 		]
+	
+	% 	\DndMonsterDetails[
+	% 		senses = {Darkvision 60ft, passive perception 12},
+	% 		languages = {Celestial, Understands your languages},
+	% 		damage-resistances={radiant},
+	% 		% damage÷-immunities = {Poison, psychic},
+	% 		condition-immunities = {Charmed, frightened},
+	% 		]
+		
+	% 	%   Traits
+	% 	% \DndMonsterAction{Lifedrain} At the end of any turn where a \textit{Bite} attack dealt damage, the \monster{} regains \DndDice{1d12} hitpoints.
+	
+	% 	\DndMonsterSection{Actions}
+		
+	% 		\DndMonsterAction{Multiattack} The celestial makes a number of attacks equal to half this spell's level (rounded down).
+	% 	\DndMonsterAttack[
+	% 		name={Radiant Bow (Avenger)},
+	% 		distance=ranged, % valid options are in the set {both,melee,ranged},
+	% 		type=weapon, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		% reach=5,
+	% 		range=150/600,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{2d6} + 2 + Spell Level,
+	% 		dmg-type=radiant,
+	% 		% plus-dmg=\DndDice{1d4},
+	% 		% plus-dmg-type=Poison,
+	% 		%or-dmg=,
+	% 		%or-dmg-when=,
+	% 		% extra= {the target must succeed on a DC 12 Constitution Saving throw or be poisoned for 1 minute. While poisoned in this way, the creature cannot talk, make sounds (as if \textit{silenced}) or regain hit points. The target may repeat the saving throw at the start of each of their turns, ending the effect on a success.},
+	% 	]
+	
+	% 	\DndMonsterAttack[
+	% 		name={Radiant Mace (Defender)},
+	% 		distance=melee, % valid options are in the set {both,melee,ranged},
+	% 		type=weapon, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		reach=5,
+	% 		% range=150/600,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{1d10} + 3 + Spell Level,
+	% 		dmg-type=radiant,
+	% 		extra={The celestial chooses one creature it can see within 10ft; that creature gains 1d10 temporary hit points.}
+	% 	]
+
+	% 	\DndMonsterAction{Healing Touch (Single Use)} The celestial touches another creature. They regain hit points equal to 2d8 + the spell's level.
+		
+	% \end{JndMonster}
+}
+
+\def\SummonFeyBlock{
+	% \begin{JndMonster}{Fey Spirit}
+	% 	% \def\monster{Advespa}
+	% 	\DndMonsterType{Small Fey}
+	
+	% 	\DndMonsterBasics[
+	% 		armor-class = {12 + Spell Level (Natural Armour)},
+	% 		hit-points  = {10$\times$ Spell Level},
+	% 		speed       = {40ft},
+	% 		]
+	
+	% 	\DndMonsterAbilityScores[
+	% 		str = 13,
+	% 		dex = 16,
+	% 		con = 14,
+	% 		int = 14,
+	% 		wis = 11,
+	% 		cha = 16,
+	% 		]
+	
+	% 	\DndMonsterDetails[
+	% 		senses = {Darkvision 60ft, passive perception 10},
+	% 		languages = {Sylvan, Understands your languages},
+	% 		% damage-resistances={radiant},
+	% 		% damage÷-immunities = {Poison, psychic},
+	% 		condition-immunities = {Charmed},
+	% 		]
+		
+	% 	%   Traits
+	% 	% \DndMonsterAction{Lifedrain} At the end of any turn where a \textit{Bite} attack dealt damage, the \monster{} regains \DndDice{1d12} hitpoints.
+	
+	% 	\DndMonsterSection{Actions}
+		
+	% 		\DndMonsterAction{Multiattack} The fey makes a number of attacks equal to half this spell's level (rounded down).
+	% 	\DndMonsterAttack[
+	% 		name={Shortsword},
+	% 		distance=melee, % valid options are in the set {both,melee,ranged},
+	% 		type=weapon, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		reach=5,
+	% 		% range=150/600,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{1d6} + 3 + Spell Level,
+	% 		dmg-type=piercing,
+	% 		plus-dmg=\DndDice{1d6},
+	% 		plus-dmg-type=Force,
+	% 		%or-dmg=,
+	% 		%or-dmg-when=,
+	% 		% extra= {the target must succeed on a DC 12 Constitution Saving throw or be poisoned for 1 minute. While poisoned in this way, the creature cannot talk, make sounds (as if \textit{silenced}) or regain hit points. The target may repeat the saving throw at the start of each of their turns, ending the effect on a success.},
+	% 	]
+	
+	% 	\DndMonsterSection{Bonus Actions}
+
+	% 	\DndMonsterAction{Fey Step} THe fey teleports up to 30ft to an unoccupied space it can see; then one of the following effects occurs, based on the Fey's chosen mood:
+
+	% 	\textbf{Fuming} The fey has advantage on the next attack roll it makes before the end of this turn. 
+
+	% 	\textbf{Mirthful} The fey can force one creature it can see within 10ft to make a Wisdom Saving throw against your spell DC. On a failure, the target is charmed by you (and the fey) for one minute or until they take any damage. 
+
+	% 	\textbf{Tricksy} The fey can fill a 5ft cube within 5ft of it with magical darkness which lasts until the end of its next turn. 
+	% \end{JndMonster}
+}
+
+\def\SummonShadowBlock{
+	% \begin{JndMonster}{Shadow Spirit}
+	% 	% \def\monster{Advespa}
+	% 	\DndMonsterType{Medium Monstrosity}
+	
+	% 	\DndMonsterBasics[
+	% 		armor-class = {11 + Spell Level (Natural Armour)},
+	% 		hit-points  = {15 $\times$ Spell Level - 10},
+	% 		speed       = {40ft},
+	% 		]
+	
+	% 	\DndMonsterAbilityScores[
+	% 		str = 13,
+	% 		dex = 16,
+	% 		con = 15,
+	% 		int = 4,
+	% 		wis = 10,
+	% 		cha = 16,
+	% 		]
+	
+	% 	\DndMonsterDetails[
+	% 		senses = {Darkvision 120ft, passive perception 10},
+	% 		languages = {Understands your languages},
+	% 		damage-resistances={necrotic},
+	% 		% damage÷-immunities = {Poison, psychic},
+	% 		condition-immunities = {Frightened},
+	% 		]
+		
+	% 	%   Traits
+	% 	\DndMonsterAction{Terror Frenzy (Fury)} The spirit has advantage on attack rolls against Frightened creatures. 
+
+	% 	\DndMonsterAction{Weight of Sorrow (Despair)} Any creature (other than you) that starts its turn within 5ft of the spirit has its speed reduced by 20ft until the start of their next turn.
+	
+	% 	\DndMonsterSection{Actions}
+		
+	% 		\DndMonsterAction{Multiattack} The shadow makes a number of attacks equal to half this spell's level (rounded down).
+	% 	\DndMonsterAttack[
+	% 		name={Chilling Rend},
+	% 		distance=melee, % valid options are in the set {both,melee,ranged},
+	% 		type=weapon, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		reach=5,
+	% 		% range=150/600,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{1d12} + 3 + Spell Level,
+	% 		dmg-type=cold,
+	% 		% plus-dmg=\DndDice{1d6},
+	% 		% plus-dmg-type=Force,
+	% 		%or-dmg=,
+	% 		%or-dmg-when=,
+	% 		% extra= {the target must succeed on a DC 12 Constitution Saving throw or be poisoned for 1 minute. While poisoned in this way, the creature cannot talk, make sounds (as if \textit{silenced}) or regain hit points. The target may repeat the saving throw at the start of each of their turns, ending the effect on a success.},
+	% 	]
+
+	% 	\DndMonsterAction{Dreadful Scream (Single use)} The spirit screams. Each creature within 30ft of it must succeed on a Wisdom Saving throw against your spell save DC or be frightened of the spirit for one minute. Creatures may repeat the save at the end of each of their turns, ending the effect on a success. 
+
+	% \DndMonsterSection{Bonus Actions}
+
+	% 	\DndMonsterAction{Shadow Stealth (Fear)} While in dim light or darkness, the spirit takes the Hide action.
+	
+
+	% \end{JndMonster}
+}
+
+\def\SummonUndeadBlock{
+	% \begin{JndMonster}{Undead Spirit}
+	% 	% \def\monster{Advespa}
+	% 	\DndMonsterType{Medium Undead}
+	
+	% 	\DndMonsterBasics[
+	% 		armor-class = {11 + Spell Level (Natural Armour)},
+	% 		hit-points  = {10 $\times$ Spell Level - 10 (Skeletal)},
+	% 		speed       = {30ft, fly (hover) 40ft (Ghostly)},
+	% 		]
+	
+	% 	\DndMonsterAbilityScores[
+	% 		str = 12,
+	% 		dex = 16,
+	% 		con = 15,
+	% 		int = 4,
+	% 		wis = 10,
+	% 		cha = 9,
+	% 		]
+	
+	% 	\DndMonsterDetails[
+	% 		senses = {Darkvision 60ft, passive perception 10},
+	% 		languages = {Understands your languages},
+	% 		% damage-resistances={necrotic},
+	% 		damage-immunities = {Poison, necrotic},
+	% 		condition-immunities = {Frightened, Exhaustion, paralyzed, poisoned},
+	% 		]
+		
+	% 	%   Traits
+	% 	\DndMonsterAction{Festering Aura (Putrid)} Any creature, other than you, that starts its turn within 5ft of the spirit must succeed on a Constitution saving throw against your spell save DC or be poisoned until the start of its next turn. 
+
+	% 	\DndMonsterAction{Incorporeal Passage (Ghostly)} The spirit can move through other creatures and objects as if they were difficult terrain. If it ends its turn inside an object it is shunted to the nearest unoccupied space and takes 1d10 force damage for every 5ft travelled.
+
+	% 	\DndMonsterSection{Actions}
+		
+	% 		\DndMonsterAction{Multiattack} The undead makes a number of attacks equal to half this spell's level (rounded down).
+
+	% 	\DndMonsterAttack[
+	% 		name={Deathly Touch (Ghostly)},
+	% 		distance=melee, % valid options are in the set {both,melee,ranged},
+	% 		type=weapon, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		reach=5,
+	% 		% range=150/600,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{1d8} + 3 + Spell Level,
+	% 		dmg-type=necrotic,
+	% 		% plus-dmg=\DndDice{1d6},
+	% 		% plus-dmg-type=Force,
+	% 		%or-dmg=,
+	% 		%or-dmg-when=,
+	% 		extra= {the target must succeed on a wisdom saving throw against your spell DC or be frightened of the undead until the end of the target's next turn.},
+	% 	]
+
+	% 	\DndMonsterAttack[
+	% 		name={Grave Bolt (Skeletal)},
+	% 		distance=ranged, % valid options are in the set {both,melee,ranged},
+	% 		type=weapon, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		% reach=5,
+	% 		range=150,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{2d4} + 3 + Spell Level,
+	% 		dmg-type=necrotic,
+	% 		% plus-dmg=\DndDice{1d6},
+	% 		% plus-dmg-type=Force,
+	% 		%or-dmg=,
+	% 		%or-dmg-when=,
+	% 		% extra= {the target must succeed on a wisdom saving throw against your spell DC or be frightened of the undead until the end of the target's next turn.},
+	% 	]
+
+	% 	\DndMonsterAttack[
+	% 		name={Rotting Claw (Putrid)},
+	% 		distance=melee, % valid options are in the set {both,melee,ranged},
+	% 		type=weapon, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		reach=5,
+	% 		% range=150/600,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{1d6} + 3 + Spell Level,
+	% 		dmg-type=necrotic,
+	% 		% plus-dmg=\DndDice{1d6},
+	% 		% plus-dmg-type=Force,
+	% 		%or-dmg=,
+	% 		%or-dmg-when=,
+	% 		extra= {if the target is poisoned it must succeed on a Constitution saving throw against your spell save DC or be paralyzed until the end of its next turn.},
+	% 	]
+
+	% \end{JndMonster}
+}
+
+\def\SummonAberrationBlock{
+	% \begin{JndMonster}{Aberrant Spirit}
+	% 	% \def\monster{Advespa}
+	% 	\DndMonsterType{Medium Aberration}
+	
+	% 	\DndMonsterBasics[
+	% 		armor-class = {11 + Spell Level (Natural Armour)},
+	% 		hit-points  = {10 $\times$ Spell Level },
+	% 		speed       = {30ft, fly (hover) 30ft (Beholderkin)},
+	% 		]
+	
+	% 	\DndMonsterAbilityScores[
+	% 		str = 16,
+	% 		dex = 10,
+	% 		con = 15,
+	% 		int = 16,
+	% 		wis = 10,
+	% 		cha = 6,
+	% 		]
+	
+	% 	\DndMonsterDetails[
+	% 		senses = {Darkvision 60ft, passive perception 10},
+	% 		languages = {Deep speech, Understands your languages},
+	% 		% damage-resistances={necrotic},
+	% 		damage-immunities = {Psychic},
+	% 		% condition-immunities = {Frightened, Exhaustion, paralyzed, poisoned},
+	% 		]
+		
+	% 	%   Traits
+	% 	\DndMonsterAction{Regeneration (Slaad)} If the spirit ends its turn with at least 1 hit point, it regains 5.
+
+	% 	\DndMonsterAction{Whispering Aura (Srar Spawn)} At the start of each of the aberration's turns in which it is not incapacitated, each creature within 5ft must succeed on a Wisdom Saving throw against your spell save DC or take 2d6 psychic damage.
+
+	% 	\DndMonsterSection{Actions}
+		
+	% 		\DndMonsterAction{Multiattack} The aberration makes a number of attacks equal to half this spell's level (rounded down).
+
+	% 	\DndMonsterAttack[
+	% 		name={Claws (Slaad)},
+	% 		distance=melee, % valid options are in the set {both,melee,ranged},
+	% 		type=weapon, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		reach=5,
+	% 		% range=150/600,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{1d10} + 3 + Spell Level,
+	% 		dmg-type=slashing,
+	% 		% plus-dmg=\DndDice{1d6},
+	% 		% plus-dmg-type=Force,
+	% 		%or-dmg=,
+	% 		%or-dmg-when=,
+	% 		extra= {the target cannot regain hit points until the start of the aberrations next turn.},
+	% 	]
+
+	% 	\DndMonsterAttack[
+	% 		name={Eye Ray (Beholderkin)},
+	% 		distance=ranged, % valid options are in the set {both,melee,ranged},
+	% 		type=spell, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		% reach=5,
+	% 		range=150,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{1d8} + 3 + Spell Level,
+	% 		dmg-type=psychic,
+	% 		% plus-dmg=\DndDice{1d6},
+	% 		% plus-dmg-type=Force,
+	% 		%or-dmg=,
+	% 		%or-dmg-when=,
+	% 		% extra= {the target must succeed on a wisdom saving throw against your spell DC or be frightened of the undead until the end of the target's next turn.},
+	% 	]
+
+	% 	\DndMonsterAttack[
+	% 		name={Psychic Slam (Star Spawn)},
+	% 		distance=melee, % valid options are in the set {both,melee,ranged},
+	% 		type=spell, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		reach=5,
+	% 		% range=150/600,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{1d8} + 3 + Spell Level,
+	% 		dmg-type=psychic,
+	% 		% plus-dmg=\DndDice{1d6},
+	% 		% plus-dmg-type=Force,
+	% 		%or-dmg=,
+	% 		%or-dmg-when=,
+	% 		extra= {if the target is poisoned it must succeed on a Constitution saving throw against your spell save DC or be paralyzed until the end of its next turn.},
+	% 	]
+
+	% \end{JndMonster}
+}
+
+
+\def\SummonConstructBlock{
+	% \begin{JndMonster}{Temporary Construct}
+	% 	% \def\monster{Advespa}
+	% 	\DndMonsterType{Medium Construct}
+	
+	% 	\DndMonsterBasics[
+	% 		armor-class = {13 + Spell Level (Natural Armour)},
+	% 		hit-points  = {15 $\times$ Spell Level },
+	% 		speed       = {30ft},
+	% 		]
+	
+	% 	\DndMonsterAbilityScores[
+	% 		str = 18,
+	% 		dex = 10,
+	% 		con = 18,
+	% 		int = 14,
+	% 		wis = 11,
+	% 		cha = 5,
+	% 		]
+	
+	% 	\DndMonsterDetails[
+	% 		senses = {Darkvision 60ft, passive perception 10},
+	% 		languages = {Understands your languages},
+	% 		damage-resistances={poison},
+	% 		% damage-immunities = {Psychic},
+	% 		condition-immunities = {Charmed, exhaustion, frightened incapacitated, paralyzed, petrified, poisoned},
+	% 		]
+		
+	% 	%   Traits
+	% 	\DndMonsterAction{Heated Body (Metal)} A creature that touches the construct or hits it with an melee attack whilst within 5ft takes 1d10 fire damage.
+
+	% 	\DndMonsterAction{Stony Lethargy (Stone)} When a creature the construct can see starts its turn within 10ft of the construct, the construct can force it to make a Wisdom saving throw against your spell save DC. On a failure, the target can't use reactions and its speed is halved until the start of its next turn.
+
+	% 	\DndMonsterSection{Actions}
+		
+	% 		\DndMonsterAction{Multiattack} The construct makes a number of attacks equal to half this spell's level (rounded down).
+
+	% 	\DndMonsterAttack[
+	% 		name={Slam},
+	% 		distance=melee, % valid options are in the set {both,melee,ranged},
+	% 		type=weapon, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		reach=5,
+	% 		% range=150/600,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{1d8} + 4 + Spell Level,
+	% 		dmg-type=bludgeoning,
+	% 		% plus-dmg=\DndDice{1d6},
+	% 		% plus-dmg-type=Force,
+	% 		%or-dmg=,
+	% 		%or-dmg-when=,
+	% 		% extra= {the target cannot regain hit points until the start of the aberrations next turn.},
+	% 	]
+
+	% 	\DndMonsterSection{Reactions}
+
+	% 		\DndMonsterAction{Beserk Lashing (Clay)} When the construct takes damage, it makes a slam attack against a random creature within 5ft of it. If no creature is within reach, the construct moves up to half its speed toward an enemy it can see, without provoking Opportunity Attacks.
+	% \end{JndMonster}
+}
+
+\def\SummonElementalBlock{
+	% \begin{JndMonster}{Elemental Spirit}
+	% 	% \def\monster{Advespa}
+	% 	\DndMonsterType{Medium Elemental}
+	
+	% 	\DndMonsterBasics[
+	% 		armor-class = {11 + Spell Level (Natural Armour)},
+	% 		hit-points  = {12 $\times$ Spell Level },
+	% 		speed       = {40ft, 40ft burrow (Earth), 40ft fly, hover (Air), 40ft swim (Water)},
+	% 		]
+	
+	% 	\DndMonsterAbilityScores[
+	% 		str = 18,
+	% 		dex = 15,
+	% 		con = 17,
+	% 		int = 4,
+	% 		wis = 10,
+	% 		cha = 16,
+	% 		]
+	
+	% 	\DndMonsterDetails[
+	% 		senses = {Darkvision 60ft, passive perception 10},
+	% 		languages = {Understands your languages},
+	% 		damage-resistances={acid (Water); lightning and thunder (Air); piercing and slashing (Earth)},
+	% 		damage-immunities = {poison; fire (Fire)},
+	% 		condition-immunities = {Exhaustion, paralyzed, petrified, poisoned, unconscious},
+	% 		]
+		
+	% 	%   Traits
+	% 	\DndMonsterAction{Amorphous Form (Air, Fire \& Water)} The elemental can move through a space as narrow as 1 inch wide without squeezing.
+
+	% 	\DndMonsterSection{Actions}
+		
+	% 		\DndMonsterAction{Multiattack} The elemental makes a number of attacks equal to half this spell's level (rounded down).
+
+	% 	\DndMonsterAttack[
+	% 		name={Slam},
+	% 		distance=melee, % valid options are in the set {both,melee,ranged},
+	% 		type=weapon, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		reach=5,
+	% 		% range=150/600,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{1d10} + 4 + Spell Level,
+	% 		dmg-type={bludgeoning (Air, Earth, Water) or fire (Fire)},
+	% 		% plus-dmg=\DndDice{1d6},
+	% 		% plus-dmg-type=Force,
+	% 		%or-dmg=,
+	% 		%or-dmg-when=,
+	% 		% extra= {the target cannot regain hit points until the start of the aberrations next turn.},
+	% 	]
+
+	% 	\DndMonsterSection{Reactions}
+
+	% 		\DndMonsterAction{Beserk Lashing (Clay)} When the construct takes damage, it makes a slam attack against a random creature within 5ft of it. If no creature is within reach, the construct moves up to half its speed toward an enemy it can see, without provoking Opportunity Attacks.
+	% \end{JndMonster}
+}
+
+\def\SummonFiendishBlock{
+	% \begin{JndMonster}{Fiendish Spirit}
+	% 	% \def\monster{Advespa}
+	% 	\DndMonsterType{Large Fiend}
+	
+	% 	\DndMonsterBasics[
+	% 		armor-class = {12 + Spell Level (Natural Armour)},
+	% 		hit-points  = {15 $\times$ Spell Level - 25 (Demon) - 35 (Devil) - 10 (Yugoloth)},
+	% 		speed       = {40ft, 40ft climb (Demon), 60ft fly (Devil)},
+	% 		]
+	
+	% 	\DndMonsterAbilityScores[
+	% 		str = 13,
+	% 		dex = 16,
+	% 		con = 15,
+	% 		int = 10,
+	% 		wis = 10,
+	% 		cha = 16,
+	% 		]
+	
+	% 	\DndMonsterDetails[
+	% 		senses = {Darkvision 60ft, passive perception 10},
+	% 		languages = {Abyssal, Infernal, Understands your languages},
+	% 		damage-resistances={fire},
+	% 		damage-immunities = {poison},
+	% 		condition-immunities = {poisoned},
+	% 		]
+		
+	% 	%   Traits
+	% 	\DndMonsterAction{Death Throes (Demon)} When the fiend drops to 0 hit points or the spell ends, the fiend explodes, and each creature must make a dexterity saving throw against your spell save DC. A creature takes 2d10 + this spell's level fire damage halved on a successful saving throw.
+
+	% 	\DndMonsterAction{Devil's Sight (Devil)} Magical darkness doesn't impede the fiend's darkvision.
+
+	% 	\DndMonsterAction{Magic Resistance} The fiend has advantage on saving throws against spells and other magical effects. 
+
+
+	% 	\DndMonsterSection{Actions}
+		
+	% 		\DndMonsterAction{Multiattack} The fiend makes a number of attacks equal to half this spell's level (rounded down).
+
+	% 	\DndMonsterAttack[
+	% 		name={Bite (Demon)},
+	% 		distance=melee, % valid options are in the set {both,melee,ranged},
+	% 		type=weapon, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		reach=5,
+	% 		% range=150/600,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{1d12} + 3 + Spell Level,
+	% 		dmg-type=necrotic,
+	% 		% plus-dmg=\DndDice{1d6},
+	% 		% plus-dmg-type=Force,
+	% 		%or-dmg=,
+	% 		%or-dmg-when=,
+	% 		% extra= {the target cannot regain hit points until the start of the aberrations next turn.},
+	% 	]
+
+	% 	\DndMonsterAttack[
+	% 		name={Claws (Yogoloth)},
+	% 		distance=melee, % valid options are in the set {both,melee,ranged},
+	% 		type=weapon, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		reach=5,
+	% 		% range=150/600,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{1d8} + 3 + Spell Level,
+	% 		dmg-type=slashing,
+	% 		% plus-dmg=\DndDice{1d6},
+	% 		% plus-dmg-type=Force,
+	% 		%or-dmg=,
+	% 		%or-dmg-when=,
+	% 		extra= {Immediately after the attack hits or misses, the fiend can magically teleport up to 30ft to an unoccupied space it can see.},
+	% 	]
+
+	% 	\DndMonsterAttack[
+	% 		name={Hurl Flame (Devil)},
+	% 		distance=ranged, % valid options are in the set {both,melee,ranged},
+	% 		type=spell, %valid options are in the set {weapon,spell}
+	% 		mod=your spell attack modifier,
+	% 		% reach=5,
+	% 		range=150,
+	% 		%targets=one target,
+	% 		dmg=\DndDice{2d6} + 3 + Spell Level,
+	% 		dmg-type=necrotic,
+	% 		% plus-dmg=\DndDice{1d6},
+	% 		% plus-dmg-type=Force,
+	% 		%or-dmg=,
+	% 		%or-dmg-when=,
+	% 		extra= {IF the target is a flammable object that isn't being worn or carried, it also catches fire.},
+	% 	]
+
+		
+	% \end{JndMonster}
+}

@@ -1,0 +1,196 @@
+
+	\chapter{Class Summary}
+
+		This section should provide a brief summary of the 13 classes which exist. I will give a brief description of what the classes do, the roles they fill and the abilities they grant. I will also give each class a rating out of 5 in three areas:
+		\begin{enumerate}
+			\item Complexity: this is how many rules you need to keep in mind, and how `fiddly' the class is to play. A low-complexity class is easy to use, whilst a high-complexity class has lots of moving parts to keep track of.
+			\item Combat: this is how powerful the class is (in general) in a combat situation; how much damage they deal, and how much damage they can take. 
+			\item Utility: this is how 'useful' a character is outside of combat; how much they contribute to the portions of the game which are not 'I hit things'. 
+		\end{enumerate}
+
+		These are just general guidelines -- there is a lot of flexibility!
+
+		\newcommand\circArray[1]
+		{
+			\def\amount{#1}
+			\begin{tikzpicture}
+				
+				\coordinate (circ) at (0,0);
+				\def\fill{black}
+				\foreach \r in {1,...,5}
+				{
+					\draw[fill=\fill] (circ) circle (0.17);
+					\if\r\amount
+						\gdef\fill{white}
+					\fi
+					\coordinate (circ) at ($(circ) + (0.6,0)$);
+				}
+			\end{tikzpicture}
+		}
+	
+		\newcommand\class[5]
+		{
+			\subsection*{#1}
+
+			
+
+			\begin{tabular}{ll}
+				\large Complexity & #3 / 5
+				\\
+				\large Combat & #4 / 5
+				\\
+				\large Utility & #5 / 5
+			\end{tabular}
+
+			#2
+		}
+
+		\class{Artificer}
+		{
+			The artificer are the master of Magical Items; using an ability called \textit{magical infusions} which lets them add magical effects to any item they touch -- they can share these items around, but at the cost of making themselves subtantially weaker. 
+
+			Artificer's are only 'half casters', meaning that their spellcasting is rather more muted than a wizard -- relying on artificer spells to deal damage is usually a good way to be disappointed. This is because the power of an artificer comes from their subclass:
+			\begin{enumerate}
+				\item The Armorer is basically a magical Iron Man; they fire blasts of magic from their hands, and tank hits like a barbarian. 
+				\item The Artillerist gets a magical (living) gun which deals an insane amount of damage, and can also buff your allies. 
+				\item The Battle Smith gets a 'Steel Defende' (a mechanical pet) and the ability to use intelligence to attack -- making them essentially into a very powerful Ranger.
+				\item The Alchemist (the weakest of the lot) gets to make magical potions and restore large amounts of health.
+			\end{enumerate}
+
+			The cost of all of this power and utility is complexity -- the Artificer is by far the most complex class to handle; they get many, many options, but that means you need to decide on how to use them!
+		}
+		{5}{4}{4}
+
+		\class{Barbarian}{
+			For a Barbarian, violence is never the answer -- it is the question, and the answer is `yes'.
+
+			Barbarians have the highest health of any character, and the ability to halve the damage they take -- making them the ultimate character for taking damage, and staring death in the face and laughing. 
+
+			When a Barbarian enters their \textit{rage}, they gain one of the best combat-buffs in the game, making them a very powerful character in a fight. Mechanically, they lack the means to force a character to attack them, so technically the enemies can just run around you -- but if you play up the raging, terrifying foe, then the DM is sure to respond in kind!
+
+			Outside of combat, Barbarians have little to mechanically offer -- their skillset is almost entirely based around being the best at combat, and dealing insane amounts of damage. Some subclasses do change this, however the Totem Warrior gives them the ability to fly, communicate with beasts and so on; whilst the Wild Magic path lets them touch into the arcane forces of the cosmos in unique ways. 
+		}{1}{5}{1}
+
+		\class{Bard}{
+			Bards literally have an ability called 'Jack of All Trades'; which largely sums up the class. They can put their hand to a little of everything, being one of the simplest spellcasters out there, but also one of the most flexible in terms of abilities. 
+
+			Bards generally do not deal much damage in combat (if any) -- their skillset largely being around buffing their enemies and controlling the battlefield. The central ability of the class is 'Bardic Inspiration' which allows you to give your allies some massive buffs when they need it most. 
+
+			The subclasses don't change the class \textit{that} much -- mostly giving you new ways to use your Bardic Inspiration. 
+
+			Despite their background being one of flair, verve and performance, the Bard class is not particularly flashy and will rarely stand out except in the social part of the game (the Eloquence Subclass gives you something insane like +13 to Persuasion) -- however they will almost always be the difference between success and failure for the entire party.
+		}{3}{2}{5}
+
+		\class{Cleric}{
+			Clerics are often thought of as `the healers' of the party, this is not true. What is true is that they are often the members of the party largely responsible for keeping everyone else alive; but only because ``Killing everyone who is threatening us'' is a very effective method of helping out.
+
+			Clerics have a rather simple spell list to choose from, but the majority of them are very powerful -- some of the best damage-dealing spells in the game are unique to clerics; in addition to a full suite of utility and healing spells. 
+
+			Their subclasses-- which are determined by what kind of God they worship -- give them some very powerful additional abilities, on top of an already pwoerful chassis; these vary hugely depending on the Domain -- Light Domain clerics can channel the fury of the Sun into devastating attacks, whilst Knowledge Domain clerics are essentially a button which says `I know everything'.
+
+		}{3}{4}{3}
+
+		\class{Druid}{
+			The Druid is rather like the Bard in that their spelllist is not particularly flashy -- they're not going to be summoning down rain of fire like a wizard or a sorcerer -- and it often requires a careful setup to get the most out of their spells. 
+
+			They make up for this, however, by being one of the most useful members of the team in virtually every situation. Their signature ability is the \textit{Wildshape} which lets them shapeshift into animals -- unless you take the \textit{Moon Druid} subclass, this will largely be useless in combat (you'll have about 6HP), but is \textit{hugely} useful during exploration and stealth -- you are basically able to assume any shape you want for the given situation. 
+
+			Druid Subclasses change how the class is played substantially; some (i.e. the Circle of the Land) make them better spellcasters, the Circle of the Moon makes their wildshape into one of the single best combat abilities in the game, and the Circle of the Stars improves their utility hugely.
+
+			Druids can be a bit fiddly and complex, are often the party member with the solution to the most difficult of problems.
+		}{4}{3}{4}
+
+		\class{Fighter}{
+			Whilst the Barbarian is the best at \textit{taking} damage, the fighter is the best at \textit{dealing} it. No other class can match the fighter for raw damage output against a single target -- if you want one thing to be dead, a fighter is the best tool for the job. 
+
+			Whilst Barbarians have few other options than `rage now?', the Fighter Subclasses can provide a huge amount of utility -- the Eldritch Knight gives them the ability to cast spells, enhancing both their utility out of combat, and making them even more dangerous. The Psi Knight is essentially a Jedi, and the Battle Master and Rune Knight are widely considered  the best designed subclasses in the game in terms of the options they offer.
+
+			Fighters also get the ability to take more Feats than any other character, meaning that you have the ability to customise the character's special abilities much more, and make them much more effective in a niche you choose, rather than being constrained by the class options. 
+
+			Fighters can be very simple, or very complex -- but they will almost always be the most powerful character in terms of damage output.
+		}{2}{5}{2}
+
+		\class{Monk}{
+			The monk is perhaps the most complex of the non-spellcasting characters; they have a distinctly wushu theme with their ability to utilise Ki points (renamed Focus points in 5e24) to channel the magical energies which flow through the body; allowing them to achieve superhuman feats, and disrupt their enemies. 
+
+			The majority of a Monk's abilities reqiure them to not wear armour, and use a very limited selection of weapons -- they make up for this by being \textit{incredibly} mobile; able to dodge in and out of combat like lightning. 
+
+			MOnks used to be considered one of the worst/weakest classes in the game, however, with the updates from 5e24, Monks have had a huge boost in power and survivability, making them a solid choice. \textbf{Monks are one of the classes which will see the largest deviation from the 5e14 rules -- if you want to play a monk, you will need to read this document carefully!}
+
+			On paper, monks are amongst the most complex martial characters, with a low damage output, little survivability and limited utility. They make up for this, however, by being \textbf{really goddam cool}. Theoretically, I should tell you not to pick a monk -- just make a fighter and call it a monk -- but their abilities are just so cool, that they deserve their own place in the game.
+		}{3}{3}{3}
+
+		\class{Paladin}{
+			The Paladin is widely considered the `best' class in the game; offering the ability to deal huge amounts of damage with their magic-infused Divine Strikes, defend their allies with the ludicrously game-breaking 'Auras' and walk around like the Knights-in-Shining-Armour that they are. 
+
+			Paladins have:
+			\begin{itemize}
+				\item The best burst damage in the game (divine strike)
+				\item The most reliable healing in the game (Lay on Hands)
+				\item The highest armour class (able to reach AC22 with relative ease)
+				\item The ability to engage with the Charisma portion of the game
+			\end{itemize}
+			In short, Paladins are absolute powerhouses in almost ever portion of the game-- a party is almost always made better by having a Paladin on their side. However, the power of a Paladin is restricted in a unique way -- they are bound by an Oath, and it is their strength of belief in that Oath that gives them power. Should they break that Oath, then they will ose their abilities until they repent. Paladins must therefore be responsible with how they utilise their immense power. 
+
+			Because of their range of abilities and options to contribute to all portions of the game, a paladin can also be rather complex to play -- however, in combat it is almost always the case that ``I smite the evil thing in front of me'' is the best (and most satisfying) option.
+		}{3}{5}{3}
+
+		\class{Ranger}{
+			The ranger is something of an oddball - D\&D has never quite known what to do with it. In theory, it is based off the Aragorn, the protypical `ranger' of the fantasy genre; surviving out in the wilderness. This has never translated particularly well into the class, however. 
+
+			The Ranger in its modern incarnation is best thought of as a `Nature's Warrior'; most often a longbow-wielding entity who uses their knowledge of nature and natural magics to snipe an enemy from a distance, and then vanish into the forest. Much of the Ranger's `magic' is a representation of more mundane abilities; letting them set traps, track enemies, hide in plain sight, and survive in hostile environments.  
+
+			Subclasses for Rangers generally fall into two camps: those which emphasize their scouting and stealth abilities (the Scout and the Gloomstalker) -- letting them strike out on their own and act like a Rogue; or those which lend a supernatural element to their powers, giving them an affinity for the Feywild, or being a warden who guards nature against extraplanar forces. 
+
+			Because of this flexibility, a Ranger is often a good class to use for an archetype which seems difficult to fit into other classes -- if you come up with a character but can't decide if they'd be a rogue, a fighter or a druid -- they're probably a Ranger.
+		}{3}{3}{3}
+
+
+
+		\class{Rogue}{
+			Rogues are the classic shenanigan class -- running the gamut from lethal assassin, sneaky thief and swashbuckling pirate. The entire Rogue class is about making them the absolute master of their skills -- a Rogue gets some of the highest bonuses to their rolls in the entire game. 
+
+			In additon, the Rogue's signature move -- the `Sneak Attack' -- let's them hit a target with a tremendous amount of damage. In the early game, this makes them sit alongside a Fighter in terms of damage output, as well as their immense out-of-combat utility.
+
+			At higher levels, the damage tails off somewhat, but their ability to contribute to every part of the game remains. Many prewritten adventures take it as a given that a party has a character capable of sneaking around or picking locks -- the Rogue member of the party is so common it is just taken as a given!
+
+			If you want to roll dice, and have ludicrously high results; a Rogue is the single best option in the game.
+		}{2}{2}{5}
+
+		\class{Sorcerer}{
+			The Sorcerer is the `innate spellcaster'; whereas every other spellcaster has had to go through the boring and laborious process of actually learning magic, sorcerers are wellsprings of magic -- they are prodigies of the arcane arts.
+
+			Because of this, many of the normal rules about spellcasting do not apply to them; using their ability to manipulate \textit{metamagic}, sorcerers can change how their magic functions, ignoring some of the fundamental restrictions which bind other spellcasters -- they can cast magic silently in the middle of a banquet hall, fire multiple spells off at once, or target multiple individuals with the same spell.
+
+			The sorcerer spelllist is (generally) much more focused around those which do harm to your enemies -- lacking the general utility and flexibility of the Wizard. Sorcerers make up for this by being able to cast their spells in more flexible ways, making their spells more powerful, and simply casting more spells!  
+
+			Sorcerers generally have much less choice or complexity in \textit{what} spells they are going to cast, but much more choice in \textit{how} those spells will be modified from what it says on the page -- this can seem overwhelming at first, but once you get a handle on the options available, the class is actually quite simple to use. 
+
+			\textbf{Sorcerers are one of the classes which will see the largest deviation from the 5e14 rules -- if you want to play a sorcerer, you will need to read this document carefully!}
+		}{3}{3}{4}
+
+		\class{Warlock}{
+
+			Warlocks gain their power through making a deal -- sometimes their sell their soul to a devil, make a pact with a celestial being, or commune with an ancient being eldritch being from beyond time and space. By making a deal with their Patron, the Warlock gains the ability to manifest magical abilities. 
+
+			Warlocks are unique spellcasters which use magic in a way unlike every other spellcaster. They only have a tiny number of spellslots (usually 2 until 17th level!), but they regain them on a short rest -- meaning that they have to be careful in each individual fight; but as long as they can take a breather, they remain powerful throughout the day. Other spellcasters have to ration their spells on a much longer basis -- Warlocks can use their 'big guns' much more consistently. 
+
+			Warlocks are also the single most customisable class in the game through the `warlock invocation' system; which provides a modular way of buying upgrades for the warlock -- this can make their cantrips ludicrously pwoerful (the infamous Eldritch blast + Agonizing blast being one of the highest damage dealing spells in the game); or gaining the ability to cast spells without spellslots; amongst myriad other options. 
+
+			Warlocks can be very complex to build, but as a result are highly customisable -- you can make your character's abilities exactly reflect those in your head.
+		}{4}{4}{3}
+
+		\class{Wizard}{
+			The wizard is The Spellcaster; the one every other spellcaster wishes they were. The Wizard is the single most powerful and flexible spellcaster in the game in terms of the number of type of spells that they can learn. 
+
+			A wizard, given enough time and money can learn \textit{every single spell on their class list} and, although they cannot prepare every single one of them, the ability to cast Ritual spells they have not prepared makes them the ultimate Utility Caster.
+
+			The counterpart to this ultimate power is twofold -- wizards are very, very squishy. At low levels, a wizard needs to run and hide from anything more dangerous than a stiff breeze. The second is that, outside of their spellcasting, they gain very few other abilities -- Wizard subclasses generally grant a few `ribbon' abilities which do not truly alter the way that you play the character. 
+
+			Building a powerful wizard takes time and thought into constructing their Spellbook, making them a complex character. You also need to ensure that they survive to the higher levels where they become supremely powerful -- and even then, an errant dragon will bite an unprepared wizard in half no matter what level they are!
+
+
+		}{5}{3}{5}
+
+
+    
