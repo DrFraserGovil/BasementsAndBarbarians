@@ -1,0 +1,13 @@
+\part{Appendices}
+    \newcounter{appendix}
+    \setcounter{appendix}{0}
+    \renewcommand{\appendix}[1]{
+        \stepcounter{appendix}
+        \chapter*{Appendix \Alph{appendix}: #1}
+        \addcontentsline{toc}{section}{\Alph{appendix}: #1}
+    }
+    \appendix{Attribution}
+        
+    \appendix{Changes}
+        \section*{Classes}
+        \section*{Spells}

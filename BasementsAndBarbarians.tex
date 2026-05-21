@@ -7,39 +7,39 @@
 \title{Basements \& Barbarians}
 \subtitle{Jack's Official Rules Document for the world's greatest roleplaying game!}
 \author{Jack Fraser-Govil}
-\cover{Images/BarbariansTitle.jpg}
+\cover{Images/Temple_Paris}
 
 
-\includeonly{Parts/BasicRules/main.tex,Parts/Classes/main.tex}
+% \inputonly{Parts/BasicRules/main.tex,Parts/Classes/main.tex}
 \begin{document}
     \frontmatter
     \maketitle
 
     \RpgSetThemeColor{BrGreen}
-    \input{Parts/dedication.tex}
-    \input{Parts/introduction.tex}
-    
-    
+    \input{Parts/Misc/dedication.tex}
+    \input{Parts/Misc/introduction.tex}
     \tableofcontents
-    
     \mainmatter
     
-    \RpgSetThemeColor{PhbLightGreen}
-    \include{Parts/BasicRules/main.tex}
+    \RpgSetThemeColor{BrGreen}
+    \input{Parts/BasicRules/main.tex}
     
     \RpgSetThemeColor{PhbLightCyan}
-    \include{Parts/Character/main.tex}
-
+    \input{Parts/Character/main.tex}
+    
+    \RpgSetThemeColor{PhbLightGreen}
     \addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
-    
-    \RpgSetThemeColor{DmgCoral}
-    \include{Parts/Classes/main.tex}
+    \input{Parts/Classes/main.tex}
     \addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
-    \RpgSetThemeColor{DmgSlateGray}
-    \include{Parts/Magic/main.tex}
     
+    % \RpgSetThemeColor{DmgCoral}
+    % \input{Parts/Magic/main.tex}
+    
+    % \RpgSetThemeColor{DmgSlateGray}
+    % \input{Parts/NewSystems/main.tex}
+    
+    \backmatter
     \RpgSetThemeColor{PhbMauve}
-    \input{Parts/NewSystems/main.tex}
-
+    \input{Parts/Misc/Appendices.tex}
 
 \end{document}
